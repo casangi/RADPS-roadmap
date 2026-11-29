@@ -1655,3 +1655,7 @@ changed_at,repo,number,title,field,old,new,url
 2026-11-24T20:42:55Z,casangi/testviper,82,Reduce gh-pages artifact size,project,,added,https://github.com/casangi/testviper/issues/82
 2026-11-25T19:59:15Z,casangi/astroviper,247,expand direction frames,project,,added,https://github.com/casangi/astroviper/issues/247
 2026-11-26T19:43:01Z,casangi/xradio,697,ASDM Backend: add weather_xds,project,,added,https://github.com/casangi/xradio/issues/697
+2026-11-29T18:45:54Z,casangi/astroviper,298,Finish Continuum Imaging Memo II,Status,In progress,Done,https://github.com/casangi/astroviper/issues/298
+2026-11-29T18:45:54Z,casangi/astroviper,298,Finish Continuum Imaging Memo II,state,OPEN,CLOSED,https://github.com/casangi/astroviper/issues/298
+2026-11-29T18:45:54Z,casangi/astroviper,447,Check MVC datasets that failed for CASA in the past,Status,In progress,Done,https://github.com/casangi/astroviper/issues/447
+2026-11-29T18:45:54Z,casangi/astroviper,447,Check MVC datasets that failed for CASA in the past,state,OPEN,CLOSED,https://github.com/casangi/astroviper/issues/447
