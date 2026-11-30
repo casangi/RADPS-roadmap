@@ -1659,3 +1659,28 @@ changed_at,repo,number,title,field,old,new,url
 2026-11-29T18:45:54Z,casangi/astroviper,298,Finish Continuum Imaging Memo II,state,OPEN,CLOSED,https://github.com/casangi/astroviper/issues/298
 2026-11-29T18:45:54Z,casangi/astroviper,447,Check MVC datasets that failed for CASA in the past,Status,In progress,Done,https://github.com/casangi/astroviper/issues/447
 2026-11-29T18:45:54Z,casangi/astroviper,447,Check MVC datasets that failed for CASA in the past,state,OPEN,CLOSED,https://github.com/casangi/astroviper/issues/447
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,48,Epic:  User-facing workflow guide,Program Increment,Far-term,Mid-term,https://github.com/casangi/RADPS-roadmap/issues/48
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,11,Epic: Flagging set specifications,Program Increment,PI27.1,Near-term,https://github.com/casangi/RADPS-roadmap/issues/11
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,57,Epic:  ToolVIPER maintenance,Status,Backlog,Done,https://github.com/casangi/RADPS-roadmap/issues/57
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,57,Epic:  ToolVIPER maintenance,state,OPEN,CLOSED,https://github.com/casangi/RADPS-roadmap/issues/57
+2026-11-30T23:28:29Z,casangi/radps-context,15,Decide logical components and architecture style,state,CLOSED,OPEN,https://github.com/casangi/radps-context/issues/15
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,215,Work through ToolVIPER tutorials,Status,Backlog,Done,https://github.com/casangi/RADPS-roadmap/issues/215
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,215,Work through ToolVIPER tutorials,state,OPEN,CLOSED,https://github.com/casangi/RADPS-roadmap/issues/215
+2026-11-30T23:28:29Z,casangi/astroviper,477,Port the pipeline's image RMS: primary beam annulus statistics (primary_beam_annulus_statistics),project,,added,https://github.com/casangi/astroviper/issues/477
+2026-11-30T23:28:29Z,casangi/astroviper,475,Bug: add_dft_image_single_field documents ValueError for a pixel beyond l**2 + m**2 < 1; the kernel raises RuntimeError,project,,added,https://github.com/casangi/astroviper/issues/475
+2026-11-30T23:28:29Z,casangi/astroviper,474,Bug: cos_sin_turns of the DFT kernels returns cos = -3 from 2^51 turns on,project,,added,https://github.com/casangi/astroviper/issues/474
+2026-11-30T23:28:29Z,casangi/astroviper,473,Bug: dft_image and dft_image_uv_sampling crash with SIGFPE on an image with no columns (n_m = 0),project,,added,https://github.com/casangi/astroviper/issues/473
+2026-11-30T23:28:29Z,casangi/astroviper,466,simulate_processing_set cannot write into an existing processing set,project,,added,https://github.com/casangi/astroviper/issues/466
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,254,Epic: Multi-workflow orchestration prototype,project,,added,https://github.com/casangi/RADPS-roadmap/issues/254
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,255,Epic: GOUS IMAGING PLACEHOLDER,project,,added,https://github.com/casangi/RADPS-roadmap/issues/255
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,256,Epic: Antenna Response Models,project,,added,https://github.com/casangi/RADPS-roadmap/issues/256
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,257,Epic: gridding convolution data schema,project,,added,https://github.com/casangi/RADPS-roadmap/issues/257
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,116,Epic: Explore Different Design Options for RADPS context,project,present,removed,https://github.com/casangi/RADPS-roadmap/issues/116
+2026-11-30T23:28:29Z,casangi/RADPS-roadmap,245,Epic: Design for QA,project,present,removed,https://github.com/casangi/RADPS-roadmap/issues/245
+2026-11-30T23:28:29Z,casangi/radps-context,2,Review Walking Skeleton for prototype requirements,project,present,removed,https://github.com/casangi/radps-context/issues/2
+2026-11-30T23:28:29Z,casangi/radps-context,3,Define how to prototype,project,present,removed,https://github.com/casangi/radps-context/issues/3
+2026-11-30T23:28:29Z,casangi/radps-context,4,Define trade-off analysis parameters,project,present,removed,https://github.com/casangi/radps-context/issues/4
+2026-11-30T23:28:29Z,casangi/radps-context,5,Write up ADRs,project,present,removed,https://github.com/casangi/radps-context/issues/5
+2026-11-30T23:28:29Z,casangi/radps-context,6,Create prototype 1,project,present,removed,https://github.com/casangi/radps-context/issues/6
+2026-11-30T23:28:29Z,casangi/radps-context,7,Create additional prototype(s),project,present,removed,https://github.com/casangi/radps-context/issues/7
+2026-11-30T23:28:29Z,casangi/radps-context,8,Conduct trade-off analysis,project,present,removed,https://github.com/casangi/radps-context/issues/8

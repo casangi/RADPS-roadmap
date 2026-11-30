@@ -4,10 +4,11 @@ Calibration,Backlog,Issue,casangi/RADPS-roadmap,45,Epic:  Prototype Calibration 
 External,Backlog,Issue,casangi/RADPS-roadmap,53,Epic:  ALMA-D3 - Workflow Outputs Interface Definition,OPEN,aakepley,Data Processing Workflows; Data Reduction Reports; System Integration; ALMA ICT,2026-11-05T19:47:22Z,,,https://github.com/casangi/RADPS-roadmap/issues/53
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,22,Epic: Ephemeris Imaging,OPEN,,Imaging,2026-11-03T17:33:37Z,,,https://github.com/casangi/RADPS-roadmap/issues/22
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,40,Epic:  Prototype Full Imaging Workflow Incluing Self-Calibration,OPEN,,Imaging; Data Processing Workflows,2026-11-20T17:29:26Z,,,https://github.com/casangi/RADPS-roadmap/issues/40
-Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,17,Epic: Specify Pipeline Processing Data Package (PPDP) schema,OPEN,,Data Schemas,2026-11-19T16:09:16Z,,,https://github.com/casangi/RADPS-roadmap/issues/17
-Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,19,Epic: Component list specification,OPEN,,Visibility Manipulation,2026-11-20T17:40:42Z,,,https://github.com/casangi/RADPS-roadmap/issues/19
-Management,Backlog,Issue,casangi/RADPS-roadmap,16,Epic: Heuristic Development Use Case,OPEN,,Heuristics; Data Processing Workflows,2026-11-05T19:46:54Z,,,https://github.com/casangi/RADPS-roadmap/issues/16
+Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,17,Epic: Specify Pipeline Processing Data Package (PPDP) schema,OPEN,,Data Schemas,2026-11-30T20:18:37Z,,,https://github.com/casangi/RADPS-roadmap/issues/17
+Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,19,Epic: Component list specification,OPEN,,Visibility Manipulation,2026-11-30T20:18:51Z,,,https://github.com/casangi/RADPS-roadmap/issues/19
+Management,Backlog,Issue,casangi/RADPS-roadmap,16,Epic: Heuristic Development Use Case,OPEN,,Heuristics; Data Processing Workflows,2026-11-30T20:18:31Z,,,https://github.com/casangi/RADPS-roadmap/issues/16
 Management,Backlog,Issue,casangi/RADPS-roadmap,31,Epic: User-facing tutorial page introducing RADPS technologies,OPEN,,Deployment Patterns,2026-10-15T15:19:02Z,,,https://github.com/casangi/RADPS-roadmap/issues/31
+Management,Backlog,Issue,casangi/RADPS-roadmap,48,Epic:  User-facing workflow guide,OPEN,,Data Processing Workflows,2026-11-10T17:06:29Z,,,https://github.com/casangi/RADPS-roadmap/issues/48
 Pipeline,Backlog,Issue,casangi/RADPS-roadmap,142,Epic: User interfaces for workflows,OPEN,,User Interfaces,2026-10-15T15:32:37Z,,,https://github.com/casangi/RADPS-roadmap/issues/142
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,107,Epic:  ALMA Total-Power Spectral Line MDR benchmarking,OPEN,,Performance; Single Dish,2026-11-06T19:39:57Z,,,https://github.com/casangi/RADPS-roadmap/issues/107
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,82,Epic:  Prototype ALMA Total-Power Spectral Line MDR workflow integration,OPEN,,Single Dish,2026-11-24T02:20:31Z,,,https://github.com/casangi/RADPS-roadmap/issues/82

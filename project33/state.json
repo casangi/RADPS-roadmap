@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T20:57:53Z",
+ "generated_at": "2026-11-30T23:28:29Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -113,7 +113,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/11": {
    "number": 11,
-   "pi": "PI27.1",
+   "pi": "Near-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -170,16 +170,6 @@
    "team": "Pipeline",
    "title": "Epic: Requirements Analysis and Use Cases for Context",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/115"
-  },
-  "https://github.com/casangi/RADPS-roadmap/issues/116": {
-   "number": 116,
-   "pi": "PI26.4",
-   "repo": "casangi/RADPS-roadmap",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "Pipeline",
-   "title": "Epic: Explore Different Design Options for RADPS context",
-   "url": "https://github.com/casangi/RADPS-roadmap/issues/116"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/117": {
    "number": 117,
@@ -778,7 +768,7 @@
    "state": "OPEN",
    "status": "Backlog",
    "team": "Pipeline",
-   "title": "Epic:  Logical Workflow Design",
+   "title": "Epic:  Logical Workflow Design and Prototyping",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/207"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/209": {
@@ -825,8 +815,8 @@
    "number": 215,
    "pi": "PI26.4",
    "repo": "casangi/RADPS-roadmap",
-   "state": "OPEN",
-   "status": "Backlog",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "Work through ToolVIPER tutorials",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/215"
@@ -1091,16 +1081,6 @@
    "title": "Epic: Continuum Imaging Test Campaign on Real Data",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/244"
   },
-  "https://github.com/casangi/RADPS-roadmap/issues/245": {
-   "number": 245,
-   "pi": "Triage",
-   "repo": "casangi/RADPS-roadmap",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "",
-   "title": "Epic: Design for QA",
-   "url": "https://github.com/casangi/RADPS-roadmap/issues/245"
-  },
   "https://github.com/casangi/RADPS-roadmap/issues/246": {
    "number": 246,
    "pi": "Triage",
@@ -1180,6 +1160,46 @@
    "team": "",
    "title": "Epic: Functionality equivalent to CASA's atmosphere tool",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/253"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/254": {
+   "number": 254,
+   "pi": "Near-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Pipeline",
+   "title": "Epic: Multi-workflow orchestration prototype",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/254"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/255": {
+   "number": 255,
+   "pi": "Near-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: GOUS IMAGING PLACEHOLDER",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/255"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/256": {
+   "number": 256,
+   "pi": "",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Antenna Response Models",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/256"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/257": {
+   "number": 257,
+   "pi": "Near-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Epic: gridding convolution data schema",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/257"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/26": {
    "number": 26,
@@ -1393,7 +1413,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/48": {
    "number": 48,
-   "pi": "Far-term",
+   "pi": "Mid-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1485,8 +1505,8 @@
    "number": 57,
    "pi": "PI26.4",
    "repo": "casangi/RADPS-roadmap",
-   "state": "OPEN",
-   "status": "Backlog",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "Epic:  ToolVIPER maintenance",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/57"
@@ -3611,6 +3631,16 @@
    "title": "Decode complex Zarr fill values correctly in the chunk reader",
    "url": "https://github.com/casangi/astroviper/issues/462"
   },
+  "https://github.com/casangi/astroviper/issues/466": {
+   "number": 466,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "CLOSED",
+   "status": "Done",
+   "team": "",
+   "title": "simulate_processing_set cannot write into an existing processing set",
+   "url": "https://github.com/casangi/astroviper/issues/466"
+  },
   "https://github.com/casangi/astroviper/issues/467": {
    "number": 467,
    "pi": "PI26.4",
@@ -3630,6 +3660,46 @@
    "team": "Imaging",
    "title": "apply_common_beam",
    "url": "https://github.com/casangi/astroviper/issues/47"
+  },
+  "https://github.com/casangi/astroviper/issues/473": {
+   "number": 473,
+   "pi": "PI26.4",
+   "repo": "casangi/astroviper",
+   "state": "CLOSED",
+   "status": "Done",
+   "team": "Imaging",
+   "title": "Bug: dft_image and dft_image_uv_sampling crash with SIGFPE on an image with no columns (n_m = 0)",
+   "url": "https://github.com/casangi/astroviper/issues/473"
+  },
+  "https://github.com/casangi/astroviper/issues/474": {
+   "number": 474,
+   "pi": "PI26.4",
+   "repo": "casangi/astroviper",
+   "state": "CLOSED",
+   "status": "Done",
+   "team": "Imaging",
+   "title": "Bug: cos_sin_turns of the DFT kernels returns cos = -3 from 2^51 turns on",
+   "url": "https://github.com/casangi/astroviper/issues/474"
+  },
+  "https://github.com/casangi/astroviper/issues/475": {
+   "number": 475,
+   "pi": "PI26.4",
+   "repo": "casangi/astroviper",
+   "state": "CLOSED",
+   "status": "Done",
+   "team": "Imaging",
+   "title": "Bug: add_dft_image_single_field documents ValueError for a pixel beyond l**2 + m**2 < 1; the kernel raises RuntimeError",
+   "url": "https://github.com/casangi/astroviper/issues/475"
+  },
+  "https://github.com/casangi/astroviper/issues/477": {
+   "number": 477,
+   "pi": "PI26.4",
+   "repo": "casangi/astroviper",
+   "state": "CLOSED",
+   "status": "Done",
+   "team": "Imaging",
+   "title": "Port the pipeline's image RMS: primary beam annulus statistics (primary_beam_annulus_statistics)",
+   "url": "https://github.com/casangi/astroviper/issues/477"
   },
   "https://github.com/casangi/astroviper/issues/48": {
    "number": 48,
@@ -5095,21 +5165,11 @@
    "number": 15,
    "pi": "PI26.4",
    "repo": "casangi/radps-context",
-   "state": "CLOSED",
+   "state": "OPEN",
    "status": "Done",
    "team": "Pipeline",
    "title": "Decide logical components and architecture style",
    "url": "https://github.com/casangi/radps-context/issues/15"
-  },
-  "https://github.com/casangi/radps-context/issues/2": {
-   "number": 2,
-   "pi": "PI26.4",
-   "repo": "casangi/radps-context",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "Pipeline",
-   "title": "Review Walking Skeleton for prototype requirements",
-   "url": "https://github.com/casangi/radps-context/issues/2"
   },
   "https://github.com/casangi/radps-context/issues/21": {
    "number": 21,
@@ -5130,66 +5190,6 @@
    "team": "Pipeline",
    "title": "Current context supplementary appendix is missing information for several use cases",
    "url": "https://github.com/casangi/radps-context/issues/22"
-  },
-  "https://github.com/casangi/radps-context/issues/3": {
-   "number": 3,
-   "pi": "PI26.4",
-   "repo": "casangi/radps-context",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "Imaging",
-   "title": "Define how to prototype",
-   "url": "https://github.com/casangi/radps-context/issues/3"
-  },
-  "https://github.com/casangi/radps-context/issues/4": {
-   "number": 4,
-   "pi": "PI26.4",
-   "repo": "casangi/radps-context",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "Pipeline",
-   "title": "Define trade-off analysis parameters",
-   "url": "https://github.com/casangi/radps-context/issues/4"
-  },
-  "https://github.com/casangi/radps-context/issues/5": {
-   "number": 5,
-   "pi": "PI26.4",
-   "repo": "casangi/radps-context",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "Pipeline",
-   "title": "Write up ADRs",
-   "url": "https://github.com/casangi/radps-context/issues/5"
-  },
-  "https://github.com/casangi/radps-context/issues/6": {
-   "number": 6,
-   "pi": "PI26.4",
-   "repo": "casangi/radps-context",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "Pipeline",
-   "title": "Create prototype 1",
-   "url": "https://github.com/casangi/radps-context/issues/6"
-  },
-  "https://github.com/casangi/radps-context/issues/7": {
-   "number": 7,
-   "pi": "PI26.4",
-   "repo": "casangi/radps-context",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "Pipeline",
-   "title": "Create additional prototype(s)",
-   "url": "https://github.com/casangi/radps-context/issues/7"
-  },
-  "https://github.com/casangi/radps-context/issues/8": {
-   "number": 8,
-   "pi": "PI26.4",
-   "repo": "casangi/radps-context",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "Pipeline",
-   "title": "Conduct trade-off analysis",
-   "url": "https://github.com/casangi/radps-context/issues/8"
   },
   "https://github.com/casangi/radps-sccb/issues/2": {
    "number": 2,
