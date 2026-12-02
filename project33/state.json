@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T03:15:02Z",
+ "generated_at": "2026-12-02T08:05:30Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -3511,6 +3511,16 @@
    "title": "hogbom_deconvolve\u200b",
    "url": "https://github.com/casangi/astroviper/issues/44"
   },
+  "https://github.com/casangi/astroviper/issues/440": {
+   "number": 440,
+   "pi": "PI26.4",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "find_continuum_ultra processing functions refuse more than one time or polarization",
+   "url": "https://github.com/casangi/astroviper/issues/440"
+  },
   "https://github.com/casangi/astroviper/issues/447": {
    "number": 447,
    "pi": "PI26.4",
@@ -3710,6 +3720,26 @@
    "team": "Imaging",
    "title": "make_point_spread_function",
    "url": "https://github.com/casangi/astroviper/issues/48"
+  },
+  "https://github.com/casangi/astroviper/issues/487": {
+   "number": 487,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Combined Continuum+Line Imaging",
+   "url": "https://github.com/casangi/astroviper/issues/487"
+  },
+  "https://github.com/casangi/astroviper/issues/488": {
+   "number": 488,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Improve SED modelling for very wide spectral ranges",
+   "url": "https://github.com/casangi/astroviper/issues/488"
   },
   "https://github.com/casangi/astroviper/issues/49": {
    "number": 49,
@@ -5665,8 +5695,8 @@
    "number": 77,
    "pi": "PI26.4",
    "repo": "casangi/toolviper",
-   "state": "OPEN",
-   "status": "Backlog",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "Evaluate proposed file uploader solution for cyber-security",
    "url": "https://github.com/casangi/toolviper/issues/77"
@@ -6205,8 +6235,8 @@
    "number": 652,
    "pi": "PI26.4",
    "repo": "casangi/xradio",
-   "state": "OPEN",
-   "status": "In progress",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "ASDM Backend: support ephemeris data (FieldSourceEphemerisXds)",
    "url": "https://github.com/casangi/xradio/issues/652"
@@ -6375,8 +6405,8 @@
    "number": 697,
    "pi": "PI26.4",
    "repo": "casangi/xradio",
-   "state": "OPEN",
-   "status": "In progress",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "ASDM Backend: add weather_xds",
    "url": "https://github.com/casangi/xradio/issues/697"

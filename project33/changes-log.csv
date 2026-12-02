@@ -1684,3 +1684,12 @@ changed_at,repo,number,title,field,old,new,url
 2026-11-30T23:28:29Z,casangi/radps-context,6,Create prototype 1,project,present,removed,https://github.com/casangi/radps-context/issues/6
 2026-11-30T23:28:29Z,casangi/radps-context,7,Create additional prototype(s),project,present,removed,https://github.com/casangi/radps-context/issues/7
 2026-11-30T23:28:29Z,casangi/radps-context,8,Conduct trade-off analysis,project,present,removed,https://github.com/casangi/radps-context/issues/8
+2026-12-02T08:05:30Z,casangi/xradio,652,ASDM Backend: support ephemeris data (FieldSourceEphemerisXds),Status,In progress,Done,https://github.com/casangi/xradio/issues/652
+2026-12-02T08:05:30Z,casangi/xradio,652,ASDM Backend: support ephemeris data (FieldSourceEphemerisXds),state,OPEN,CLOSED,https://github.com/casangi/xradio/issues/652
+2026-12-02T08:05:30Z,casangi/toolviper,77,Evaluate proposed file uploader solution for cyber-security,Status,Backlog,Done,https://github.com/casangi/toolviper/issues/77
+2026-12-02T08:05:30Z,casangi/toolviper,77,Evaluate proposed file uploader solution for cyber-security,state,OPEN,CLOSED,https://github.com/casangi/toolviper/issues/77
+2026-12-02T08:05:30Z,casangi/xradio,697,ASDM Backend: add weather_xds,Status,In progress,Done,https://github.com/casangi/xradio/issues/697
+2026-12-02T08:05:30Z,casangi/xradio,697,ASDM Backend: add weather_xds,state,OPEN,CLOSED,https://github.com/casangi/xradio/issues/697
+2026-12-02T08:05:30Z,casangi/astroviper,488,Improve SED modelling for very wide spectral ranges,project,,added,https://github.com/casangi/astroviper/issues/488
+2026-12-02T08:05:30Z,casangi/astroviper,487,Combined Continuum+Line Imaging,project,,added,https://github.com/casangi/astroviper/issues/487
+2026-12-02T08:05:30Z,casangi/astroviper,440,find_continuum_ultra processing functions refuse more than one time or polarization,project,,added,https://github.com/casangi/astroviper/issues/440
