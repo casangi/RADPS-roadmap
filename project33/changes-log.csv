@@ -1693,3 +1693,4 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-02T08:05:30Z,casangi/astroviper,488,Improve SED modelling for very wide spectral ranges,project,,added,https://github.com/casangi/astroviper/issues/488
 2026-12-02T08:05:30Z,casangi/astroviper,487,Combined Continuum+Line Imaging,project,,added,https://github.com/casangi/astroviper/issues/487
 2026-12-02T08:05:30Z,casangi/astroviper,440,find_continuum_ultra processing functions refuse more than one time or polarization,project,,added,https://github.com/casangi/astroviper/issues/440
+2026-12-03T15:25:27Z,casangi/RADPS-roadmap,258,Epic: Simulatenously running CASA-Based Pipeline workflows and RADPS Workflows,project,,added,https://github.com/casangi/RADPS-roadmap/issues/258

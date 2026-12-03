@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:50:48Z",
+ "generated_at": "2026-12-03T15:25:27Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -1200,6 +1200,16 @@
    "team": "Imaging",
    "title": "Epic: gridding convolution data schema",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/257"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/258": {
+   "number": 258,
+   "pi": "Near-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Pipeline",
+   "title": "Epic: Simulatenously running CASA-Based Pipeline workflows and RADPS Workflows",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/258"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/26": {
    "number": 26,
