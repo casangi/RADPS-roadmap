@@ -83,7 +83,7 @@ Imaging,Done,Issue,casangi/xradio,688,Image schema: complex voltage pattern of a
 Imaging,In progress,Issue,casangi/RADPS,96,Epic: AstroVIPER Cube Imaging Benchmarking at NRAO,OPEN,Jan-Willem,,2026-11-10T16:47:04Z,,,https://github.com/casangi/RADPS/issues/96
 Imaging,In progress,Issue,casangi/RADPS-roadmap,10,Epic: Mosaic Cube Imaging Distributed Application,OPEN,,Imaging,2026-11-10T16:47:39Z,,,https://github.com/casangi/RADPS-roadmap/issues/10
 Imaging,In progress,Issue,casangi/RADPS-roadmap,14,Epic: Multi-term Continuum Imaging,OPEN,,Imaging; Algorithms,2026-11-10T16:46:56Z,,,https://github.com/casangi/RADPS-roadmap/issues/14
-Imaging,In progress,Issue,casangi/astroviper,245,Decide on test case(s) to use for continuum imaging performance experiments,OPEN,aakepley,,2026-12-03T17:35:44Z,,casangi/RADPS-roadmap#202,https://github.com/casangi/astroviper/issues/245
+Imaging,In progress,Issue,casangi/astroviper,245,Decide on test case(s) to use for continuum imaging performance experiments,OPEN,aakepley,,2026-12-04T20:31:58Z,,casangi/RADPS-roadmap#202,https://github.com/casangi/astroviper/issues/245
 Imaging,In progress,Issue,casangi/astroviper,269,Epic: Imaging Refactor,OPEN,Kitchi Jan-Willem kgolap taktsutsumi hmuellergoe,,2026-11-19T15:16:52Z,,,https://github.com/casangi/astroviper/issues/269
 Imaging,In progress,Issue,casangi/astroviper,295,"Simulation From ""First Principles"" for Cube and Continuum Imaging",OPEN,Jan-Willem hmuellergoe,Unit Tests,2026-12-01T14:10:40Z,,,https://github.com/casangi/astroviper/issues/295
 Imaging,In progress,Issue,casangi/astroviper,299,Align uv-cell assignment between CASA and Astroviper,OPEN,hmuellergoe,,2026-11-10T16:48:01Z,,,https://github.com/casangi/astroviper/issues/299
