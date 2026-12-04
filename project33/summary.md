@@ -1,16 +1,16 @@
 # RADPS Roadmap — status by PI and team
 
-Generated 2026-12-03T15:25:27Z from https://github.com/orgs/casangi/projects/33.
+Generated 2026-12-04T19:15:22Z from https://github.com/orgs/casangi/projects/33.
 
 Current PI: **PI26.4**
 
-## PI26.4 — 129/236 done (55%)
+## PI26.4 — 129/235 done (55%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do |
 |---|---:|---:|---:|---:|---:|---:|
 | Calibration | 1/6 | 17% | 0 | 5 | 1 | 0 |
 | External | 0/1 | 0% | 0 | 1 | 0 | 0 |
-| Imaging | 53/89 | 60% | 22 | 13 | 53 | 1 |
+| Imaging | 53/88 | 60% | 21 | 13 | 53 | 1 |
 | Infrastructure | 72/120 | 60% | 24 | 22 | 72 | 2 |
 | Management | 1/5 | 20% | 0 | 4 | 1 | 0 |
 | Pipeline | 1/1 | 100% | 0 | 0 | 1 | 0 |
@@ -41,14 +41,14 @@ Current PI: **PI26.4**
 | Single Dish | 0/5 | 0% | 5 | 0 | 0 | 0 |
 | (no team) | 0/4 | 0% | 4 | 0 | 0 | 0 |
 
-## Near-term — 2/48 done (4%)
+## Near-term — 2/47 done (4%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do |
 |---|---:|---:|---:|---:|---:|---:|
 | External | 0/2 | 0% | 1 | 1 | 0 | 0 |
 | Imaging | 1/10 | 10% | 9 | 0 | 1 | 0 |
 | Infrastructure | 0/4 | 0% | 4 | 0 | 0 | 0 |
-| Management | 0/12 | 0% | 11 | 1 | 0 | 0 |
+| Management | 0/11 | 0% | 10 | 1 | 0 | 0 |
 | Pipeline | 0/7 | 0% | 7 | 0 | 0 | 0 |
 | Single Dish | 0/5 | 0% | 5 | 0 | 0 | 0 |
 | Visualization | 1/1 | 100% | 0 | 0 | 1 | 0 |
@@ -63,13 +63,14 @@ Current PI: **PI26.4**
 | Single Dish | 0/2 | 0% | 1 | 0 | 0 | 1 |
 | (no team) | 0/4 | 0% | 4 | 0 | 0 | 0 |
 
-## PI27.1 — 3/19 done (16%)
+## PI27.1 — 3/21 done (14%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do |
 |---|---:|---:|---:|---:|---:|---:|
 | Calibration | 0/3 | 0% | 3 | 0 | 0 | 0 |
-| Imaging | 3/11 | 27% | 8 | 0 | 3 | 0 |
+| Imaging | 3/12 | 25% | 9 | 0 | 3 | 0 |
 | Infrastructure | 0/1 | 0% | 1 | 0 | 0 | 0 |
+| Management | 0/1 | 0% | 1 | 0 | 0 | 0 |
 | Single Dish | 0/1 | 0% | 1 | 0 | 0 | 0 |
 | (no team) | 0/3 | 0% | 3 | 0 | 0 | 0 |
 
@@ -110,12 +111,12 @@ Current PI: **PI26.4**
 |---|---:|---:|---:|---:|---:|---:|
 | (no team) | 3/3 | 100% | 0 | 0 | 3 | 0 |
 
-## (no PI) — 12/32 done (38%)
+## (no PI) — 13/36 done (36%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do |
 |---|---:|---:|---:|---:|---:|---:|
 | External | 1/1 | 100% | 0 | 0 | 1 | 0 |
 | Imaging | 0/3 | 0% | 2 | 0 | 0 | 1 |
 | Infrastructure | 1/3 | 33% | 1 | 0 | 1 | 1 |
-| (no team) | 10/25 | 40% | 5 | 1 | 10 | 9 |
+| (no team) | 11/29 | 38% | 8 | 1 | 11 | 9 |
 

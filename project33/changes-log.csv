@@ -1694,3 +1694,9 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-02T08:05:30Z,casangi/astroviper,487,Combined Continuum+Line Imaging,project,,added,https://github.com/casangi/astroviper/issues/487
 2026-12-02T08:05:30Z,casangi/astroviper,440,find_continuum_ultra processing functions refuse more than one time or polarization,project,,added,https://github.com/casangi/astroviper/issues/440
 2026-12-03T15:25:27Z,casangi/RADPS-roadmap,258,Epic: Simulatenously running CASA-Based Pipeline workflows and RADPS Workflows,project,,added,https://github.com/casangi/RADPS-roadmap/issues/258
+2026-12-04T19:15:22Z,casangi/RADPS-roadmap,206,Epic:  Process for documentation of VIPER architecture,Program Increment,Near-term,PI27.1,https://github.com/casangi/RADPS-roadmap/issues/206
+2026-12-04T19:15:22Z,casangi/RADPS-roadmap,210,Epic: Performance Targets for Imaging,Program Increment,PI26.4,PI27.1,https://github.com/casangi/RADPS-roadmap/issues/210
+2026-12-04T19:15:22Z,casangi/astroviper,492,Ephemeris correction: direction frame conversion in single-dish imaging,project,,added,https://github.com/casangi/astroviper/issues/492
+2026-12-04T19:15:22Z,casangi/astroviper,493,Ephemeris correction: frequency frame conversion in single-dish imaging,project,,added,https://github.com/casangi/astroviper/issues/493
+2026-12-04T19:15:22Z,casangi/astroviper,85,Porting atmosphere tool to astroviper,project,,added,https://github.com/casangi/astroviper/issues/85
+2026-12-04T19:15:22Z,casangi/xradio,701,Bug: Can't convert MS to PS,project,,added,https://github.com/casangi/xradio/issues/701

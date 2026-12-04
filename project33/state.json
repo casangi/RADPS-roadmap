@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:25:27Z",
+ "generated_at": "2026-12-04T19:15:22Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -753,12 +753,12 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/206": {
    "number": 206,
-   "pi": "Near-term",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
    "team": "Management",
-   "title": "Epic:  Process for inclusion of diagrams in documents",
+   "title": "Epic:  Process for documentation of VIPER architecture",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/206"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/207": {
@@ -793,7 +793,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/210": {
    "number": 210,
-   "pi": "PI26.4",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -3761,6 +3761,26 @@
    "title": "cube_single_field_primary_beam",
    "url": "https://github.com/casangi/astroviper/issues/49"
   },
+  "https://github.com/casangi/astroviper/issues/492": {
+   "number": 492,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Ephemeris correction: direction frame conversion in single-dish imaging",
+   "url": "https://github.com/casangi/astroviper/issues/492"
+  },
+  "https://github.com/casangi/astroviper/issues/493": {
+   "number": 493,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Ephemeris correction: frequency frame conversion in single-dish imaging",
+   "url": "https://github.com/casangi/astroviper/issues/493"
+  },
   "https://github.com/casangi/astroviper/issues/51": {
    "number": 51,
    "pi": "PI-2",
@@ -3850,6 +3870,16 @@
    "team": "Imaging",
    "title": "corr_to_stokes",
    "url": "https://github.com/casangi/astroviper/issues/78"
+  },
+  "https://github.com/casangi/astroviper/issues/85": {
+   "number": 85,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Porting atmosphere tool to astroviper",
+   "url": "https://github.com/casangi/astroviper/issues/85"
   },
   "https://github.com/casangi/astroviper/issues/90": {
    "number": 90,
@@ -6420,6 +6450,16 @@
    "team": "Infrastructure",
    "title": "ASDM Backend: add weather_xds",
    "url": "https://github.com/casangi/xradio/issues/697"
+  },
+  "https://github.com/casangi/xradio/issues/701": {
+   "number": 701,
+   "pi": "",
+   "repo": "casangi/xradio",
+   "state": "OPEN",
+   "status": "Done",
+   "team": "",
+   "title": "Bug: Can't convert MS to PS",
+   "url": "https://github.com/casangi/xradio/issues/701"
   },
   "https://github.com/casangi/xradio/pull/677": {
    "number": 677,

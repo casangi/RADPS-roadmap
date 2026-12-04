@@ -15,7 +15,6 @@ Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,11,Epic: Flagging set specifi
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,201,Epic: Incorporate VIPER into SIS testing,OPEN,awells-nrao,,2026-11-05T19:46:41Z,,,https://github.com/casangi/RADPS-roadmap/issues/201
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,23,Epic: Incorporate GPU Gridder Code into Astroviper,OPEN,,Deployment Patterns,2026-10-15T15:19:01Z,,,https://github.com/casangi/RADPS-roadmap/issues/23
 Infrastructure,Backlog,Issue,casangi/graphviper,65,python-graphviz needs to be installed in addition to graphviz,OPEN,,,2026-07-21T17:28:05Z,,,https://github.com/casangi/graphviper/issues/65
-Management,Backlog,Issue,casangi/RADPS-roadmap,206,Epic:  Process for inclusion of diagrams in documents,OPEN,Jan-Willem,,2026-11-30T20:29:38Z,,,https://github.com/casangi/RADPS-roadmap/issues/206
 Management,Backlog,Issue,casangi/RADPS-roadmap,226,Epic: Develop requirements for local test infrastructure,OPEN,Jan-Willem,,2026-11-05T19:41:11Z,,,https://github.com/casangi/RADPS-roadmap/issues/226
 Management,Backlog,Issue,casangi/RADPS-roadmap,26,Epic: RADPS Program level documentation,OPEN,,,2026-10-15T15:18:31Z,,,https://github.com/casangi/RADPS-roadmap/issues/26
 Management,Backlog,Issue,casangi/RADPS-roadmap,50,Epic:  ngVLA Data Reduction Reports Use Cases,OPEN,,Data Reduction Reports,2026-11-06T19:43:36Z,,,https://github.com/casangi/RADPS-roadmap/issues/50
@@ -35,8 +34,8 @@ Pipeline,Backlog,Issue,casangi/RADPS-roadmap,29,"Epic: Demonstrate hybrid workfl
 Pipeline,Backlog,Issue,casangi/RADPS-roadmap,34,Epic:  Legacy CASA running in RADPS workflow manager,OPEN,,Deployment Patterns,2026-12-03T14:10:31Z,,,https://github.com/casangi/RADPS-roadmap/issues/34
 Pipeline,Backlog,Issue,casangi/RADPS-roadmap,35,Epic:  Legacy ALMA Pipeline running in RADPS workflow manager,OPEN,,Deployment Patterns,2026-12-03T14:10:40Z,,,https://github.com/casangi/RADPS-roadmap/issues/35
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,105,Epic:  Single-Dish Cadence imaging benchmarking,OPEN,,Imaging; Single Dish,2026-11-06T19:39:51Z,,,https://github.com/casangi/RADPS-roadmap/issues/105
-Single Dish,Backlog,Issue,casangi/RADPS-roadmap,106,Epic:  ALMA Solar Total-Power MDR benchmarking,OPEN,,Data Processing Workflows; Performance; Single Dish,2026-11-06T19:39:54Z,,,https://github.com/casangi/RADPS-roadmap/issues/106
-Single Dish,Backlog,Issue,casangi/RADPS-roadmap,118,Epic: Prototype ALMA Solar TP MDR workflow integration,OPEN,,Single Dish,2026-11-24T04:50:08Z,,,https://github.com/casangi/RADPS-roadmap/issues/118
+Single Dish,Backlog,Issue,casangi/RADPS-roadmap,106,Epic:  ALMA Solar Total-Power MDR benchmarking,OPEN,,Data Processing Workflows; Performance; Single Dish,2026-12-04T02:49:34Z,,,https://github.com/casangi/RADPS-roadmap/issues/106
+Single Dish,Backlog,Issue,casangi/RADPS-roadmap,118,Epic: Prototype ALMA Solar TP MDR workflow integration,OPEN,,Single Dish,2026-12-04T02:50:12Z,,,https://github.com/casangi/RADPS-roadmap/issues/118
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,86,Epic:  Assessment of dependency on libsakura,OPEN,,Single Dish,2026-11-06T19:37:33Z,,,https://github.com/casangi/RADPS-roadmap/issues/86
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,88,Epic:  Single-Dish baseline subtraction domain code - Polynominal fitting,OPEN,,Single Dish,2026-11-06T19:39:06Z,,,https://github.com/casangi/RADPS-roadmap/issues/88
 Visualization,Done,Issue,casangi/cubevis,5,use xradio to load msv4 data,CLOSED,schiebel,,2026-11-19T20:04:46Z,2026-11-19T20:01:39Z,casangi/RADPS-roadmap#220,https://github.com/casangi/cubevis/issues/5
