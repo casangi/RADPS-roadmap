@@ -1700,3 +1700,8 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-04T19:15:22Z,casangi/astroviper,493,Ephemeris correction: frequency frame conversion in single-dish imaging,project,,added,https://github.com/casangi/astroviper/issues/493
 2026-12-04T19:15:22Z,casangi/astroviper,85,Porting atmosphere tool to astroviper,project,,added,https://github.com/casangi/astroviper/issues/85
 2026-12-04T19:15:22Z,casangi/xradio,701,Bug: Can't convert MS to PS,project,,added,https://github.com/casangi/xradio/issues/701
+2026-12-05T18:50:07Z,casangi/xradio,651,ASDM Backend: ensure multi-field/source partitions work well (mosaics),Status,In progress,Done,https://github.com/casangi/xradio/issues/651
+2026-12-05T18:50:07Z,casangi/xradio,651,ASDM Backend: ensure multi-field/source partitions work well (mosaics),state,OPEN,CLOSED,https://github.com/casangi/xradio/issues/651
+2026-12-05T18:50:07Z,casangi/xradio,701,Bug: Can't convert MS to PS,Status,Done,In progress,https://github.com/casangi/xradio/issues/701
+2026-12-05T18:50:07Z,casangi/xradio,701,Bug: Can't convert MS to PS,Program Increment,,PI26.4,https://github.com/casangi/xradio/issues/701
+2026-12-05T18:50:07Z,casangi/xradio,701,Bug: Can't convert MS to PS,Team,,Infrastructure,https://github.com/casangi/xradio/issues/701

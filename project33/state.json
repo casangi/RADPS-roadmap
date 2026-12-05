@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:13:33Z",
+ "generated_at": "2026-12-05T18:50:07Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -6265,8 +6265,8 @@
    "number": 651,
    "pi": "PI26.4",
    "repo": "casangi/xradio",
-   "state": "OPEN",
-   "status": "In progress",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "ASDM Backend: ensure multi-field/source partitions work well (mosaics)",
    "url": "https://github.com/casangi/xradio/issues/651"
@@ -6453,11 +6453,11 @@
   },
   "https://github.com/casangi/xradio/issues/701": {
    "number": 701,
-   "pi": "",
+   "pi": "PI26.4",
    "repo": "casangi/xradio",
    "state": "OPEN",
-   "status": "Done",
-   "team": "",
+   "status": "In progress",
+   "team": "Infrastructure",
    "title": "Bug: Can't convert MS to PS",
    "url": "https://github.com/casangi/xradio/issues/701"
   },

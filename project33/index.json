@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:13:33Z",
+  "generated_at": "2026-12-05T18:50:07Z",
   "project": {
     "org": "casangi",
     "number": 33,
@@ -420,11 +420,11 @@
         }
       },
       "Infrastructure": {
-        "total": 120,
-        "done": 72,
+        "total": 121,
+        "done": 73,
         "by_status": {
           "Backlog": 24,
-          "Done": 72,
+          "Done": 73,
           "In progress": 22,
           "Won't Do": 2
         }
@@ -595,11 +595,11 @@
         }
       },
       "(no team)": {
-        "total": 29,
-        "done": 11,
+        "total": 28,
+        "done": 10,
         "by_status": {
           "Backlog": 8,
-          "Done": 11,
+          "Done": 10,
           "In progress": 1,
           "Won't Do": 9
         }
