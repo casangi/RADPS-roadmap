@@ -115,7 +115,7 @@ Infrastructure,Backlog,Issue,casangi/testviper,82,Reduce gh-pages artifact size,
 Infrastructure,Backlog,Issue,casangi/toolviper,85,Dependency cleanup,OPEN,,,2026-11-10T16:53:15Z,,,https://github.com/casangi/toolviper/issues/85
 Infrastructure,Backlog,Issue,casangi/xradio,594,Discuss modifications with partners,OPEN,,,2026-11-10T16:52:06Z,,casangi/xradio#577,https://github.com/casangi/xradio/issues/594
 Infrastructure,Backlog,Issue,casangi/xradio,598,Improve Memory Performance --Implementation,OPEN,enrique-alma-eso,,2026-11-10T16:53:01Z,,casangi/xradio#577,https://github.com/casangi/xradio/issues/598
-Infrastructure,Backlog,Issue,casangi/xradio,613,ASDM backend: ensure BDFs are loaded correctly for single dish ASDMs,OPEN,FedeMPouzols,enhancement,2026-11-10T16:50:43Z,,casangi/xradio#591,https://github.com/casangi/xradio/issues/613
+Infrastructure,Backlog,Issue,casangi/xradio,613,ASDM backend: ensure BDFs are loaded correctly for single dish ASDMs,OPEN,FedeMPouzols,enhancement,2026-12-06T19:20:25Z,,casangi/xradio#591,https://github.com/casangi/xradio/issues/613
 Infrastructure,Backlog,Issue,casangi/xradio,671,ASDM backend: time values labelled unix/tai read 8 s late,OPEN,FedeMPouzols,bug,2026-11-04T15:54:31Z,,casangi/xradio#689,https://github.com/casangi/xradio/issues/671
 Infrastructure,Backlog,Issue,casangi/xradio,689,ASDM backend: cross-compare several details with importasdm,OPEN,FedeMPouzols,,2026-11-10T16:52:56Z,,,https://github.com/casangi/xradio/issues/689
 Infrastructure,Done,Issue,casangi/RADPS-roadmap,133,"Epic:  Reduce, Reuse, Recycle experiment",CLOSED,Jan-Willem smcastro,Imaging; AI,2026-11-10T16:50:53Z,2026-10-19T21:30:31Z,,https://github.com/casangi/RADPS-roadmap/issues/133
