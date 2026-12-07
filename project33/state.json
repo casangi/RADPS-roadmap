@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:57:56Z",
+ "generated_at": "2026-12-07T23:53:36Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -3615,8 +3615,8 @@
    "number": 455,
    "pi": "",
    "repo": "casangi/astroviper",
-   "state": "OPEN",
-   "status": "Backlog",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "",
    "title": "Decompose the observation time axis into solution intervals that scan boundaries",
    "url": "https://github.com/casangi/astroviper/issues/455"
@@ -3780,6 +3780,56 @@
    "team": "",
    "title": "Ephemeris correction: frequency frame conversion in single-dish imaging",
    "url": "https://github.com/casangi/astroviper/issues/493"
+  },
+  "https://github.com/casangi/astroviper/issues/494": {
+   "number": 494,
+   "pi": "PI26.4",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "sky_model_image: a blurred crescent needs about 3 \u00d7 n_nodes planes of memory (\u224829 GiB at 2048\u00b2)",
+   "url": "https://github.com/casangi/astroviper/issues/494"
+  },
+  "https://github.com/casangi/astroviper/issues/495": {
+   "number": 495,
+   "pi": "PI26.4",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Asp models of a noiseless, positive Cygnus A carry 38\u201355 Jy of negative flux: expected, and from which components?",
+   "url": "https://github.com/casangi/astroviper/issues/495"
+  },
+  "https://github.com/casangi/astroviper/issues/496": {
+   "number": 496,
+   "pi": "PI26.4",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "image_cube_single_field: optionally keep the dirty image",
+   "url": "https://github.com/casangi/astroviper/issues/496"
+  },
+  "https://github.com/casangi/astroviper/issues/497": {
+   "number": 497,
+   "pi": "PI26.4",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "",
+   "team": "Imaging",
+   "title": "simulate_processing_set: optional flagging of shadowed samples",
+   "url": "https://github.com/casangi/astroviper/issues/497"
+  },
+  "https://github.com/casangi/astroviper/issues/498": {
+   "number": 498,
+   "pi": "PI26.4",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Imager stores fail xradio's check_image: role and type `sky_primary_beam_corrected`",
+   "url": "https://github.com/casangi/astroviper/issues/498"
   },
   "https://github.com/casangi/astroviper/issues/51": {
    "number": 51,
@@ -6455,11 +6505,41 @@
    "number": 701,
    "pi": "PI26.4",
    "repo": "casangi/xradio",
-   "state": "OPEN",
-   "status": "In progress",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "Bug: Can't convert MS to PS",
    "url": "https://github.com/casangi/xradio/issues/701"
+  },
+  "https://github.com/casangi/xradio/issues/705": {
+   "number": 705,
+   "pi": "PI26.4",
+   "repo": "casangi/xradio",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Calibration",
+   "title": "Bug: open_ps dominates runtime",
+   "url": "https://github.com/casangi/xradio/issues/705"
+  },
+  "https://github.com/casangi/xradio/issues/706": {
+   "number": 706,
+   "pi": "PI26.4",
+   "repo": "casangi/xradio",
+   "state": "OPEN",
+   "status": "In progress",
+   "team": "Infrastructure",
+   "title": "msv2 engine: chunked reads still slower than xarray-ms when a tile holds all channels, and on repeat opens",
+   "url": "https://github.com/casangi/xradio/issues/706"
+  },
+  "https://github.com/casangi/xradio/issues/708": {
+   "number": 708,
+   "pi": "PI26.4",
+   "repo": "casangi/xradio",
+   "state": "OPEN",
+   "status": "In progress",
+   "team": "Infrastructure",
+   "title": "FITS and casa table image improvements",
+   "url": "https://github.com/casangi/xradio/issues/708"
   },
   "https://github.com/casangi/xradio/pull/677": {
    "number": 677,

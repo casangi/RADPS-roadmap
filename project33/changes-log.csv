@@ -1705,3 +1705,15 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-05T18:50:07Z,casangi/xradio,701,Bug: Can't convert MS to PS,Status,Done,In progress,https://github.com/casangi/xradio/issues/701
 2026-12-05T18:50:07Z,casangi/xradio,701,Bug: Can't convert MS to PS,Program Increment,,PI26.4,https://github.com/casangi/xradio/issues/701
 2026-12-05T18:50:07Z,casangi/xradio,701,Bug: Can't convert MS to PS,Team,,Infrastructure,https://github.com/casangi/xradio/issues/701
+2026-12-07T23:53:36Z,casangi/astroviper,455,Decompose the observation time axis into solution intervals that scan boundaries,Status,Backlog,Done,https://github.com/casangi/astroviper/issues/455
+2026-12-07T23:53:36Z,casangi/astroviper,455,Decompose the observation time axis into solution intervals that scan boundaries,state,OPEN,CLOSED,https://github.com/casangi/astroviper/issues/455
+2026-12-07T23:53:36Z,casangi/xradio,701,Bug: Can't convert MS to PS,Status,In progress,Done,https://github.com/casangi/xradio/issues/701
+2026-12-07T23:53:36Z,casangi/xradio,701,Bug: Can't convert MS to PS,state,OPEN,CLOSED,https://github.com/casangi/xradio/issues/701
+2026-12-07T23:53:36Z,casangi/xradio,705,Bug: open_ps dominates runtime,project,,added,https://github.com/casangi/xradio/issues/705
+2026-12-07T23:53:36Z,casangi/xradio,708,FITS and casa table image improvements,project,,added,https://github.com/casangi/xradio/issues/708
+2026-12-07T23:53:36Z,casangi/xradio,706,"msv2 engine: chunked reads still slower than xarray-ms when a tile holds all channels, and on repeat opens",project,,added,https://github.com/casangi/xradio/issues/706
+2026-12-07T23:53:36Z,casangi/astroviper,498,Imager stores fail xradio's check_image: role and type `sky_primary_beam_corrected`,project,,added,https://github.com/casangi/astroviper/issues/498
+2026-12-07T23:53:36Z,casangi/astroviper,496,image_cube_single_field: optionally keep the dirty image,project,,added,https://github.com/casangi/astroviper/issues/496
+2026-12-07T23:53:36Z,casangi/astroviper,497,simulate_processing_set: optional flagging of shadowed samples,project,,added,https://github.com/casangi/astroviper/issues/497
+2026-12-07T23:53:36Z,casangi/astroviper,495,"Asp models of a noiseless, positive Cygnus A carry 38–55 Jy of negative flux: expected, and from which components?",project,,added,https://github.com/casangi/astroviper/issues/495
+2026-12-07T23:53:36Z,casangi/astroviper,494,sky_model_image: a blurred crescent needs about 3 × n_nodes planes of memory (≈29 GiB at 2048²),project,,added,https://github.com/casangi/astroviper/issues/494
