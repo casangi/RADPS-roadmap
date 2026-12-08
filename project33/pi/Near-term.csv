@@ -36,6 +36,8 @@ Pipeline,Backlog,Issue,casangi/RADPS-roadmap,35,Epic:  Legacy ALMA Pipeline runn
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,105,Epic:  Single-Dish Cadence imaging benchmarking,OPEN,,Imaging; Single Dish,2026-11-06T19:39:51Z,,,https://github.com/casangi/RADPS-roadmap/issues/105
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,106,Epic:  ALMA Solar Total-Power MDR benchmarking,OPEN,,Data Processing Workflows; Performance; Single Dish,2026-12-04T02:49:34Z,,,https://github.com/casangi/RADPS-roadmap/issues/106
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,118,Epic: Prototype ALMA Solar TP MDR workflow integration,OPEN,,Single Dish,2026-12-04T02:50:12Z,,,https://github.com/casangi/RADPS-roadmap/issues/118
+Single Dish,Backlog,Issue,casangi/RADPS-roadmap,252,Epic: Implement image analysis capability for Solar TP MDR usecase,OPEN,,Image Analysis; Single Dish,2026-11-24T04:26:38Z,,,https://github.com/casangi/RADPS-roadmap/issues/252
+Single Dish,Backlog,Issue,casangi/RADPS-roadmap,253,Epic: Functionality equivalent to CASA's atmosphere tool,OPEN,,Calibration; Single Dish,2026-12-08T00:21:09Z,,,https://github.com/casangi/RADPS-roadmap/issues/253
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,86,Epic:  Assessment of dependency on libsakura,OPEN,,Single Dish,2026-11-06T19:37:33Z,,,https://github.com/casangi/RADPS-roadmap/issues/86
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,88,Epic:  Single-Dish baseline subtraction domain code - Polynominal fitting,OPEN,,Single Dish,2026-11-06T19:39:06Z,,,https://github.com/casangi/RADPS-roadmap/issues/88
 Visualization,Done,Issue,casangi/cubevis,5,use xradio to load msv4 data,CLOSED,schiebel,,2026-11-19T20:04:46Z,2026-11-19T20:01:39Z,casangi/RADPS-roadmap#220,https://github.com/casangi/cubevis/issues/5
@@ -44,5 +46,4 @@ Visualization,Done,Issue,casangi/cubevis,5,use xradio to load msv4 data,CLOSED,s
 ,Backlog,Issue,casangi/RADPS-roadmap,240,Epic: Detailed science validation auto-multithresh,OPEN,,,2026-11-19T14:54:13Z,,,https://github.com/casangi/RADPS-roadmap/issues/240
 ,Backlog,Issue,casangi/RADPS-roadmap,241,Epic: Detailed science validation of uv continuum subtraction,OPEN,,,2026-11-19T14:54:15Z,,,https://github.com/casangi/RADPS-roadmap/issues/241
 ,Backlog,Issue,casangi/RADPS-roadmap,244,Epic: Continuum Imaging Test Campaign on Real Data,OPEN,,,2026-11-19T15:54:46Z,,,https://github.com/casangi/RADPS-roadmap/issues/244
-,Backlog,Issue,casangi/RADPS-roadmap,253,Epic: Functionality equivalent to CASA's atmosphere tool,OPEN,,Calibration; Single Dish,2026-12-02T02:25:58Z,,,https://github.com/casangi/RADPS-roadmap/issues/253
 ,Backlog,Issue,casangi/RADPS-roadmap,255,Epic: GOUS IMAGING PLACEHOLDER,OPEN,,,2026-11-30T18:50:49Z,,,https://github.com/casangi/RADPS-roadmap/issues/255

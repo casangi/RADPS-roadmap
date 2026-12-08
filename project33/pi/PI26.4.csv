@@ -229,6 +229,7 @@ Management,In progress,Issue,casangi/RADPS-roadmap,219,Epic: AI Usage,OPEN,Jan-W
 Management,In progress,Issue,casangi/radps-sccb,2,SCCB: Add full polarization imaging to RADPS-ALMA project scope,OPEN,sspitale,,2026-10-21T17:20:32Z,,,https://github.com/casangi/radps-sccb/issues/2
 Management,In progress,Issue,casangi/radpsdocs,25,Initiate RADPS memo series,OPEN,aakepley,Memo Series,2026-04-28T17:21:14Z,,casangi/RADPS-roadmap#25,https://github.com/casangi/radpsdocs/issues/25
 Pipeline,Done,Issue,casangi/radps-context,15,Decide logical components and architecture style,OPEN,krlberry sbooth-nrao,,2026-11-30T20:02:21Z,,casangi/RADPS-roadmap#207,https://github.com/casangi/radps-context/issues/15
+Single Dish,Backlog,Issue,casangi/RADPS-roadmap,249,Epic:  Generate Tsys calibration prototype,OPEN,,Single Dish,2026-11-24T02:31:32Z,,,https://github.com/casangi/RADPS-roadmap/issues/249
 Single Dish,Backlog,Issue,casangi/astroviper,118,SD Calibration: Tsys calibration prototype,OPEN,,Single Dish,2025-10-01T18:40:33Z,,casangi/astroviper#121,https://github.com/casangi/astroviper/issues/118
 Single Dish,Backlog,Issue,casangi/astroviper,119,SD Calibration: K2Jy calibration prototype,OPEN,,Single Dish,2025-10-01T18:40:23Z,,casangi/astroviper#121,https://github.com/casangi/astroviper/issues/119
 Single Dish,Backlog,Issue,casangi/astroviper,120,SD Calibration: Sky calibration prototype,OPEN,jrhosk tnakazato,Single Dish,2026-10-16T00:36:39Z,,casangi/RADPS-roadmap#85,https://github.com/casangi/astroviper/issues/120
@@ -242,4 +243,3 @@ Single Dish,Done,Issue,casangi/astroviper,115,primitive single-dish imaging prot
 Single Dish,In progress,Issue,casangi/RADPS-roadmap,223,Epic: Advanced single-dish cube imaging,OPEN,,Single Dish,2026-11-06T19:40:56Z,,,https://github.com/casangi/RADPS-roadmap/issues/223
 Single Dish,In progress,Issue,casangi/RADPS-roadmap,85,"Epic:  Single-Dish Calibration domain code - ""ps"" calibration",OPEN,,Calibration; Single Dish,2026-11-24T02:18:50Z,,,https://github.com/casangi/RADPS-roadmap/issues/85
 Single Dish,In progress,Issue,casangi/flowviper,11,single dish workflow notebooks,OPEN,jrhosk,documentation,2026-09-30T23:48:06Z,,,https://github.com/casangi/flowviper/issues/11
-,Backlog,Issue,casangi/RADPS-roadmap,249,Epic:  Generate Tsys calibration prototype,OPEN,,Single Dish,2026-11-24T02:31:32Z,,,https://github.com/casangi/RADPS-roadmap/issues/249

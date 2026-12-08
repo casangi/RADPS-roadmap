@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:53:36Z",
+  "generated_at": "2026-12-08T02:37:31Z",
   "project": {
     "org": "casangi",
     "number": 33,
@@ -236,10 +236,10 @@
         }
       },
       "Single Dish": {
-        "total": 5,
+        "total": 7,
         "done": 0,
         "by_status": {
-          "Backlog": 5
+          "Backlog": 7
         }
       },
       "Visualization": {
@@ -250,10 +250,10 @@
         }
       },
       "(no team)": {
-        "total": 7,
+        "total": 6,
         "done": 0,
         "by_status": {
-          "Backlog": 7
+          "Backlog": 6
         }
       }
     },
@@ -288,13 +288,6 @@
         }
       },
       "Single Dish": {
-        "total": 1,
-        "done": 0,
-        "by_status": {
-          "Backlog": 1
-        }
-      },
-      "(no team)": {
         "total": 3,
         "done": 0,
         "by_status": {
@@ -447,19 +440,12 @@
         }
       },
       "Single Dish": {
-        "total": 13,
+        "total": 14,
         "done": 1,
         "by_status": {
-          "Backlog": 9,
+          "Backlog": 10,
           "Done": 1,
           "In progress": 3
-        }
-      },
-      "(no team)": {
-        "total": 1,
-        "done": 0,
-        "by_status": {
-          "Backlog": 1
         }
       }
     },

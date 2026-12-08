@@ -1717,3 +1717,9 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-07T23:53:36Z,casangi/astroviper,497,simulate_processing_set: optional flagging of shadowed samples,project,,added,https://github.com/casangi/astroviper/issues/497
 2026-12-07T23:53:36Z,casangi/astroviper,495,"Asp models of a noiseless, positive Cygnus A carry 38–55 Jy of negative flux: expected, and from which components?",project,,added,https://github.com/casangi/astroviper/issues/495
 2026-12-07T23:53:36Z,casangi/astroviper,494,sky_model_image: a blurred crescent needs about 3 × n_nodes planes of memory (≈29 GiB at 2048²),project,,added,https://github.com/casangi/astroviper/issues/494
+2026-12-08T02:37:31Z,casangi/RADPS-roadmap,249,Epic:  Generate Tsys calibration prototype,Team,,Single Dish,https://github.com/casangi/RADPS-roadmap/issues/249
+2026-12-08T02:37:31Z,casangi/RADPS-roadmap,250,Epic:  Generate amplitude calibration prototype,Team,,Single Dish,https://github.com/casangi/RADPS-roadmap/issues/250
+2026-12-08T02:37:31Z,casangi/RADPS-roadmap,251,Epic: Implement applycal prototype for single-dish usecase,Team,,Single Dish,https://github.com/casangi/RADPS-roadmap/issues/251
+2026-12-08T02:37:31Z,casangi/RADPS-roadmap,252,Epic: Implement image analysis capability for Solar TP MDR usecase,Program Increment,PI27.1,Near-term,https://github.com/casangi/RADPS-roadmap/issues/252
+2026-12-08T02:37:31Z,casangi/RADPS-roadmap,252,Epic: Implement image analysis capability for Solar TP MDR usecase,Team,,Single Dish,https://github.com/casangi/RADPS-roadmap/issues/252
+2026-12-08T02:37:31Z,casangi/RADPS-roadmap,253,Epic: Functionality equivalent to CASA's atmosphere tool,Team,,Single Dish,https://github.com/casangi/RADPS-roadmap/issues/253

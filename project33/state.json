@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:53:36Z",
+ "generated_at": "2026-12-08T02:37:31Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -1107,7 +1107,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Single Dish",
    "title": "Epic:  Generate Tsys calibration prototype",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/249"
   },
@@ -1127,7 +1127,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Single Dish",
    "title": "Epic:  Generate amplitude calibration prototype",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/250"
   },
@@ -1137,17 +1137,17 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Single Dish",
    "title": "Epic: Implement applycal prototype for single-dish usecase",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/251"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/252": {
    "number": 252,
-   "pi": "PI27.1",
+   "pi": "Near-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Single Dish",
    "title": "Epic: Implement image analysis capability for Solar TP MDR usecase",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/252"
   },
@@ -1157,7 +1157,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Single Dish",
    "title": "Epic: Functionality equivalent to CASA's atmosphere tool",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/253"
   },
