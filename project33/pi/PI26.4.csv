@@ -1,12 +1,12 @@
 team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,parent,url
 Calibration,Backlog,Issue,casangi/xradio,705,Bug: open_ps dominates runtime,OPEN,,,2026-12-07T10:55:16Z,,,https://github.com/casangi/xradio/issues/705
 Calibration,Done,Issue,casangi/astroviper,288,Refactor to match the new module structure,CLOSED,dessmalljive,,2026-11-18T10:15:47Z,2026-11-18T10:15:46Z,casangi/astroviper#283,https://github.com/casangi/astroviper/issues/288
-Calibration,In progress,Issue,casangi/RADPS-roadmap,216,Epic: Astrohack PI26.4 placeholder,OPEN,vsmagalhaes,,2026-11-10T16:49:18Z,,,https://github.com/casangi/RADPS-roadmap/issues/216
+Calibration,In progress,Issue,casangi/RADPS-roadmap,216,Epic: Astrohack PI26.4 placeholder,OPEN,vsmagalhaes,,2026-12-08T23:44:48Z,,,https://github.com/casangi/RADPS-roadmap/issues/216
 Calibration,In progress,Issue,casangi/RADPS-roadmap,4,Epic: Calibration dataset specifications,OPEN,Jan-Willem vsmagalhaes gmoellen dessmalljive,Calibration; Data Schemas,2026-11-19T15:26:12Z,,,https://github.com/casangi/RADPS-roadmap/issues/4
 Calibration,In progress,Issue,casangi/astroviper,283,Epic: Fringe fitting prototype,OPEN,dessmalljive,,2026-11-10T16:49:31Z,,,https://github.com/casangi/astroviper/issues/283
 Calibration,In progress,Issue,casangi/xradio,545,"Add a schema to xradio for calibration data, paralleling the one for MSv4",OPEN,dessmalljive,documentation; Calibration Data Schema,2026-11-10T16:49:28Z,,casangi/RADPS-roadmap#4,https://github.com/casangi/xradio/issues/545
 Calibration,In progress,Issue,casangi/xradio,547,Creation of calibration datatree use case list.,OPEN,gmoellen,documentation; Calibration Data Schema,2026-11-10T16:49:23Z,,casangi/RADPS-roadmap#4,https://github.com/casangi/xradio/issues/547
-External,In progress,Issue,casangi/RADPS-roadmap,33,Epic: Xradio images in CARTA,OPEN,,Visualization,2026-11-10T16:54:12Z,,,https://github.com/casangi/RADPS-roadmap/issues/33
+External,In progress,Issue,casangi/RADPS-roadmap,33,Epic: Xradio images in CARTA,OPEN,,Visualization,2026-12-08T23:45:05Z,,,https://github.com/casangi/RADPS-roadmap/issues/33
 Imaging,,Issue,casangi/astroviper,497,simulate_processing_set: optional flagging of shadowed samples,OPEN,Jan-Willem,,2026-12-07T22:08:15Z,,,https://github.com/casangi/astroviper/issues/497
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,8,Epic: Imaging-related Visibility Manipulation,OPEN,,Visibility Manipulation,2026-11-19T15:23:18Z,,,https://github.com/casangi/RADPS-roadmap/issues/8
 Imaging,Backlog,Issue,casangi/astroviper,263,port Zernike polynominal fitting code from astrohack,OPEN,,,2026-08-10T20:47:37Z,,casangi/RADPS-roadmap#10,https://github.com/casangi/astroviper/issues/263
@@ -91,7 +91,7 @@ Imaging,Done,Issue,casangi/xradio,608,Review definition UVW Coordinates,CLOSED,J
 Imaging,Done,Issue,casangi/xradio,688,Image schema: complex voltage pattern of an antenna,CLOSED,Jan-Willem,,2026-11-10T14:10:22Z,2026-11-10T14:10:22Z,,https://github.com/casangi/xradio/issues/688
 Imaging,In progress,Issue,casangi/RADPS-roadmap,10,Epic: Mosaic Cube Imaging Distributed Application,OPEN,,Imaging,2026-11-10T16:47:39Z,,,https://github.com/casangi/RADPS-roadmap/issues/10
 Imaging,In progress,Issue,casangi/RADPS-roadmap,14,Epic: Multi-term Continuum Imaging,OPEN,,Imaging; Algorithms,2026-11-10T16:46:56Z,,,https://github.com/casangi/RADPS-roadmap/issues/14
-Imaging,In progress,Issue,casangi/RADPS-roadmap,270,Epic: AstroVIPER Cube Imaging Benchmarking at NRAO,OPEN,Jan-Willem,,2026-12-08T21:50:16Z,,,https://github.com/casangi/RADPS-roadmap/issues/270
+Imaging,In progress,Issue,casangi/RADPS-roadmap,270,Epic: AstroVIPER Cube Imaging Benchmarking at NRAO,OPEN,Jan-Willem,,2026-12-08T23:44:35Z,,,https://github.com/casangi/RADPS-roadmap/issues/270
 Imaging,In progress,Issue,casangi/astroviper,245,Decide on test case(s) to use for continuum imaging performance experiments,OPEN,aakepley,,2026-12-04T20:31:58Z,,casangi/RADPS-roadmap#202,https://github.com/casangi/astroviper/issues/245
 Imaging,In progress,Issue,casangi/astroviper,269,Epic: Imaging Refactor,OPEN,Kitchi Jan-Willem kgolap taktsutsumi hmuellergoe,,2026-11-19T15:16:52Z,,,https://github.com/casangi/astroviper/issues/269
 Imaging,In progress,Issue,casangi/astroviper,295,"Simulation From ""First Principles"" for Cube and Continuum Imaging",OPEN,Jan-Willem hmuellergoe,Unit Tests,2026-12-01T14:10:40Z,,,https://github.com/casangi/astroviper/issues/295
