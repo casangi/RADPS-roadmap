@@ -1723,3 +1723,39 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-08T02:37:31Z,casangi/RADPS-roadmap,252,Epic: Implement image analysis capability for Solar TP MDR usecase,Program Increment,PI27.1,Near-term,https://github.com/casangi/RADPS-roadmap/issues/252
 2026-12-08T02:37:31Z,casangi/RADPS-roadmap,252,Epic: Implement image analysis capability for Solar TP MDR usecase,Team,,Single Dish,https://github.com/casangi/RADPS-roadmap/issues/252
 2026-12-08T02:37:31Z,casangi/RADPS-roadmap,253,Epic: Functionality equivalent to CASA's atmosphere tool,Team,,Single Dish,https://github.com/casangi/RADPS-roadmap/issues/253
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,144,Epic: Spectrum within a mask,Program Increment,PI27.1,PI26.4,https://github.com/casangi/RADPS-roadmap/issues/144
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,145,Epic:  Integrate findcont into RADPS,Program Increment,PI27.1,PI26.4,https://github.com/casangi/RADPS-roadmap/issues/145
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,84,Epic:  Ephemeris Imaging workflow,Program Increment,Far-term,Mid-term,https://github.com/casangi/RADPS-roadmap/issues/84
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,34,Epic:  Legacy CASA running in RADPS workflow manager,Program Increment,Near-term,PI27.1,https://github.com/casangi/RADPS-roadmap/issues/34
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,35,Epic:  Legacy ALMA Pipeline running in RADPS workflow manager,Program Increment,Near-term,PI27.2,https://github.com/casangi/RADPS-roadmap/issues/35
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,8,Epic: Imaging-related Visibility Manipulation,Program Increment,Near-term,PI26.4,https://github.com/casangi/RADPS-roadmap/issues/8
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,207,Epic:  Logical Workflow Design and Prototyping,Program Increment,Near-term,PI27.1,https://github.com/casangi/RADPS-roadmap/issues/207
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,270,Epic: AstroVIPER Cube Imaging Benchmarking at NRAO,project,,added,https://github.com/casangi/RADPS-roadmap/issues/270
+2026-12-08T21:58:37Z,casangi/xradio,613,ASDM backend: ensure BDFs are loaded correctly for single dish ASDMs,Status,Backlog,In progress,https://github.com/casangi/xradio/issues/613
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,227,Epic: Continuum Polarization Imaging ,Team,,Imaging,https://github.com/casangi/RADPS-roadmap/issues/227
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,228,Epic: Cube Polarization Imaging,Team,,Imaging,https://github.com/casangi/RADPS-roadmap/issues/228
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,229,Epic: QA for Continuum Polarization Imaging,Team,,Imaging,https://github.com/casangi/RADPS-roadmap/issues/229
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,239,Epic: Detailed science validation of find_continuum,Team,,Imaging,https://github.com/casangi/RADPS-roadmap/issues/239
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,240,Epic: Detailed science validation auto-multithresh,Team,,Imaging,https://github.com/casangi/RADPS-roadmap/issues/240
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,241,Epic: Detailed science validation of uv continuum subtraction,Team,,Imaging,https://github.com/casangi/RADPS-roadmap/issues/241
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,243,Epic: interface to existing msv2 calibration tables,Team,,Calibration,https://github.com/casangi/RADPS-roadmap/issues/243
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,244,Epic: Test Campaign 1 -  Imaging Work Flow on Real ALMA Data,Team,,Imaging,https://github.com/casangi/RADPS-roadmap/issues/244
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,246,Epic: Solve for complex gain with time,Team,,Calibration,https://github.com/casangi/RADPS-roadmap/issues/246
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,254,Epic: Multi-workflow orchestration performance,Program Increment,Near-term,PI27.2,https://github.com/casangi/RADPS-roadmap/issues/254
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,255,Epic: Imaging workflow for data from multiple arrays and configurations,Program Increment,Near-term,Far-term,https://github.com/casangi/RADPS-roadmap/issues/255
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,256,Epic: Antenna Response Models,Team,,Imaging,https://github.com/casangi/RADPS-roadmap/issues/256
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,258,Epic: Simulatenously running CASA-Based Pipeline workflows and RADPS Workflows,Program Increment,Near-term,PI27.2,https://github.com/casangi/RADPS-roadmap/issues/258
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,259,Epic: Analyze how to incorporate existing IF Calibration Pipeline heuristics into RADIO architecture,project,,added,https://github.com/casangi/RADPS-roadmap/issues/259
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,260,Feature: Mosaic Phase Shift,project,,added,https://github.com/casangi/RADPS-roadmap/issues/260
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,261,Epic: Polarization Imaging workflow,project,,added,https://github.com/casangi/RADPS-roadmap/issues/261
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,262,Epic: Image data from arrays with two different dish diameters,project,,added,https://github.com/casangi/RADPS-roadmap/issues/262
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,263,Epic: Image data from multiple IF arrays and total power data together,project,,added,https://github.com/casangi/RADPS-roadmap/issues/263
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,264,Epic:  Heuristics for combining data taken in two different configuration of the same array,project,,added,https://github.com/casangi/RADPS-roadmap/issues/264
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,265,Epic: Heuristics for combining data taken in two different arrays,project,,added,https://github.com/casangi/RADPS-roadmap/issues/265
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,266,Epic: Heuristics for combining and imaging interferometric and total power data together,project,,added,https://github.com/casangi/RADPS-roadmap/issues/266
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,267,Epic: Imaging Workflow for imaging interferometric data and total power data together,project,,added,https://github.com/casangi/RADPS-roadmap/issues/267
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,268,Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data,project,,added,https://github.com/casangi/RADPS-roadmap/issues/268
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,269,Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data,project,,added,https://github.com/casangi/RADPS-roadmap/issues/269
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,15,Epic: Auto-multithresh scaling,project,present,removed,https://github.com/casangi/RADPS-roadmap/issues/15
+2026-12-08T21:58:37Z,casangi/RADPS-roadmap,247,Epic: Continuum Polarization Imaging Workflow,project,present,removed,https://github.com/casangi/RADPS-roadmap/issues/247
+2026-12-08T21:58:37Z,casangi/RADPS,96,Epic: AstroVIPER Cube Imaging Benchmarking at NRAO,project,present,removed,https://github.com/casangi/RADPS/issues/96

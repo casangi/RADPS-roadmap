@@ -11,11 +11,11 @@ Imaging,Backlog,Issue,casangi/RADPS-roadmap,210,Epic: Performance Targets for Im
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,238,Epic:  Define parameters for worst case ALMA WSU continuum imaging,OPEN,aakepley,Imaging,2026-11-17T20:44:52Z,,,https://github.com/casangi/RADPS-roadmap/issues/238
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,27,Epic: MVP IF MOUS Imaging Workflow,OPEN,Jan-Willem,Data Processing Workflows,2026-12-01T21:31:35Z,,,https://github.com/casangi/RADPS-roadmap/issues/27
 Imaging,Backlog,Issue,casangi/astroviper,286,Fix plotting in iteration controller notebooks,OPEN,,Fundamental Core Function,2026-11-12T18:10:17Z,,,https://github.com/casangi/astroviper/issues/286
-Imaging,Done,Issue,casangi/RADPS-roadmap,144,Epic: Spectrum within a mask,CLOSED,,Image Analysis,2026-11-19T15:45:00Z,2026-11-19T15:45:00Z,,https://github.com/casangi/RADPS-roadmap/issues/144
-Imaging,Done,Issue,casangi/RADPS-roadmap,145,Epic:  Integrate findcont into RADPS,CLOSED,,Image Analysis; Data Processing Workflows,2026-11-19T14:43:18Z,2026-11-19T14:43:05Z,,https://github.com/casangi/RADPS-roadmap/issues/145
 Imaging,Done,Issue,casangi/RADPS-roadmap,20,Epic: Image Moments,CLOSED,,Image Analysis,2026-11-19T14:39:59Z,2026-11-19T14:39:59Z,,https://github.com/casangi/RADPS-roadmap/issues/20
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,13,Epic: Flagging task scaling,OPEN,,Flagging; Performance,2026-11-03T17:47:35Z,,,https://github.com/casangi/RADPS-roadmap/issues/13
 Management,Backlog,Issue,casangi/RADPS-roadmap,206,Epic:  Process for documentation of VIPER architecture,OPEN,Jan-Willem,,2026-12-03T17:42:40Z,,,https://github.com/casangi/RADPS-roadmap/issues/206
+Pipeline,Backlog,Issue,casangi/RADPS-roadmap,207,Epic:  Logical Workflow Design and Prototyping,OPEN,,,2026-11-30T20:18:20Z,,,https://github.com/casangi/RADPS-roadmap/issues/207
+Pipeline,Backlog,Issue,casangi/RADPS-roadmap,34,Epic:  Legacy CASA running in RADPS workflow manager,OPEN,,Deployment Patterns,2026-12-03T14:10:31Z,,,https://github.com/casangi/RADPS-roadmap/issues/34
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,250,Epic:  Generate amplitude calibration prototype,OPEN,,Calibration; Single Dish,2026-11-24T02:44:12Z,,,https://github.com/casangi/RADPS-roadmap/issues/250
-Single Dish,Backlog,Issue,casangi/RADPS-roadmap,251,Epic: Implement applycal prototype for single-dish usecase,OPEN,,Calibration; Single Dish,2026-11-24T02:49:27Z,,,https://github.com/casangi/RADPS-roadmap/issues/251
-Single Dish,Backlog,Issue,casangi/RADPS-roadmap,93,Epic:  Single-Dish Ephemeris Imaging,OPEN,,Imaging; Algorithms; Single Dish,2026-11-06T19:39:20Z,,,https://github.com/casangi/RADPS-roadmap/issues/93
+Single Dish,Backlog,Issue,casangi/RADPS-roadmap,251,Epic: Implement applycal prototype for single-dish usecase,OPEN,jrhosk,Calibration; Single Dish,2026-12-08T05:36:59Z,,,https://github.com/casangi/RADPS-roadmap/issues/251
+Single Dish,Backlog,Issue,casangi/RADPS-roadmap,93,Epic:  Single-Dish Ephemeris Imaging,OPEN,,Imaging; Algorithms; Single Dish,2026-12-08T05:35:09Z,,,https://github.com/casangi/RADPS-roadmap/issues/93

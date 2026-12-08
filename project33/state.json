@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:37:31Z",
+ "generated_at": "2026-12-08T21:58:37Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -383,7 +383,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/144": {
    "number": 144,
-   "pi": "PI27.1",
+   "pi": "PI26.4",
    "repo": "casangi/RADPS-roadmap",
    "state": "CLOSED",
    "status": "Done",
@@ -393,7 +393,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/145": {
    "number": 145,
-   "pi": "PI27.1",
+   "pi": "PI26.4",
    "repo": "casangi/RADPS-roadmap",
    "state": "CLOSED",
    "status": "Done",
@@ -430,16 +430,6 @@
    "team": "Infrastructure",
    "title": "Epic: Benchmark tests for xradio for PI26.4",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/148"
-  },
-  "https://github.com/casangi/RADPS-roadmap/issues/15": {
-   "number": 15,
-   "pi": "Near-term",
-   "repo": "casangi/RADPS-roadmap",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "Imaging",
-   "title": "Epic: Auto-multithresh scaling",
-   "url": "https://github.com/casangi/RADPS-roadmap/issues/15"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/152": {
    "number": 152,
@@ -738,7 +728,7 @@
    "state": "OPEN",
    "status": "Backlog",
    "team": "Pipeline",
-   "title": "Epic: Analyze how to incorporate existing Pipeline heuristics into RADIO architecture",
+   "title": "Epic: Analyze how to incorporate existing IF Imaging Pipeline heuristics into RADIO architecture",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/204"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/205": {
@@ -763,7 +753,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/207": {
    "number": 207,
-   "pi": "Near-term",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -838,7 +828,7 @@
    "state": "OPEN",
    "status": "Backlog",
    "team": "Imaging",
-   "title": "Epic: Cube Imaging Campaign on real data",
+   "title": "Epic: Imaging Campaign on real data",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/217"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/219": {
@@ -907,7 +897,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Continuum Polarization Imaging ",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/227"
   },
@@ -917,7 +907,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Cube Polarization Imaging",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/228"
   },
@@ -927,7 +917,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: QA for Continuum Polarization Imaging",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/229"
   },
@@ -1017,7 +1007,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Detailed science validation of find_continuum",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/239"
   },
@@ -1037,7 +1027,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Detailed science validation auto-multithresh",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/240"
   },
@@ -1047,7 +1037,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Detailed science validation of uv continuum subtraction",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/241"
   },
@@ -1067,7 +1057,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Calibration",
    "title": "Epic: interface to existing msv2 calibration tables",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/243"
   },
@@ -1077,8 +1067,8 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
-   "title": "Epic: Continuum Imaging Test Campaign on Real Data",
+   "team": "Imaging",
+   "title": "Epic: Test Campaign 1 -  Imaging Work Flow on Real ALMA Data",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/244"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/246": {
@@ -1087,19 +1077,9 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Calibration",
    "title": "Epic: Solve for complex gain with time",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/246"
-  },
-  "https://github.com/casangi/RADPS-roadmap/issues/247": {
-   "number": 247,
-   "pi": "Far-term",
-   "repo": "casangi/RADPS-roadmap",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "",
-   "title": "Epic: Continuum Polarization Imaging Workflow",
-   "url": "https://github.com/casangi/RADPS-roadmap/issues/247"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/249": {
    "number": 249,
@@ -1163,22 +1143,22 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/254": {
    "number": 254,
-   "pi": "Near-term",
+   "pi": "PI27.2",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
    "team": "Pipeline",
-   "title": "Epic: Multi-workflow orchestration prototype",
+   "title": "Epic: Multi-workflow orchestration performance",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/254"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/255": {
    "number": 255,
-   "pi": "Near-term",
+   "pi": "Far-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
    "team": "",
-   "title": "Epic: GOUS IMAGING PLACEHOLDER",
+   "title": "Epic: Imaging workflow for data from multiple arrays and configurations",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/255"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/256": {
@@ -1187,7 +1167,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Antenna Response Models",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/256"
   },
@@ -1203,13 +1183,23 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/258": {
    "number": 258,
-   "pi": "Near-term",
+   "pi": "PI27.2",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
    "team": "Pipeline",
    "title": "Epic: Simulatenously running CASA-Based Pipeline workflows and RADPS Workflows",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/258"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/259": {
+   "number": 259,
+   "pi": "",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Calibration",
+   "title": "Epic: Analyze how to incorporate existing IF Calibration Pipeline heuristics into RADIO architecture",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/259"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/26": {
    "number": 26,
@@ -1221,6 +1211,106 @@
    "title": "Epic: RADPS Program level documentation",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/26"
   },
+  "https://github.com/casangi/RADPS-roadmap/issues/260": {
+   "number": 260,
+   "pi": "",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Feature: Mosaic Phase Shift",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/260"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/261": {
+   "number": 261,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Epic: Polarization Imaging workflow",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/261"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/262": {
+   "number": 262,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Image data from arrays with two different dish diameters",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/262"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/263": {
+   "number": 263,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Image data from multiple IF arrays and total power data together",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/263"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/264": {
+   "number": 264,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic:  Heuristics for combining data taken in two different configuration of the same array",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/264"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/265": {
+   "number": 265,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Heuristics for combining data taken in two different arrays",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/265"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/266": {
+   "number": 266,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Heuristics for combining and imaging interferometric and total power data together",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/266"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/267": {
+   "number": 267,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Imaging Workflow for imaging interferometric data and total power data together",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/267"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/268": {
+   "number": 268,
+   "pi": "",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/268"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/269": {
+   "number": 269,
+   "pi": "",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/269"
+  },
   "https://github.com/casangi/RADPS-roadmap/issues/27": {
    "number": 27,
    "pi": "PI27.1",
@@ -1231,6 +1321,16 @@
    "title": "Epic: MVP IF MOUS Imaging Workflow",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/27"
   },
+  "https://github.com/casangi/RADPS-roadmap/issues/270": {
+   "number": 270,
+   "pi": "PI26.4",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "In progress",
+   "team": "Imaging",
+   "title": "Epic: AstroVIPER Cube Imaging Benchmarking at NRAO",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/270"
+  },
   "https://github.com/casangi/RADPS-roadmap/issues/29": {
    "number": 29,
    "pi": "Near-term",
@@ -1238,7 +1338,7 @@
    "state": "OPEN",
    "status": "Backlog",
    "team": "Pipeline",
-   "title": "Epic: Demonstrate hybrid workflow mixing legacy domain functions with astroviper, CASA, etc.",
+   "title": "Epic: Hybrid workflow mixing legacy domain functions with astroviper, CASA, etc. running in RADPS Workflow and Resource Manager",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/29"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/3": {
@@ -1293,7 +1393,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/34": {
    "number": 34,
-   "pi": "Near-term",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1303,7 +1403,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/35": {
    "number": 35,
-   "pi": "Near-term",
+   "pi": "PI27.2",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1753,7 +1853,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/8": {
    "number": 8,
-   "pi": "Near-term",
+   "pi": "PI26.4",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1803,7 +1903,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/84": {
    "number": 84,
-   "pi": "Far-term",
+   "pi": "Mid-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -2150,16 +2250,6 @@
    "team": "Imaging",
    "title": "Epic: ngVLA Spectral Cube Scaling on Horizon Simulation",
    "url": "https://github.com/casangi/RADPS/issues/95"
-  },
-  "https://github.com/casangi/RADPS/issues/96": {
-   "number": 96,
-   "pi": "PI26.4",
-   "repo": "casangi/RADPS",
-   "state": "OPEN",
-   "status": "In progress",
-   "team": "Imaging",
-   "title": "Epic: AstroVIPER Cube Imaging Benchmarking at NRAO",
-   "url": "https://github.com/casangi/RADPS/issues/96"
   },
   "https://github.com/casangi/RADPS/issues/97": {
    "number": 97,
@@ -6156,7 +6246,7 @@
    "pi": "PI26.4",
    "repo": "casangi/xradio",
    "state": "OPEN",
-   "status": "Backlog",
+   "status": "In progress",
    "team": "Infrastructure",
    "title": "ASDM backend: ensure BDFs are loaded correctly for single dish ASDMs",
    "url": "https://github.com/casangi/xradio/issues/613"

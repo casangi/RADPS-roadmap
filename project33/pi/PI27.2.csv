@@ -1,0 +1,4 @@
+team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,parent,url
+Pipeline,Backlog,Issue,casangi/RADPS-roadmap,254,Epic: Multi-workflow orchestration performance,OPEN,,,2026-12-08T18:46:03Z,,,https://github.com/casangi/RADPS-roadmap/issues/254
+Pipeline,Backlog,Issue,casangi/RADPS-roadmap,258,Epic: Simulatenously running CASA-Based Pipeline workflows and RADPS Workflows,OPEN,,Data Processing Workflows,2026-12-03T14:10:05Z,,,https://github.com/casangi/RADPS-roadmap/issues/258
+Pipeline,Backlog,Issue,casangi/RADPS-roadmap,35,Epic:  Legacy ALMA Pipeline running in RADPS workflow manager,OPEN,,Deployment Patterns,2026-12-03T14:10:40Z,,,https://github.com/casangi/RADPS-roadmap/issues/35
