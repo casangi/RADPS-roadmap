@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:48:24Z",
+ "generated_at": "2026-12-10T00:58:43Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -113,12 +113,12 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/11": {
    "number": 11,
-   "pi": "Near-term",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
    "team": "Infrastructure",
-   "title": "Epic: Flagging set specifications",
+   "title": "Epic: Flagging specification",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/11"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/111": {
@@ -203,12 +203,12 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/12": {
    "number": 12,
-   "pi": "PI27.1",
+   "pi": "PI27.3",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
    "team": "Calibration",
-   "title": "Epic: Calibration set application performance",
+   "title": "Epic: Calibration application performance",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/12"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/120": {
@@ -253,7 +253,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/124": {
    "number": 124,
-   "pi": "PI27.1",
+   "pi": "PI27.2",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -273,7 +273,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/13": {
    "number": 13,
-   "pi": "PI27.1",
+   "pi": "Near-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -377,7 +377,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Management",
    "title": "Epic: Compute Infrastructure recommendations",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/143"
   },
@@ -673,7 +673,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/20": {
    "number": 20,
-   "pi": "PI27.1",
+   "pi": "PI26.4",
    "repo": "casangi/RADPS-roadmap",
    "state": "CLOSED",
    "status": "Done",
@@ -733,7 +733,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/205": {
    "number": 205,
-   "pi": "PI27.1",
+   "pi": "PI27.2",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -763,7 +763,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/209": {
    "number": 209,
-   "pi": "PI27.1",
+   "pi": "PI27.2",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -795,8 +795,8 @@
    "number": 214,
    "pi": "PI26.4",
    "repo": "casangi/RADPS-roadmap",
-   "state": "OPEN",
-   "status": "Backlog",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "Epic:  GraphVIPER maintenance",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/214"
@@ -833,7 +833,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/219": {
    "number": 219,
-   "pi": "PI26.4",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "In progress",
@@ -937,7 +937,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "External",
    "title": "Epic: Deploy Workflow and Resource Manager at JAO",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/230"
   },
@@ -947,7 +947,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "External",
    "title": "Epic: Deploy Workflow and Resource Manager at the ARCs",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/231"
   },
@@ -957,7 +957,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "CLOSED",
    "status": "Done",
-   "team": "",
+   "team": "Pipeline",
    "title": "Epic: Workflow and Resource Management Technology Downselect",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/233"
   },
@@ -967,7 +967,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "CLOSED",
    "status": "Done",
-   "team": "",
+   "team": "Pipeline",
    "title": "Epic: Workflow Manager Performance Investigation",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/234"
   },
@@ -1047,7 +1047,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "External",
    "title": "Epic: IF Imaging Prototype Workflow tests at JAO",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/242"
   },
@@ -1093,7 +1093,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/25": {
    "number": 25,
-   "pi": "Near-term",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "In progress",
@@ -1157,13 +1157,13 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Imaging workflow for data from multiple arrays and configurations",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/255"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/256": {
    "number": 256,
-   "pi": "",
+   "pi": "PI26.4",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1193,7 +1193,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/259": {
    "number": 259,
-   "pi": "",
+   "pi": "Near-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1237,7 +1237,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Image data from arrays with two different dish diameters",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/262"
   },
@@ -1247,7 +1247,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Image data from multiple IF arrays and total power data together",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/263"
   },
@@ -1257,7 +1257,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic:  Heuristics for combining data taken in two different configuration of the same array",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/264"
   },
@@ -1267,7 +1267,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Heuristics for combining data taken in two different arrays",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/265"
   },
@@ -1277,7 +1277,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Heuristics for combining and imaging interferometric and total power data together",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/266"
   },
@@ -1287,7 +1287,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Imaging Workflow for imaging interferometric data and total power data together",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/267"
   },
@@ -1297,7 +1297,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/268"
   },
@@ -1307,7 +1307,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Imaging",
    "title": "Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/269"
   },
@@ -1330,6 +1330,46 @@
    "team": "Imaging",
    "title": "Epic: AstroVIPER Cube Imaging Benchmarking at NRAO",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/270"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/271": {
+   "number": 271,
+   "pi": "PI26.4",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Epic: Medium scale regression testing for astroviper imaging",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/271"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/272": {
+   "number": 272,
+   "pi": "",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Task: Move GOODS-N single field from cvluster to AOC and convert to zarr",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/272"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/273": {
+   "number": 273,
+   "pi": "PI27.1",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: ALMA-D3 - System Communication",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/273"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/274": {
+   "number": 274,
+   "pi": "PI27.1",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Epic: ngVLA Spectral Cube Scaling on Horizon Simulation",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/274"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/29": {
    "number": 29,
@@ -1563,7 +1603,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/51": {
    "number": 51,
-   "pi": "Near-term",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "In progress",
@@ -1593,7 +1633,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/54": {
    "number": 54,
-   "pi": "Near-term",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1731,16 +1771,6 @@
    "title": "Epic:  Data Volume Estimate for Data Reduction Reports",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/68"
   },
-  "https://github.com/casangi/RADPS-roadmap/issues/69": {
-   "number": 69,
-   "pi": "Triage",
-   "repo": "casangi/RADPS-roadmap",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "",
-   "title": "Epic:  Quantifying the Cluster Utilization Efficiency",
-   "url": "https://github.com/casangi/RADPS-roadmap/issues/69"
-  },
   "https://github.com/casangi/RADPS-roadmap/issues/7": {
    "number": 7,
    "pi": "PI-4=26.3",
@@ -1753,11 +1783,11 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/70": {
    "number": 70,
-   "pi": "Triage",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "Management",
    "title": "Epic:  Empirical Size of Compute Estimates",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/70"
   },
@@ -2240,16 +2270,6 @@
    "team": "Imaging",
    "title": "Benchmark Fits Backend using Medium Dataset",
    "url": "https://github.com/casangi/RADPS/issues/94"
-  },
-  "https://github.com/casangi/RADPS/issues/95": {
-   "number": 95,
-   "pi": "PI27.1",
-   "repo": "casangi/RADPS",
-   "state": "OPEN",
-   "status": "Backlog",
-   "team": "Imaging",
-   "title": "Epic: ngVLA Spectral Cube Scaling on Horizon Simulation",
-   "url": "https://github.com/casangi/RADPS/issues/95"
   },
   "https://github.com/casangi/RADPS/issues/97": {
    "number": 97,
@@ -4460,6 +4480,46 @@
    "team": "Infrastructure",
    "title": "Local cache: map tasks are not kept on the node their node_ip names",
    "url": "https://github.com/casangi/graphviper/issues/90"
+  },
+  "https://github.com/casangi/krait/issues/11": {
+   "number": 11,
+   "pi": "PI26.4",
+   "repo": "casangi/krait",
+   "state": "OPEN",
+   "status": "In progress",
+   "team": "Imaging",
+   "title": "Run Krait on gpuhost001",
+   "url": "https://github.com/casangi/krait/issues/11"
+  },
+  "https://github.com/casangi/krait/issues/12": {
+   "number": 12,
+   "pi": "PI26.4",
+   "repo": "casangi/krait",
+   "state": "OPEN",
+   "status": "In progress",
+   "team": "Imaging",
+   "title": "Run krait on macbook",
+   "url": "https://github.com/casangi/krait/issues/12"
+  },
+  "https://github.com/casangi/krait/issues/13": {
+   "number": 13,
+   "pi": "PI26.4",
+   "repo": "casangi/krait",
+   "state": "OPEN",
+   "status": "In progress",
+   "team": "Imaging",
+   "title": "Open helpdesk ticket to Upgrade gpuhost001",
+   "url": "https://github.com/casangi/krait/issues/13"
+  },
+  "https://github.com/casangi/krait/issues/15": {
+   "number": 15,
+   "pi": "",
+   "repo": "casangi/krait",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Open Helpdesk ticket for permissions to move GOODS-N single field from cvluster to AOC",
+   "url": "https://github.com/casangi/krait/issues/15"
   },
   "https://github.com/casangi/pyasdm/issues/28": {
    "number": 28,

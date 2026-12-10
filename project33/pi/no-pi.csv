@@ -1,7 +1,7 @@
 team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,parent,url
-Calibration,Backlog,Issue,casangi/RADPS-roadmap,259,Epic: Analyze how to incorporate existing IF Calibration Pipeline heuristics into RADIO architecture,OPEN,,,2026-12-08T14:41:59Z,,,https://github.com/casangi/RADPS-roadmap/issues/259
 External,Done,Issue,casangi/RADPS-roadmap,121,Initial Assessment of Workflow Initialization Proposal by ISAP,CLOSED,,,2026-10-14T20:30:00Z,2026-10-14T20:30:00Z,casangi/RADPS-roadmap#51,https://github.com/casangi/RADPS-roadmap/issues/121
-Imaging,Backlog,Issue,casangi/RADPS-roadmap,256,Epic: Antenna Response Models,OPEN,,,2026-11-30T20:18:09Z,,,https://github.com/casangi/RADPS-roadmap/issues/256
+Imaging,Backlog,Issue,casangi/RADPS-roadmap,268,Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data,OPEN,,,2026-12-08T21:32:20Z,,,https://github.com/casangi/RADPS-roadmap/issues/268
+Imaging,Backlog,Issue,casangi/RADPS-roadmap,269,Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data,OPEN,,,2026-12-08T21:32:46Z,,,https://github.com/casangi/RADPS-roadmap/issues/269
 Imaging,Backlog,Issue,casangi/astroviper,487,Combined Continuum+Line Imaging,OPEN,hmuellergoe,,2026-12-01T13:46:20Z,,,https://github.com/casangi/astroviper/issues/487
 Imaging,Backlog,Issue,casangi/astroviper,488,Improve SED modelling for very wide spectral ranges,OPEN,hmuellergoe,,2026-12-01T20:59:26Z,,,https://github.com/casangi/astroviper/issues/488
 Imaging,Won't Do,Issue,casangi/xradio,516,Update Image Unit Tests,CLOSED,,,2026-11-10T16:52:21Z,2026-01-07T18:12:04Z,casangi/xradio#497,https://github.com/casangi/xradio/issues/516
@@ -9,14 +9,14 @@ Infrastructure,Backlog,Issue,casangi/xradio,659,"Only a sky image's flag can be 
 Infrastructure,Done,Issue,casangi/toolviper,78,"pre-commit: update ruff to 0.16.10, the version every repository uses",CLOSED,Jan-Willem,,2026-10-21T19:25:52Z,2026-10-21T19:25:52Z,,https://github.com/casangi/toolviper/issues/78
 Infrastructure,Won't Do,Issue,casangi/RADPS-roadmap,60,Epic:  XRADIO measurement set maintenance,CLOSED,,Data Schemas,2026-09-10T21:24:14Z,2026-09-10T21:24:14Z,,https://github.com/casangi/RADPS-roadmap/issues/60
 ,Backlog,Issue,casangi/RADPS-roadmap,260,Feature: Mosaic Phase Shift,OPEN,,,2026-12-08T19:38:31Z,,casangi/RADPS-roadmap#8,https://github.com/casangi/RADPS-roadmap/issues/260
-,Backlog,Issue,casangi/RADPS-roadmap,268,Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data,OPEN,,,2026-12-08T21:32:20Z,,,https://github.com/casangi/RADPS-roadmap/issues/268
-,Backlog,Issue,casangi/RADPS-roadmap,269,Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data,OPEN,,,2026-12-08T21:32:46Z,,,https://github.com/casangi/RADPS-roadmap/issues/269
+,Backlog,Issue,casangi/RADPS-roadmap,272,Task: Move GOODS-N single field from cvluster to AOC and convert to zarr,OPEN,jsamuel-nrao,,2026-12-09T16:51:16Z,,casangi/RADPS-roadmap#202,https://github.com/casangi/RADPS-roadmap/issues/272
 ,Backlog,Issue,casangi/astroviper,453,Apply fringefit calibrations via Dask,OPEN,,,2026-11-18T10:31:02Z,,casangi/astroviper#283,https://github.com/casangi/astroviper/issues/453
 ,Backlog,Issue,casangi/astroviper,454,Assess fringefit parallel performance behaviour on a Big Computer,OPEN,,,2026-12-07T14:05:05Z,,casangi/astroviper#283,https://github.com/casangi/astroviper/issues/454
 ,Backlog,Issue,casangi/astroviper,492,Ephemeris correction: direction frame conversion in single-dish imaging,OPEN,imuzychenko,Single Dish,2026-12-08T05:35:00Z,,casangi/RADPS-roadmap#223,https://github.com/casangi/astroviper/issues/492
 ,Backlog,Issue,casangi/astroviper,493,Ephemeris correction: frequency frame conversion in single-dish imaging,OPEN,,Single Dish,2026-12-04T02:28:23Z,,casangi/RADPS-roadmap#93,https://github.com/casangi/astroviper/issues/493
 ,Backlog,Issue,casangi/astroviper,85,Porting atmosphere tool to astroviper,OPEN,Jan-Willem,,2025-08-26T13:14:23Z,,casangi/RADPS-roadmap#253,https://github.com/casangi/astroviper/issues/85
 ,Backlog,Issue,casangi/flowviper,27,Create diagram for MVP implementation of IF MOUS Imaging Workflow,OPEN,Jan-Willem,,2026-11-20T17:12:41Z,,casangi/RADPS-roadmap#27,https://github.com/casangi/flowviper/issues/27
+,Backlog,Issue,casangi/krait,15,Open Helpdesk ticket for permissions to move GOODS-N single field from cvluster to AOC,OPEN,jsamuel-nrao,,2026-12-09T21:49:28Z,,casangi/RADPS-roadmap#272,https://github.com/casangi/krait/issues/15
 ,Done,PullRequest,casangi/astroviper,357,Performance Improvements and Bug Fixes for deconvolvers,MERGED,,,2026-10-24T02:45:07Z,2026-10-24T02:45:07Z,,https://github.com/casangi/astroviper/pull/357
 ,Done,Issue,casangi/astroviper,362,"zernike_basis: three of the 66 polynomials have wrong terms, and the shipped coefficient tables depend on them",CLOSED,,,2026-11-02T13:13:52Z,2026-11-02T13:13:52Z,,https://github.com/casangi/astroviper/issues/362
 ,Done,Issue,casangi/astroviper,449,Multiband fringefit,CLOSED,,,2026-11-18T10:18:28Z,2026-11-18T10:18:27Z,casangi/astroviper#283,https://github.com/casangi/astroviper/issues/449

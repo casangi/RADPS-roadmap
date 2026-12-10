@@ -2,12 +2,14 @@ team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,p
 Calibration,Backlog,Issue,casangi/xradio,705,Bug: open_ps dominates runtime,OPEN,,,2026-12-07T10:55:16Z,,,https://github.com/casangi/xradio/issues/705
 Calibration,Done,Issue,casangi/astroviper,288,Refactor to match the new module structure,CLOSED,dessmalljive,,2026-11-18T10:15:47Z,2026-11-18T10:15:46Z,casangi/astroviper#283,https://github.com/casangi/astroviper/issues/288
 Calibration,In progress,Issue,casangi/RADPS-roadmap,216,Epic: Astrohack PI26.4 placeholder,OPEN,vsmagalhaes,,2026-12-08T23:44:48Z,,,https://github.com/casangi/RADPS-roadmap/issues/216
-Calibration,In progress,Issue,casangi/RADPS-roadmap,4,Epic: Calibration dataset specifications,OPEN,Jan-Willem vsmagalhaes gmoellen dessmalljive,Calibration; Data Schemas,2026-11-19T15:26:12Z,,,https://github.com/casangi/RADPS-roadmap/issues/4
+Calibration,In progress,Issue,casangi/RADPS-roadmap,4,Epic: Calibration dataset specifications,OPEN,Jan-Willem vsmagalhaes gmoellen dessmalljive,Calibration; Data Schemas,2026-12-09T17:25:34Z,,,https://github.com/casangi/RADPS-roadmap/issues/4
 Calibration,In progress,Issue,casangi/astroviper,283,Epic: Fringe fitting prototype,OPEN,dessmalljive,,2026-11-10T16:49:31Z,,,https://github.com/casangi/astroviper/issues/283
 Calibration,In progress,Issue,casangi/xradio,545,"Add a schema to xradio for calibration data, paralleling the one for MSv4",OPEN,dessmalljive,documentation; Calibration Data Schema,2026-11-10T16:49:28Z,,casangi/RADPS-roadmap#4,https://github.com/casangi/xradio/issues/545
 Calibration,In progress,Issue,casangi/xradio,547,Creation of calibration datatree use case list.,OPEN,gmoellen,documentation; Calibration Data Schema,2026-11-10T16:49:23Z,,casangi/RADPS-roadmap#4,https://github.com/casangi/xradio/issues/547
-External,In progress,Issue,casangi/RADPS-roadmap,33,Epic: Xradio images in CARTA,OPEN,,Visualization,2026-12-08T23:45:05Z,,,https://github.com/casangi/RADPS-roadmap/issues/33
+External,In progress,Issue,casangi/RADPS-roadmap,33,Epic: Xradio images in CARTA,OPEN,,Visualization; Move to PI27.1,2026-12-09T17:19:50Z,,,https://github.com/casangi/RADPS-roadmap/issues/33
 Imaging,,Issue,casangi/astroviper,497,simulate_processing_set: optional flagging of shadowed samples,OPEN,Jan-Willem,,2026-12-07T22:08:15Z,,,https://github.com/casangi/astroviper/issues/497
+Imaging,Backlog,Issue,casangi/RADPS-roadmap,256,Epic: Antenna Response Models,OPEN,,,2026-11-30T20:18:09Z,,,https://github.com/casangi/RADPS-roadmap/issues/256
+Imaging,Backlog,Issue,casangi/RADPS-roadmap,271,Epic: Medium scale regression testing for astroviper imaging,OPEN,jsamuel-nrao,Testing; Move to PI27.1,2026-12-09T18:42:14Z,,,https://github.com/casangi/RADPS-roadmap/issues/271
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,8,Epic: Imaging-related Visibility Manipulation,OPEN,,Visibility Manipulation,2026-11-19T15:23:18Z,,,https://github.com/casangi/RADPS-roadmap/issues/8
 Imaging,Backlog,Issue,casangi/astroviper,263,port Zernike polynominal fitting code from astrohack,OPEN,,,2026-08-10T20:47:37Z,,casangi/RADPS-roadmap#10,https://github.com/casangi/astroviper/issues/263
 Imaging,Backlog,Issue,casangi/astroviper,285,Fix nsigma in iteration controller,OPEN,Kitchi,Fundamental Core Function,2026-09-29T01:52:53Z,,,https://github.com/casangi/astroviper/issues/285
@@ -38,6 +40,7 @@ Imaging,Done,Issue,casangi/RADPS,97,Transfer single field cube imaging test data
 Imaging,Done,Issue,casangi/RADPS-roadmap,136,port Multi-Term Multi-Scale Multi-Frequency Synthesis (MTMFS w/ multiscale) from CASA to astroviper,CLOSED,smcastro hmuellergoe,AI,2026-11-10T16:50:55Z,2026-10-13T16:52:03Z,casangi/RADPS-roadmap#133,https://github.com/casangi/RADPS-roadmap/issues/136
 Imaging,Done,Issue,casangi/RADPS-roadmap,144,Epic: Spectrum within a mask,CLOSED,,Image Analysis,2026-11-19T15:45:00Z,2026-11-19T15:45:00Z,,https://github.com/casangi/RADPS-roadmap/issues/144
 Imaging,Done,Issue,casangi/RADPS-roadmap,145,Epic:  Integrate findcont into RADPS,CLOSED,,Image Analysis; Data Processing Workflows,2026-11-19T14:43:18Z,2026-11-19T14:43:05Z,,https://github.com/casangi/RADPS-roadmap/issues/145
+Imaging,Done,Issue,casangi/RADPS-roadmap,20,Epic: Image Moments,CLOSED,,Image Analysis,2026-11-19T14:39:59Z,2026-11-19T14:39:59Z,,https://github.com/casangi/RADPS-roadmap/issues/20
 Imaging,Done,Issue,casangi/RADPS-roadmap,21,Epic: Simulating visibilities,CLOSED,,Visibility Manipulation,2026-11-10T16:47:41Z,2026-10-01T17:45:10Z,,https://github.com/casangi/RADPS-roadmap/issues/21
 Imaging,Done,Issue,casangi/RADPS-roadmap,9,Epic: Image Statistics,CLOSED,aakepley Jan-Willem hmuellergoe,Image Analysis,2026-11-10T16:48:19Z,2026-10-27T16:38:03Z,,https://github.com/casangi/RADPS-roadmap/issues/9
 Imaging,Done,Issue,casangi/astroviper,260,remove excess code in continuum technology demonstrator,CLOSED,hmuellergoe,,2026-11-10T16:46:59Z,2026-10-13T16:39:55Z,casangi/RADPS-roadmap#194,https://github.com/casangi/astroviper/issues/260
@@ -89,7 +92,7 @@ Imaging,Done,Issue,casangi/flowviper,4,Add new example workflow,CLOSED,smcastro 
 Imaging,Done,Issue,casangi/xradio,600,Data Schema for Representing Primary Beams,CLOSED,,Schema,2026-11-12T17:35:28Z,2026-11-12T17:35:28Z,casangi/RADPS-roadmap#10,https://github.com/casangi/xradio/issues/600
 Imaging,Done,Issue,casangi/xradio,608,Review definition UVW Coordinates,CLOSED,Jan-Willem,documentation,2026-11-10T16:48:35Z,2026-10-26T23:46:15Z,,https://github.com/casangi/xradio/issues/608
 Imaging,Done,Issue,casangi/xradio,688,Image schema: complex voltage pattern of an antenna,CLOSED,Jan-Willem,,2026-11-10T14:10:22Z,2026-11-10T14:10:22Z,,https://github.com/casangi/xradio/issues/688
-Imaging,In progress,Issue,casangi/RADPS-roadmap,10,Epic: Mosaic Cube Imaging Distributed Application,OPEN,,Imaging,2026-11-10T16:47:39Z,,,https://github.com/casangi/RADPS-roadmap/issues/10
+Imaging,In progress,Issue,casangi/RADPS-roadmap,10,Epic: Mosaic Cube Imaging Distributed Application,OPEN,,Imaging; Move to PI27.1,2026-12-09T17:04:46Z,,,https://github.com/casangi/RADPS-roadmap/issues/10
 Imaging,In progress,Issue,casangi/RADPS-roadmap,14,Epic: Multi-term Continuum Imaging,OPEN,,Imaging; Algorithms,2026-11-10T16:46:56Z,,,https://github.com/casangi/RADPS-roadmap/issues/14
 Imaging,In progress,Issue,casangi/RADPS-roadmap,270,Epic: AstroVIPER Cube Imaging Benchmarking at NRAO,OPEN,Jan-Willem,,2026-12-08T23:44:35Z,,,https://github.com/casangi/RADPS-roadmap/issues/270
 Imaging,In progress,Issue,casangi/astroviper,245,Decide on test case(s) to use for continuum imaging performance experiments,OPEN,aakepley,,2026-12-04T20:31:58Z,,casangi/RADPS-roadmap#202,https://github.com/casangi/astroviper/issues/245
@@ -100,14 +103,16 @@ Imaging,In progress,Issue,casangi/astroviper,320,NumPy-compatible dtypes from lo
 Imaging,In progress,Issue,casangi/astroviper,351,Add XRADIO tooling for updating data groups directly in persisted Zarr stores,OPEN,hmuellergoe,,2026-10-22T15:21:49Z,,,https://github.com/casangi/astroviper/issues/351
 Imaging,In progress,Issue,casangi/astroviper,356,Document Departures from CASA Implemenation,OPEN,Jan-Willem taktsutsumi hmuellergoe,,2026-12-03T18:20:16Z,,,https://github.com/casangi/astroviper/issues/356
 Imaging,In progress,Issue,casangi/astroviper,374,"pbcorr, widebandpbcorr and flat-noise image heuristics",OPEN,hmuellergoe,,2026-11-10T21:44:25Z,,,https://github.com/casangi/astroviper/issues/374
+Imaging,In progress,Issue,casangi/krait,11,Run Krait on gpuhost001,OPEN,jsamuel-nrao,,2026-12-09T21:43:15Z,,casangi/RADPS-roadmap#271,https://github.com/casangi/krait/issues/11
+Imaging,In progress,Issue,casangi/krait,12,Run krait on macbook,OPEN,jsamuel-nrao,,2026-12-09T21:49:56Z,,casangi/RADPS-roadmap#271,https://github.com/casangi/krait/issues/12
+Imaging,In progress,Issue,casangi/krait,13,Open helpdesk ticket to Upgrade gpuhost001,OPEN,jsamuel-nrao,,2026-12-09T21:50:46Z,,casangi/RADPS-roadmap#271,https://github.com/casangi/krait/issues/13
 Imaging,In progress,Issue,casangi/xradio,661,Support continuum Taylor-product image dimensions in the XRADIO image schema,OPEN,Jan-Willem hmuellergoe,,2026-11-12T16:57:04Z,,,https://github.com/casangi/xradio/issues/661
 Imaging,In progress,Issue,casangi/xradio,663,Schema for Zernike polynomial coefficients of antenna aperture illumination (zpc_xds),OPEN,Kitchi Jan-Willem vsmagalhaes,Schema,2026-12-03T18:22:09Z,,casangi/RADPS-roadmap#256,https://github.com/casangi/xradio/issues/663
 Imaging,Won't Do,Issue,casangi/astroviper,350,Align primary-beam conventions between AstroViper and CASA,OPEN,Jan-Willem hmuellergoe,,2026-10-22T18:02:27Z,,,https://github.com/casangi/astroviper/issues/350
-Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,109,Epic: Workflow integration tests,OPEN,smcastro,Testing,2026-11-10T16:51:47Z,,,https://github.com/casangi/RADPS-roadmap/issues/109
+Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,109,Epic: Workflow integration tests,OPEN,smcastro,Testing; Move to PI27.1,2026-12-09T17:13:44Z,,,https://github.com/casangi/RADPS-roadmap/issues/109
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,147,Epic: Benchmark tests for astroviper for PI26.4,OPEN,,,2026-11-10T16:52:04Z,,,https://github.com/casangi/RADPS-roadmap/issues/147
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,148,Epic: Benchmark tests for xradio for PI26.4,OPEN,,,2026-11-10T16:52:01Z,,,https://github.com/casangi/RADPS-roadmap/issues/148
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,193,Increment Python Version,OPEN,Jan-Willem,,2026-11-10T16:52:58Z,,,https://github.com/casangi/RADPS-roadmap/issues/193
-Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,214,Epic:  GraphVIPER maintenance,OPEN,,,2026-11-10T16:52:41Z,,,https://github.com/casangi/RADPS-roadmap/issues/214
 Infrastructure,Backlog,Issue,casangi/astroviper,293,Reduce duplicate instances of GitHub workflows,OPEN,Jan-Willem,,2026-09-30T19:14:09Z,,,https://github.com/casangi/astroviper/issues/293
 Infrastructure,Backlog,Issue,casangi/astroviper,326,Simulator: VLBI accurate UVW from radio_telescope_delay_model (CALC11),OPEN,Jan-Willem,,2026-10-12T19:59:58Z,,,https://github.com/casangi/astroviper/issues/326
 Infrastructure,Backlog,Issue,casangi/benchviper,36,Update benchviper for iteration control parameter name changes,OPEN,,,2026-11-10T16:51:17Z,,,https://github.com/casangi/benchviper/issues/36
@@ -128,6 +133,7 @@ Infrastructure,Backlog,Issue,casangi/xradio,671,ASDM backend: time values labell
 Infrastructure,Backlog,Issue,casangi/xradio,689,ASDM backend: cross-compare several details with importasdm,OPEN,FedeMPouzols,,2026-11-10T16:52:56Z,,,https://github.com/casangi/xradio/issues/689
 Infrastructure,Done,Issue,casangi/RADPS-roadmap,133,"Epic:  Reduce, Reuse, Recycle experiment",CLOSED,Jan-Willem smcastro,Imaging; AI,2026-11-10T16:50:53Z,2026-10-19T21:30:31Z,,https://github.com/casangi/RADPS-roadmap/issues/133
 Infrastructure,Done,Issue,casangi/RADPS-roadmap,152,Port Hogbom from CASA into astroviper,CLOSED,Jan-Willem smcastro,AI,2026-11-10T16:51:07Z,2026-10-19T21:28:53Z,casangi/RADPS-roadmap#133,https://github.com/casangi/RADPS-roadmap/issues/152
+Infrastructure,Done,Issue,casangi/RADPS-roadmap,214,Epic:  GraphVIPER maintenance,CLOSED,,,2026-12-09T17:17:08Z,2026-12-09T17:17:08Z,,https://github.com/casangi/RADPS-roadmap/issues/214
 Infrastructure,Done,Issue,casangi/RADPS-roadmap,215,Work through ToolVIPER tutorials,CLOSED,enrique-alma-eso,,2026-11-30T15:54:33Z,2026-11-30T15:54:33Z,casangi/RADPS-roadmap#57,https://github.com/casangi/RADPS-roadmap/issues/215
 Infrastructure,Done,Issue,casangi/RADPS-roadmap,57,Epic:  ToolVIPER maintenance,CLOSED,enrique-alma-eso,,2026-11-30T15:56:20Z,2026-11-30T15:56:20Z,,https://github.com/casangi/RADPS-roadmap/issues/57
 Infrastructure,Done,Issue,casangi/astroviper,331,"Document arcae as the casacore backend; remove python-casacore from the README, extras and tests",CLOSED,Jan-Willem,,2026-10-16T17:58:42Z,2026-10-16T17:58:42Z,,https://github.com/casangi/astroviper/issues/331
@@ -200,9 +206,9 @@ Infrastructure,Done,Issue,casangi/xradio,676,Add the dependency review workflow,
 Infrastructure,Done,Issue,casangi/xradio,681,"`frequency` axis is not always increasing: `open_asdm` never reverses it, MSv2 readers check two channels",CLOSED,Jan-Willem,,2026-11-06T15:00:22Z,2026-11-06T15:00:22Z,,https://github.com/casangi/xradio/issues/681
 Infrastructure,Done,Issue,casangi/xradio,697,ASDM Backend: add weather_xds,CLOSED,FedeMPouzols,enhancement,2026-12-01T15:22:31Z,2026-12-01T15:22:31Z,casangi/RADPS-roadmap#139,https://github.com/casangi/xradio/issues/697
 Infrastructure,Done,Issue,casangi/xradio,701,Bug: Can't convert MS to PS,CLOSED,Jan-Willem,,2026-12-07T10:34:14Z,2026-12-07T10:34:14Z,,https://github.com/casangi/xradio/issues/701
-Infrastructure,In progress,Issue,casangi/RADPS-roadmap,117,Epic: RADIO (Radio Astronomy Data-processing Inter-Operability) Reference Architecture,OPEN,Jan-Willem,Data Processing Workflows; Performance,2026-11-10T16:49:43Z,,,https://github.com/casangi/RADPS-roadmap/issues/117
+Infrastructure,In progress,Issue,casangi/RADPS-roadmap,117,Epic: RADIO (Radio Astronomy Data-processing Inter-Operability) Reference Architecture,OPEN,Jan-Willem,Data Processing Workflows; Performance; Move to PI27.1,2026-12-09T17:12:54Z,,,https://github.com/casangi/RADPS-roadmap/issues/117
 Infrastructure,In progress,Issue,casangi/RADPS-roadmap,135,port Adaptive Scale Clean (ASP) from CASA into astroviper,CLOSED,Jan-Willem smcastro,AI,2026-11-10T16:51:05Z,2026-10-19T21:28:44Z,casangi/RADPS-roadmap#133,https://github.com/casangi/RADPS-roadmap/issues/135
-Infrastructure,In progress,Issue,casangi/RADPS-roadmap,139,Epic: ASDM backend improvements,OPEN,FedeMPouzols,Data Schemas,2026-11-26T16:58:13Z,,,https://github.com/casangi/RADPS-roadmap/issues/139
+Infrastructure,In progress,Issue,casangi/RADPS-roadmap,139,Epic: ASDM backend improvements,OPEN,FedeMPouzols,Data Schemas; Move to PI27.1,2026-12-09T17:13:09Z,,,https://github.com/casangi/RADPS-roadmap/issues/139
 Infrastructure,In progress,Issue,casangi/benchviper,27,Force workflow failure when benchmarks fail to execute,OPEN,awells-nrao,,2026-11-10T16:51:13Z,,,https://github.com/casangi/benchviper/issues/27
 Infrastructure,In progress,Issue,casangi/pyasdm,30,binary table improvement,OPEN,bgarwood,,2026-11-10T16:49:58Z,,casangi/RADPS-roadmap#139,https://github.com/casangi/pyasdm/issues/30
 Infrastructure,In progress,Issue,casangi/testviper,34,Prototype first workflow integration test,OPEN,awells-nrao smcastro taktsutsumi,,2026-11-24T16:45:46Z,,casangi/RADPS-roadmap#109,https://github.com/casangi/testviper/issues/34
@@ -228,7 +234,6 @@ Infrastructure,Won't Do,Issue,casangi/RADPS-roadmap,62,Epic:  Refactor of XRADIO
 Infrastructure,Won't Do,Issue,casangi/xradio,577,Improve Memory Performance of convert_msv2_to_processing_set,OPEN,enrique-alma-eso,,2026-08-24T07:48:13Z,,casangi/RADPS-roadmap#62,https://github.com/casangi/xradio/issues/577
 Management,Done,Issue,casangi/RADPS-roadmap,199,Epic:  RADPS-ALMA - ALMA-D3 Interface process,CLOSED,aakepley,,2026-11-20T19:53:05Z,2026-11-20T19:53:05Z,,https://github.com/casangi/RADPS-roadmap/issues/199
 Management,In progress,Issue,casangi/RADPS-roadmap,197,Add guidelines for issue and PR creation to AGENTS.md,OPEN,aakepley,,2026-11-10T16:53:52Z,,,https://github.com/casangi/RADPS-roadmap/issues/197
-Management,In progress,Issue,casangi/RADPS-roadmap,219,Epic: AI Usage,OPEN,Jan-Willem,AI,2026-11-30T20:19:03Z,,,https://github.com/casangi/RADPS-roadmap/issues/219
 Management,In progress,Issue,casangi/radps-sccb,2,SCCB: Add full polarization imaging to RADPS-ALMA project scope,OPEN,sspitale,,2026-10-21T17:20:32Z,,,https://github.com/casangi/radps-sccb/issues/2
 Management,In progress,Issue,casangi/radpsdocs,25,Initiate RADPS memo series,OPEN,aakepley,Memo Series,2026-04-28T17:21:14Z,,casangi/RADPS-roadmap#25,https://github.com/casangi/radpsdocs/issues/25
 Pipeline,Done,Issue,casangi/radps-context,15,Decide logical components and architecture style,OPEN,krlberry sbooth-nrao,,2026-11-30T20:02:21Z,,casangi/RADPS-roadmap#207,https://github.com/casangi/radps-context/issues/15

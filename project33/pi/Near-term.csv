@@ -1,10 +1,9 @@
 team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,parent,url
-External,Backlog,Issue,casangi/RADPS-roadmap,54,Epic:  ALMA-D3 - Data Access Interface Definition,OPEN,,Data Processing Workflows; System Integration; ALMA ICT,2026-11-20T19:55:08Z,,,https://github.com/casangi/RADPS-roadmap/issues/54
-External,In progress,Issue,casangi/RADPS-roadmap,51,Epic:  ALMA-D3 - Workflow Initialization Interface Definition,OPEN,aakepley,System Integration; ALMA ICT,2026-11-20T19:55:03Z,,,https://github.com/casangi/RADPS-roadmap/issues/51
+Calibration,Backlog,Issue,casangi/RADPS-roadmap,259,Epic: Analyze how to incorporate existing IF Calibration Pipeline heuristics into RADIO architecture,OPEN,,,2026-12-08T14:41:59Z,,,https://github.com/casangi/RADPS-roadmap/issues/259
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,217,Epic: Imaging Campaign on real data,OPEN,,,2026-12-08T21:18:40Z,,,https://github.com/casangi/RADPS-roadmap/issues/217
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,220,Epic: Visibility visualization GUI,OPEN,,Visualization,2026-11-03T17:38:47Z,,,https://github.com/casangi/RADPS-roadmap/issues/220
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,221,Epic: Calibration data set visualization GUI,OPEN,,Visualization,2026-11-03T17:38:50Z,,,https://github.com/casangi/RADPS-roadmap/issues/221
-Imaging,Backlog,Issue,casangi/RADPS-roadmap,235,Epic: Simulated Reference Imaging Data Sets for Acceptance Tests,OPEN,aakepley Jan-Willem smcastro,,2026-11-05T19:46:15Z,,,https://github.com/casangi/RADPS-roadmap/issues/235
+Imaging,Backlog,Issue,casangi/RADPS-roadmap,235,Epic: Simulated Reference Imaging Data Sets for Acceptance Tests,OPEN,aakepley Jan-Willem smcastro,,2026-12-09T16:48:44Z,,,https://github.com/casangi/RADPS-roadmap/issues/235
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,239,Epic: Detailed science validation of find_continuum,OPEN,,,2026-11-19T14:54:11Z,,,https://github.com/casangi/RADPS-roadmap/issues/239
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,240,Epic: Detailed science validation auto-multithresh,OPEN,,,2026-11-19T14:54:13Z,,,https://github.com/casangi/RADPS-roadmap/issues/240
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,241,Epic: Detailed science validation of uv continuum subtraction,OPEN,,,2026-11-19T14:54:15Z,,,https://github.com/casangi/RADPS-roadmap/issues/241
@@ -13,10 +12,11 @@ Imaging,Backlog,Issue,casangi/RADPS-roadmap,257,Epic: gridding convolution data 
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,30,Epic: User-facing tutorial focusing on  prototype imaging functionality for scientists,OPEN,,Imaging,2026-11-05T19:43:42Z,,,https://github.com/casangi/RADPS-roadmap/issues/30
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,41,Epic: Prototype Including Self-Calibration in IF Imaging Workflow,OPEN,,Data Processing Workflows,2026-11-20T17:37:37Z,,,https://github.com/casangi/RADPS-roadmap/issues/41
 Imaging,Done,Issue,casangi/RADPS-roadmap,140,Epic: Auto-multithresh Implementation,CLOSED,,,2026-11-19T14:57:58Z,2026-11-19T14:57:58Z,,https://github.com/casangi/RADPS-roadmap/issues/140
-Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,11,Epic: Flagging set specifications,OPEN,,Flagging,2026-11-30T20:18:54Z,,,https://github.com/casangi/RADPS-roadmap/issues/11
+Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,13,Epic: Flagging task scaling,OPEN,,Flagging; Performance,2026-11-03T17:47:35Z,,,https://github.com/casangi/RADPS-roadmap/issues/13
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,201,Epic: Incorporate VIPER into SIS testing,OPEN,awells-nrao,,2026-11-05T19:46:41Z,,,https://github.com/casangi/RADPS-roadmap/issues/201
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,23,Epic: Incorporate GPU Gridder Code into Astroviper,OPEN,,Deployment Patterns,2026-12-08T23:45:17Z,,,https://github.com/casangi/RADPS-roadmap/issues/23
 Infrastructure,Backlog,Issue,casangi/graphviper,65,python-graphviz needs to be installed in addition to graphviz,OPEN,,,2026-07-21T17:28:05Z,,,https://github.com/casangi/graphviper/issues/65
+Management,Backlog,Issue,casangi/RADPS-roadmap,143,Epic: Compute Infrastructure recommendations,OPEN,,,2026-12-09T17:22:20Z,,,https://github.com/casangi/RADPS-roadmap/issues/143
 Management,Backlog,Issue,casangi/RADPS-roadmap,226,Epic: Develop requirements for local test infrastructure,OPEN,Jan-Willem,,2026-11-05T19:41:11Z,,,https://github.com/casangi/RADPS-roadmap/issues/226
 Management,Backlog,Issue,casangi/RADPS-roadmap,26,Epic: RADPS Program level documentation,OPEN,,,2026-10-15T15:18:31Z,,,https://github.com/casangi/RADPS-roadmap/issues/26
 Management,Backlog,Issue,casangi/RADPS-roadmap,50,Epic:  ngVLA Data Reduction Reports Use Cases,OPEN,,Data Reduction Reports,2026-11-06T19:43:36Z,,,https://github.com/casangi/RADPS-roadmap/issues/50
@@ -27,7 +27,6 @@ Management,Backlog,Issue,casangi/radpsdocs,31,add line about MOU to memo,OPEN,aa
 Management,Backlog,Issue,casangi/radpsdocs,32,proofread memo,OPEN,,,2026-04-28T17:21:14Z,,casangi/radpsdocs#25,https://github.com/casangi/radpsdocs/issues/32
 Management,Backlog,Issue,casangi/radpsdocs,4,Put together RADPS resources list wiki page,OPEN,aakepley,ReadTheDocs,2026-04-21T21:43:31Z,,casangi/radpsdocs#9,https://github.com/casangi/radpsdocs/issues/4
 Management,Backlog,Issue,casangi/radpsdocs,9,Initial RADPS Program Documentation,OPEN,aakepley e-koch,Epic,2025-10-14T18:47:51Z,,casangi/RADPS-roadmap#26,https://github.com/casangi/radpsdocs/issues/9
-Management,In progress,Issue,casangi/RADPS-roadmap,25,Epic: RADPS Intro Memo & Series,OPEN,aakepley,Heuristics; Algorithms,2026-10-15T15:15:56Z,,,https://github.com/casangi/RADPS-roadmap/issues/25
 Pipeline,Backlog,Issue,casangi/RADPS-roadmap,204,Epic: Analyze how to incorporate existing IF Imaging Pipeline heuristics into RADIO architecture,OPEN,,,2026-12-08T14:43:05Z,,,https://github.com/casangi/RADPS-roadmap/issues/204
 Pipeline,Backlog,Issue,casangi/RADPS-roadmap,29,"Epic: Hybrid workflow mixing legacy domain functions with astroviper, CASA, etc. running in RADPS Workflow and Resource Manager",OPEN,,Data Processing Workflows; Deployment Patterns; PI Planning Discussion Topic,2026-12-08T18:58:11Z,,,https://github.com/casangi/RADPS-roadmap/issues/29
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,105,Epic:  Single-Dish Cadence imaging benchmarking,OPEN,,Imaging; Single Dish,2026-12-08T07:59:09Z,,,https://github.com/casangi/RADPS-roadmap/issues/105
@@ -38,4 +37,3 @@ Single Dish,Backlog,Issue,casangi/RADPS-roadmap,253,Epic: Functionality equivale
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,86,Epic:  Assessment of dependency on libsakura,OPEN,,Single Dish,2026-11-06T19:37:33Z,,,https://github.com/casangi/RADPS-roadmap/issues/86
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,88,Epic:  Single-Dish baseline subtraction domain code - Polynominal fitting,OPEN,,Single Dish,2026-11-06T19:39:06Z,,,https://github.com/casangi/RADPS-roadmap/issues/88
 Visualization,Done,Issue,casangi/cubevis,5,use xradio to load msv4 data,CLOSED,schiebel,,2026-11-19T20:04:46Z,2026-11-19T20:01:39Z,casangi/RADPS-roadmap#220,https://github.com/casangi/cubevis/issues/5
-,Backlog,Issue,casangi/RADPS-roadmap,143,Epic: Compute Infrastructure recommendations,OPEN,,,2026-11-05T19:48:44Z,,,https://github.com/casangi/RADPS-roadmap/issues/143

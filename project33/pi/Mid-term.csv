@@ -1,6 +1,9 @@
 team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,parent,url
 Calibration,Backlog,Issue,casangi/RADPS-roadmap,38,Epic:  Calibration solve scaling,OPEN,,Calibration; Performance,2026-11-03T17:34:52Z,,,https://github.com/casangi/RADPS-roadmap/issues/38
 Calibration,Backlog,Issue,casangi/RADPS-roadmap,45,Epic:  Prototype Calibration Workflow,OPEN,,Calibration; Data Processing Workflows,2026-11-03T17:34:56Z,,,https://github.com/casangi/RADPS-roadmap/issues/45
+External,Backlog,Issue,casangi/RADPS-roadmap,230,Epic: Deploy Workflow and Resource Manager at JAO,OPEN,,,2026-12-03T14:10:59Z,,,https://github.com/casangi/RADPS-roadmap/issues/230
+External,Backlog,Issue,casangi/RADPS-roadmap,231,Epic: Deploy Workflow and Resource Manager at the ARCs,OPEN,,,2026-12-03T14:11:03Z,,,https://github.com/casangi/RADPS-roadmap/issues/231
+External,Backlog,Issue,casangi/RADPS-roadmap,242,Epic: IF Imaging Prototype Workflow tests at JAO,OPEN,,,2026-11-19T15:06:41Z,,,https://github.com/casangi/RADPS-roadmap/issues/242
 External,Backlog,Issue,casangi/RADPS-roadmap,53,Epic:  ALMA-D3 - Workflow Outputs Interface Definition,OPEN,aakepley,Data Processing Workflows; Data Reduction Reports; System Integration; ALMA ICT,2026-11-05T19:47:22Z,,,https://github.com/casangi/RADPS-roadmap/issues/53
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,22,Epic: Ephemeris Imaging,OPEN,,Imaging,2026-12-08T14:49:41Z,,,https://github.com/casangi/RADPS-roadmap/issues/22
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,228,Epic: Cube Polarization Imaging,OPEN,,,2026-11-03T17:59:35Z,,,https://github.com/casangi/RADPS-roadmap/issues/228
@@ -17,6 +20,3 @@ Single Dish,Backlog,Issue,casangi/RADPS-roadmap,82,Epic:  Prototype ALMA Total-P
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,89,Epic:  Single-Dish baseline subtraction domain code: cspline fitting,OPEN,,Single Dish; Baseline Subtraction,2026-11-06T19:39:08Z,,,https://github.com/casangi/RADPS-roadmap/issues/89
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,91,Epic:  Single-Dish baseline subtraction domain code: sinusoidal fitting,OPEN,,Single Dish; Baseline Subtraction,2026-11-06T19:39:14Z,,,https://github.com/casangi/RADPS-roadmap/issues/91
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,92,Epic:  Offline atmospheric correction domain code,OPEN,,Algorithms; Single Dish,2026-11-06T19:39:17Z,,,https://github.com/casangi/RADPS-roadmap/issues/92
-,Backlog,Issue,casangi/RADPS-roadmap,230,Epic: Deploy Workflow and Resource Manager at JAO,OPEN,,,2026-12-03T14:10:59Z,,,https://github.com/casangi/RADPS-roadmap/issues/230
-,Backlog,Issue,casangi/RADPS-roadmap,231,Epic: Deploy Workflow and Resource Manager at the ARCs,OPEN,,,2026-12-03T14:11:03Z,,,https://github.com/casangi/RADPS-roadmap/issues/231
-,Backlog,Issue,casangi/RADPS-roadmap,242,Epic: IF Imaging Prototype Workflow tests at JAO,OPEN,,,2026-11-19T15:06:41Z,,,https://github.com/casangi/RADPS-roadmap/issues/242
