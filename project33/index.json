@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:45:08Z",
+  "generated_at": "2026-12-11T03:39:01Z",
   "project": {
     "org": "casangi",
     "number": 33,
@@ -130,9 +130,9 @@
     "(no PI)"
   ],
   "pi_files": {
+    "Mid-term": "pi/Mid-term.csv",
     "PI27.1": "pi/PI27.1.csv",
     "PI26.4": "pi/PI26.4.csv",
-    "Mid-term": "pi/Mid-term.csv",
     "Near-term": "pi/Near-term.csv",
     "PI27.3": "pi/PI27.3.csv",
     "PI-4=26.3": "pi/PI-4-26.3.csv",
@@ -146,129 +146,6 @@
   },
   "item_count": 670,
   "counts": {
-    "PI27.1": {
-      "Calibration": {
-        "total": 1,
-        "done": 0,
-        "by_status": {
-          "Backlog": 1
-        }
-      },
-      "External": {
-        "total": 2,
-        "done": 0,
-        "by_status": {
-          "Backlog": 1,
-          "In progress": 1
-        }
-      },
-      "Imaging": {
-        "total": 7,
-        "done": 0,
-        "by_status": {
-          "Backlog": 7
-        }
-      },
-      "Infrastructure": {
-        "total": 1,
-        "done": 0,
-        "by_status": {
-          "Backlog": 1
-        }
-      },
-      "Management": {
-        "total": 4,
-        "done": 0,
-        "by_status": {
-          "Backlog": 2,
-          "In progress": 2
-        }
-      },
-      "Pipeline": {
-        "total": 2,
-        "done": 0,
-        "by_status": {
-          "Backlog": 2
-        }
-      },
-      "Single Dish": {
-        "total": 3,
-        "done": 0,
-        "by_status": {
-          "Backlog": 3
-        }
-      },
-      "(no team)": {
-        "total": 1,
-        "done": 0,
-        "by_status": {
-          "Backlog": 1
-        }
-      }
-    },
-    "PI26.4": {
-      "Calibration": {
-        "total": 7,
-        "done": 1,
-        "by_status": {
-          "Backlog": 1,
-          "Done": 1,
-          "In progress": 5
-        }
-      },
-      "External": {
-        "total": 1,
-        "done": 0,
-        "by_status": {
-          "In progress": 1
-        }
-      },
-      "Imaging": {
-        "total": 102,
-        "done": 56,
-        "by_status": {
-          "(no status)": 1,
-          "Backlog": 28,
-          "Done": 56,
-          "In progress": 16,
-          "Won't Do": 1
-        }
-      },
-      "Infrastructure": {
-        "total": 123,
-        "done": 75,
-        "by_status": {
-          "Backlog": 22,
-          "Done": 75,
-          "In progress": 24,
-          "Won't Do": 2
-        }
-      },
-      "Management": {
-        "total": 4,
-        "done": 1,
-        "by_status": {
-          "Done": 1,
-          "In progress": 3
-        }
-      },
-      "Pipeline": {
-        "total": 1,
-        "done": 1,
-        "by_status": {
-          "Done": 1
-        }
-      },
-      "Single Dish": {
-        "total": 14,
-        "done": 1,
-        "by_status": {
-          "Backlog": 10,
-          "Done": 1,
-          "In progress": 3
-        }
-      }
-    },
     "Mid-term": {
       "Calibration": {
         "total": 2,
@@ -320,6 +197,122 @@
         }
       }
     },
+    "PI27.1": {
+      "Calibration": {
+        "total": 2,
+        "done": 0,
+        "by_status": {
+          "Backlog": 2
+        }
+      },
+      "External": {
+        "total": 3,
+        "done": 0,
+        "by_status": {
+          "Backlog": 2,
+          "In progress": 1
+        }
+      },
+      "Imaging": {
+        "total": 7,
+        "done": 0,
+        "by_status": {
+          "Backlog": 7
+        }
+      },
+      "Infrastructure": {
+        "total": 1,
+        "done": 0,
+        "by_status": {
+          "Backlog": 1
+        }
+      },
+      "Management": {
+        "total": 4,
+        "done": 0,
+        "by_status": {
+          "Backlog": 2,
+          "In progress": 2
+        }
+      },
+      "Pipeline": {
+        "total": 2,
+        "done": 0,
+        "by_status": {
+          "Backlog": 2
+        }
+      },
+      "Single Dish": {
+        "total": 3,
+        "done": 0,
+        "by_status": {
+          "Backlog": 3
+        }
+      }
+    },
+    "PI26.4": {
+      "Calibration": {
+        "total": 7,
+        "done": 1,
+        "by_status": {
+          "Backlog": 1,
+          "Done": 1,
+          "In progress": 5
+        }
+      },
+      "External": {
+        "total": 1,
+        "done": 0,
+        "by_status": {
+          "In progress": 1
+        }
+      },
+      "Imaging": {
+        "total": 103,
+        "done": 57,
+        "by_status": {
+          "(no status)": 1,
+          "Backlog": 28,
+          "Done": 57,
+          "In progress": 16,
+          "Won't Do": 1
+        }
+      },
+      "Infrastructure": {
+        "total": 123,
+        "done": 75,
+        "by_status": {
+          "Backlog": 22,
+          "Done": 75,
+          "In progress": 24,
+          "Won't Do": 2
+        }
+      },
+      "Management": {
+        "total": 4,
+        "done": 1,
+        "by_status": {
+          "Done": 1,
+          "In progress": 3
+        }
+      },
+      "Pipeline": {
+        "total": 1,
+        "done": 1,
+        "by_status": {
+          "Done": 1
+        }
+      },
+      "Single Dish": {
+        "total": 14,
+        "done": 1,
+        "by_status": {
+          "Backlog": 10,
+          "Done": 1,
+          "In progress": 3
+        }
+      }
+    },
     "Near-term": {
       "Calibration": {
         "total": 1,
@@ -328,12 +321,18 @@
           "Backlog": 1
         }
       },
-      "Imaging": {
-        "total": 12,
-        "done": 1,
+      "External": {
+        "total": 1,
+        "done": 0,
         "by_status": {
-          "Backlog": 11,
-          "Done": 1
+          "Backlog": 1
+        }
+      },
+      "Imaging": {
+        "total": 11,
+        "done": 0,
+        "by_status": {
+          "Backlog": 11
         }
       },
       "Infrastructure": {
@@ -488,13 +487,6 @@
           "Backlog": 2
         }
       },
-      "External": {
-        "total": 1,
-        "done": 0,
-        "by_status": {
-          "Backlog": 1
-        }
-      },
       "Imaging": {
         "total": 10,
         "done": 0,
@@ -519,10 +511,10 @@
     },
     "Triage": {
       "Calibration": {
-        "total": 2,
+        "total": 1,
         "done": 0,
         "by_status": {
-          "Backlog": 2
+          "Backlog": 1
         }
       },
       "Imaging": {

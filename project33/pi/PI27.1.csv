@@ -1,22 +1,23 @@
 team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,parent,url
 Calibration,Backlog,Issue,casangi/RADPS-roadmap,203,Hold detailed implementation design discussion ,OPEN,,,2026-09-11T13:53:36Z,,casangi/RADPS-roadmap#124,https://github.com/casangi/RADPS-roadmap/issues/203
-External,Backlog,Issue,casangi/RADPS-roadmap,54,Epic:  ALMA-D3 - Data Access Interface Definition,OPEN,,Data Processing Workflows; System Integration; ALMA ICT,2026-11-20T19:55:08Z,,,https://github.com/casangi/RADPS-roadmap/issues/54
-External,In progress,Issue,casangi/RADPS-roadmap,51,Epic:  ALMA-D3 - Workflow Initialization Interface Definition,OPEN,aakepley,System Integration; ALMA ICT,2026-11-20T19:55:03Z,,,https://github.com/casangi/RADPS-roadmap/issues/51
+Calibration,Backlog,Issue,casangi/RADPS-roadmap,243,Epic: interface to existing msv2 calibration tables,OPEN,,,2026-11-30T20:18:16Z,,,https://github.com/casangi/RADPS-roadmap/issues/243
+External,Backlog,Issue,casangi/RADPS-roadmap,273,Epic: ALMA-D3 - System Communication,OPEN,,,2026-12-10T23:02:53Z,,,https://github.com/casangi/RADPS-roadmap/issues/273
+External,Backlog,Issue,casangi/RADPS-roadmap,54,Epic:  ALMA-D3 - Data Access Interface Definition,OPEN,,Data Processing Workflows; System Integration; ALMA ICT,2026-12-10T23:02:49Z,,,https://github.com/casangi/RADPS-roadmap/issues/54
+External,In progress,Issue,casangi/RADPS-roadmap,51,Epic:  ALMA-D3 - Workflow Initialization Interface Definition,OPEN,aakepley,System Integration; ALMA ICT,2026-12-10T23:02:47Z,,,https://github.com/casangi/RADPS-roadmap/issues/51
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,18,Epic: Continuum Subtraction,OPEN,,Visibility Manipulation,2026-11-20T16:32:07Z,,,https://github.com/casangi/RADPS-roadmap/issues/18
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,202,Epic: TACC Continuum Performance Tests,OPEN,,Performance,2026-11-17T20:08:05Z,,,https://github.com/casangi/RADPS-roadmap/issues/202
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,210,Epic: Performance Targets for Imaging,OPEN,Kitchi Jan-Willem kgolap taktsutsumi hmuellergoe,,2026-11-16T21:14:49Z,,,https://github.com/casangi/RADPS-roadmap/issues/210
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,238,Epic:  Define parameters for worst case ALMA WSU continuum imaging,OPEN,aakepley,Imaging,2026-11-17T20:44:52Z,,,https://github.com/casangi/RADPS-roadmap/issues/238
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,27,Epic: MVP IF MOUS Imaging Workflow,OPEN,Jan-Willem,Data Processing Workflows,2026-12-01T21:31:35Z,,,https://github.com/casangi/RADPS-roadmap/issues/27
-Imaging,Backlog,Issue,casangi/RADPS-roadmap,274,Epic: ngVLA Spectral Cube Scaling on Horizon Simulation,OPEN,,,2026-12-09T18:01:11Z,,,https://github.com/casangi/RADPS-roadmap/issues/274
+Imaging,Backlog,Issue,casangi/RADPS-roadmap,274,Epic: ngVLA Spectral Cube Scaling on Horizon Simulation,OPEN,,,2026-12-10T23:03:38Z,,,https://github.com/casangi/RADPS-roadmap/issues/274
 Imaging,Backlog,Issue,casangi/astroviper,286,Fix plotting in iteration controller notebooks,OPEN,,Fundamental Core Function,2026-11-12T18:10:17Z,,,https://github.com/casangi/astroviper/issues/286
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,11,Epic: Flagging specification,OPEN,,Flagging,2026-12-09T17:32:27Z,,,https://github.com/casangi/RADPS-roadmap/issues/11
 Management,Backlog,Issue,casangi/RADPS-roadmap,206,Epic:  Process for documentation of VIPER architecture,OPEN,Jan-Willem,,2026-12-03T17:42:40Z,,,https://github.com/casangi/RADPS-roadmap/issues/206
-Management,Backlog,Issue,casangi/RADPS-roadmap,70,Epic:  Empirical Size of Compute Estimates,OPEN,,Performance,2026-12-09T17:21:46Z,,,https://github.com/casangi/RADPS-roadmap/issues/70
+Management,Backlog,Issue,casangi/RADPS-roadmap,70,Epic:  Empirical Size of Compute Estimates,OPEN,,Performance,2026-12-10T23:03:56Z,,,https://github.com/casangi/RADPS-roadmap/issues/70
 Management,In progress,Issue,casangi/RADPS-roadmap,219,Epic: AI Usage,OPEN,Jan-Willem,AI,2026-11-30T20:19:03Z,,,https://github.com/casangi/RADPS-roadmap/issues/219
-Management,In progress,Issue,casangi/RADPS-roadmap,25,Epic: RADPS Intro Memo & Series,OPEN,aakepley,Heuristics; Algorithms,2026-12-09T17:49:10Z,,,https://github.com/casangi/RADPS-roadmap/issues/25
+Management,In progress,Issue,casangi/RADPS-roadmap,25,Epic: RADPS Intro Memo & Series,OPEN,aakepley,Heuristics; Algorithms,2026-12-10T23:03:11Z,,,https://github.com/casangi/RADPS-roadmap/issues/25
 Pipeline,Backlog,Issue,casangi/RADPS-roadmap,207,Epic:  Logical Workflow Design and Prototyping,OPEN,,,2026-11-30T20:18:20Z,,,https://github.com/casangi/RADPS-roadmap/issues/207
 Pipeline,Backlog,Issue,casangi/RADPS-roadmap,34,Epic:  Legacy CASA running in RADPS workflow manager,OPEN,,Deployment Patterns,2026-12-03T14:10:31Z,,,https://github.com/casangi/RADPS-roadmap/issues/34
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,250,Epic:  Generate amplitude calibration prototype,OPEN,,Calibration; Single Dish,2026-11-24T02:44:12Z,,,https://github.com/casangi/RADPS-roadmap/issues/250
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,251,Epic: Implement applycal prototype for single-dish usecase,OPEN,jrhosk,Calibration; Single Dish,2026-12-08T05:36:59Z,,,https://github.com/casangi/RADPS-roadmap/issues/251
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,93,Epic:  Single-Dish Ephemeris Imaging,OPEN,,Imaging; Algorithms; Single Dish,2026-12-08T05:35:09Z,,,https://github.com/casangi/RADPS-roadmap/issues/93
-,Backlog,Issue,casangi/RADPS-roadmap,273,Epic: ALMA-D3 - System Communication,OPEN,,,2026-12-09T17:52:00Z,,,https://github.com/casangi/RADPS-roadmap/issues/273

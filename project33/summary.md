@@ -1,27 +1,26 @@
 # RADPS Roadmap — status by PI and team
 
-Generated 2026-12-10T03:45:08Z from https://github.com/orgs/casangi/projects/33.
+Generated 2026-12-11T03:39:01Z from https://github.com/orgs/casangi/projects/33.
 
 Current PI: **PI26.4**
 
-## PI26.4 — 135/252 done (54%)
+## PI26.4 — 136/253 done (54%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do | (no status) |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Calibration | 1/7 | 14% | 1 | 5 | 1 | 0 | 0 |
 | External | 0/1 | 0% | 0 | 1 | 0 | 0 | 0 |
-| Imaging | 56/102 | 55% | 28 | 16 | 56 | 1 | 1 |
+| Imaging | 57/103 | 55% | 28 | 16 | 57 | 1 | 1 |
 | Infrastructure | 75/123 | 61% | 22 | 24 | 75 | 2 | 0 |
 | Management | 1/4 | 25% | 0 | 3 | 1 | 0 | 0 |
 | Pipeline | 1/1 | 100% | 0 | 0 | 1 | 0 | 0 |
 | Single Dish | 1/14 | 7% | 10 | 3 | 1 | 0 | 0 |
 
-## Far-term — 0/29 done (0%)
+## Far-term — 0/28 done (0%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do |
 |---|---:|---:|---:|---:|---:|---:|
 | Calibration | 0/2 | 0% | 2 | 0 | 0 | 0 |
-| External | 0/1 | 0% | 1 | 0 | 0 | 0 |
 | Imaging | 0/10 | 0% | 10 | 0 | 0 | 0 |
 | Management | 0/2 | 0% | 2 | 0 | 0 | 0 |
 | Single Dish | 0/14 | 0% | 14 | 0 | 0 | 0 |
@@ -38,23 +37,24 @@ Current PI: **PI26.4**
 | Pipeline | 0/1 | 0% | 1 | 0 | 0 | 0 |
 | Single Dish | 0/5 | 0% | 5 | 0 | 0 | 0 |
 
-## Near-term — 2/38 done (5%)
+## Near-term — 1/38 done (3%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do |
 |---|---:|---:|---:|---:|---:|---:|
 | Calibration | 0/1 | 0% | 1 | 0 | 0 | 0 |
-| Imaging | 1/12 | 8% | 11 | 0 | 1 | 0 |
+| External | 0/1 | 0% | 1 | 0 | 0 | 0 |
+| Imaging | 0/11 | 0% | 11 | 0 | 0 | 0 |
 | Infrastructure | 0/4 | 0% | 4 | 0 | 0 | 0 |
 | Management | 0/11 | 0% | 11 | 0 | 0 | 0 |
 | Pipeline | 0/2 | 0% | 2 | 0 | 0 | 0 |
 | Single Dish | 0/7 | 0% | 7 | 0 | 0 | 0 |
 | Visualization | 1/1 | 100% | 0 | 0 | 1 | 0 |
 
-## Triage — 0/16 done (0%)
+## Triage — 0/15 done (0%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do |
 |---|---:|---:|---:|---:|---:|---:|
-| Calibration | 0/2 | 0% | 2 | 0 | 0 | 0 |
+| Calibration | 0/1 | 0% | 1 | 0 | 0 | 0 |
 | Imaging | 0/6 | 0% | 6 | 0 | 0 | 0 |
 | Infrastructure | 0/6 | 0% | 5 | 0 | 0 | 1 |
 | Single Dish | 0/2 | 0% | 1 | 0 | 0 | 1 |
@@ -73,18 +73,17 @@ Current PI: **PI26.4**
 | Imaging | 0/2 | 0% | 2 | 0 | 0 | 0 |
 | Pipeline | 0/3 | 0% | 3 | 0 | 0 | 0 |
 
-## PI27.1 — 0/21 done (0%)
+## PI27.1 — 0/22 done (0%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do |
 |---|---:|---:|---:|---:|---:|---:|
-| Calibration | 0/1 | 0% | 1 | 0 | 0 | 0 |
-| External | 0/2 | 0% | 1 | 1 | 0 | 0 |
+| Calibration | 0/2 | 0% | 2 | 0 | 0 | 0 |
+| External | 0/3 | 0% | 2 | 1 | 0 | 0 |
 | Imaging | 0/7 | 0% | 7 | 0 | 0 | 0 |
 | Infrastructure | 0/1 | 0% | 1 | 0 | 0 | 0 |
 | Management | 0/4 | 0% | 2 | 2 | 0 | 0 |
 | Pipeline | 0/2 | 0% | 2 | 0 | 0 | 0 |
 | Single Dish | 0/3 | 0% | 3 | 0 | 0 | 0 |
-| (no team) | 0/1 | 0% | 1 | 0 | 0 | 0 |
 
 ## PI-4=26.3 — 158/162 done (98%)
 

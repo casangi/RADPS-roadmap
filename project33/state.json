@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T03:45:08Z",
+ "generated_at": "2026-12-11T03:39:01Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -353,7 +353,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/140": {
    "number": 140,
-   "pi": "Near-term",
+   "pi": "PI26.4",
    "repo": "casangi/RADPS-roadmap",
    "state": "CLOSED",
    "status": "Done",
@@ -1053,7 +1053,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/243": {
    "number": 243,
-   "pi": "Triage",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1357,7 +1357,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "",
+   "team": "External",
    "title": "Epic: ALMA-D3 - System Communication",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/273"
   },
@@ -1623,7 +1623,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/53": {
    "number": 53,
-   "pi": "Mid-term",
+   "pi": "Near-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1643,7 +1643,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/55": {
    "number": 55,
-   "pi": "Far-term",
+   "pi": "Mid-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",

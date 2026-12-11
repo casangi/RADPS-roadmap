@@ -1801,3 +1801,8 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-10T00:58:43Z,casangi/krait,15,Open Helpdesk ticket for permissions to move GOODS-N single field from cvluster to AOC,project,,added,https://github.com/casangi/krait/issues/15
 2026-12-10T00:58:43Z,casangi/RADPS-roadmap,69,Epic:  Quantifying the Cluster Utilization Efficiency,project,present,removed,https://github.com/casangi/RADPS-roadmap/issues/69
 2026-12-10T00:58:43Z,casangi/RADPS,95,Epic: ngVLA Spectral Cube Scaling on Horizon Simulation,project,present,removed,https://github.com/casangi/RADPS/issues/95
+2026-12-11T03:39:01Z,casangi/RADPS-roadmap,55,Epic: ALMA-D3 - User Interfaces,Program Increment,Far-term,Mid-term,https://github.com/casangi/RADPS-roadmap/issues/55
+2026-12-11T03:39:01Z,casangi/RADPS-roadmap,140,Epic: Auto-multithresh Implementation,Program Increment,Near-term,PI26.4,https://github.com/casangi/RADPS-roadmap/issues/140
+2026-12-11T03:39:01Z,casangi/RADPS-roadmap,53,Epic:  ALMA-D3 - Workflow Outputs Interface Definition,Program Increment,Mid-term,Near-term,https://github.com/casangi/RADPS-roadmap/issues/53
+2026-12-11T03:39:01Z,casangi/RADPS-roadmap,243,Epic: interface to existing msv2 calibration tables,Program Increment,Triage,PI27.1,https://github.com/casangi/RADPS-roadmap/issues/243
+2026-12-11T03:39:01Z,casangi/RADPS-roadmap,273,Epic: ALMA-D3 - System Communication,Team,,External,https://github.com/casangi/RADPS-roadmap/issues/273

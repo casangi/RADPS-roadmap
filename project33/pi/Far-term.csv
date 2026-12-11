@@ -1,7 +1,6 @@
 team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,parent,url
 Calibration,Backlog,Issue,casangi/RADPS-roadmap,42,Epic:  Prototype ALMA Low SNR Calibration,OPEN,,Calibration; Data Processing Workflows,2026-11-03T17:34:36Z,,,https://github.com/casangi/RADPS-roadmap/issues/42
 Calibration,Backlog,Issue,casangi/RADPS-roadmap,43,Epic:  Prototype ALMA Polarization calibration,OPEN,,Calibration; Polarization,2026-11-03T17:34:30Z,,,https://github.com/casangi/RADPS-roadmap/issues/43
-External,Backlog,Issue,casangi/RADPS-roadmap,55,Epic: ALMA-D3 - User Interfaces,OPEN,,System Integration; ALMA ICT,2026-11-20T19:54:36Z,,,https://github.com/casangi/RADPS-roadmap/issues/55
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,227,Epic: Continuum Polarization Imaging ,OPEN,,,2026-11-03T18:00:57Z,,,https://github.com/casangi/RADPS-roadmap/issues/227
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,229,Epic: QA for Continuum Polarization Imaging,OPEN,,,2026-11-03T22:59:19Z,,,https://github.com/casangi/RADPS-roadmap/issues/229
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,255,Epic: Imaging workflow for data from multiple arrays and configurations,OPEN,,,2026-12-08T21:10:30Z,,,https://github.com/casangi/RADPS-roadmap/issues/255
