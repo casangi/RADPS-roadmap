@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:12:37Z",
+  "generated_at": "2026-12-12T03:29:49Z",
   "project": {
     "org": "casangi",
     "number": 33,
@@ -144,7 +144,7 @@
     "(no PI)": "pi/no-pi.csv",
     "PI-1": "pi/PI-1.csv"
   },
-  "item_count": 670,
+  "item_count": 671,
   "counts": {
     "Mid-term": {
       "Calibration": {
@@ -268,23 +268,23 @@
         }
       },
       "Imaging": {
-        "total": 103,
-        "done": 57,
+        "total": 104,
+        "done": 58,
         "by_status": {
           "(no status)": 1,
-          "Backlog": 28,
-          "Done": 57,
-          "In progress": 16,
+          "Backlog": 29,
+          "Done": 58,
+          "In progress": 15,
           "Won't Do": 1
         }
       },
       "Infrastructure": {
         "total": 123,
-        "done": 75,
+        "done": 76,
         "by_status": {
           "Backlog": 22,
-          "Done": 75,
-          "In progress": 24,
+          "Done": 76,
+          "In progress": 23,
           "Won't Do": 2
         }
       },

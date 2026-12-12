@@ -1806,3 +1806,8 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-11T03:39:01Z,casangi/RADPS-roadmap,53,Epic:  ALMA-D3 - Workflow Outputs Interface Definition,Program Increment,Mid-term,Near-term,https://github.com/casangi/RADPS-roadmap/issues/53
 2026-12-11T03:39:01Z,casangi/RADPS-roadmap,243,Epic: interface to existing msv2 calibration tables,Program Increment,Triage,PI27.1,https://github.com/casangi/RADPS-roadmap/issues/243
 2026-12-11T03:39:01Z,casangi/RADPS-roadmap,273,Epic: ALMA-D3 - System Communication,Team,,External,https://github.com/casangi/RADPS-roadmap/issues/273
+2026-12-12T03:29:49Z,casangi/xradio,706,"msv2 engine: chunked reads still slower than xarray-ms when a tile holds all channels, and on repeat opens",Status,In progress,Done,https://github.com/casangi/xradio/issues/706
+2026-12-12T03:29:49Z,casangi/xradio,706,"msv2 engine: chunked reads still slower than xarray-ms when a tile holds all channels, and on repeat opens",state,OPEN,CLOSED,https://github.com/casangi/xradio/issues/706
+2026-12-12T03:29:49Z,casangi/krait,12,Run krait on macbook,Status,In progress,Done,https://github.com/casangi/krait/issues/12
+2026-12-12T03:29:49Z,casangi/krait,12,Run krait on macbook,state,OPEN,CLOSED,https://github.com/casangi/krait/issues/12
+2026-12-12T03:29:49Z,casangi/krait,16,Add a simulated continuum test to Krait,project,,added,https://github.com/casangi/krait/issues/16

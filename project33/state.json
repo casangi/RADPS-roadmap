@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T06:12:37Z",
+ "generated_at": "2026-12-12T03:29:49Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -4495,8 +4495,8 @@
    "number": 12,
    "pi": "PI26.4",
    "repo": "casangi/krait",
-   "state": "OPEN",
-   "status": "In progress",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Imaging",
    "title": "Run krait on macbook",
    "url": "https://github.com/casangi/krait/issues/12"
@@ -4520,6 +4520,16 @@
    "team": "",
    "title": "Open Helpdesk ticket for permissions to move GOODS-N single field from cvluster to AOC",
    "url": "https://github.com/casangi/krait/issues/15"
+  },
+  "https://github.com/casangi/krait/issues/16": {
+   "number": 16,
+   "pi": "PI26.4",
+   "repo": "casangi/krait",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Add a simulated continuum test to Krait",
+   "url": "https://github.com/casangi/krait/issues/16"
   },
   "https://github.com/casangi/pyasdm/issues/28": {
    "number": 28,
@@ -6675,8 +6685,8 @@
    "number": 706,
    "pi": "PI26.4",
    "repo": "casangi/xradio",
-   "state": "OPEN",
-   "status": "In progress",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "msv2 engine: chunked reads still slower than xarray-ms when a tile holds all channels, and on repeat opens",
    "url": "https://github.com/casangi/xradio/issues/706"
