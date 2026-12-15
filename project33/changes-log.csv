@@ -1811,3 +1811,9 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-12T03:29:49Z,casangi/krait,12,Run krait on macbook,Status,In progress,Done,https://github.com/casangi/krait/issues/12
 2026-12-12T03:29:49Z,casangi/krait,12,Run krait on macbook,state,OPEN,CLOSED,https://github.com/casangi/krait/issues/12
 2026-12-12T03:29:49Z,casangi/krait,16,Add a simulated continuum test to Krait,project,,added,https://github.com/casangi/krait/issues/16
+2026-12-15T07:46:50Z,casangi/RADPS-roadmap,268,Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data,Program Increment,,Mid-term,https://github.com/casangi/RADPS-roadmap/issues/268
+2026-12-15T07:46:50Z,casangi/RADPS-roadmap,269,Epic: Test Campaign 3 -  Imaging Work Flow on Real ALMA Data,Program Increment,,Mid-term,https://github.com/casangi/RADPS-roadmap/issues/269
+2026-12-15T07:46:50Z,casangi/RADPS-roadmap,276,Epic: Interface to existing CASA msv2 flagging information,project,,added,https://github.com/casangi/RADPS-roadmap/issues/276
+2026-12-15T07:46:50Z,casangi/RADPS-roadmap,277,Epic: Incorporate context into Imaging MVP,project,,added,https://github.com/casangi/RADPS-roadmap/issues/277
+2026-12-15T07:46:50Z,casangi/RADPS-roadmap,278,Epic: Logical Workflow Design and Prototyping for Calibration Workflow,project,,added,https://github.com/casangi/RADPS-roadmap/issues/278
+2026-12-15T07:46:50Z,casangi/RADPS-roadmap,279,Epic:  Incorporate Context into Calibration MVP,project,,added,https://github.com/casangi/RADPS-roadmap/issues/279

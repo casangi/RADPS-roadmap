@@ -1,7 +1,5 @@
 team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,parent,url
 External,Done,Issue,casangi/RADPS-roadmap,121,Initial Assessment of Workflow Initialization Proposal by ISAP,CLOSED,,,2026-10-14T20:30:00Z,2026-10-14T20:30:00Z,casangi/RADPS-roadmap#51,https://github.com/casangi/RADPS-roadmap/issues/121
-Imaging,Backlog,Issue,casangi/RADPS-roadmap,268,Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data,OPEN,,,2026-12-08T21:32:20Z,,,https://github.com/casangi/RADPS-roadmap/issues/268
-Imaging,Backlog,Issue,casangi/RADPS-roadmap,269,Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data,OPEN,,,2026-12-08T21:32:46Z,,,https://github.com/casangi/RADPS-roadmap/issues/269
 Imaging,Backlog,Issue,casangi/astroviper,487,Combined Continuum+Line Imaging,OPEN,hmuellergoe,,2026-12-01T13:46:20Z,,,https://github.com/casangi/astroviper/issues/487
 Imaging,Backlog,Issue,casangi/astroviper,488,Improve SED modelling for very wide spectral ranges,OPEN,hmuellergoe,,2026-12-01T20:59:26Z,,,https://github.com/casangi/astroviper/issues/488
 Imaging,Won't Do,Issue,casangi/xradio,516,Update Image Unit Tests,CLOSED,,,2026-11-10T16:52:21Z,2026-01-07T18:12:04Z,casangi/xradio#497,https://github.com/casangi/xradio/issues/516

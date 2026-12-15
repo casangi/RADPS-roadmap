@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T03:59:44Z",
+ "generated_at": "2026-12-15T07:46:50Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -1293,7 +1293,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/268": {
    "number": 268,
-   "pi": "",
+   "pi": "Mid-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1303,12 +1303,12 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/269": {
    "number": 269,
-   "pi": "",
+   "pi": "Mid-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
    "team": "Imaging",
-   "title": "Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data",
+   "title": "Epic: Test Campaign 3 -  Imaging Work Flow on Real ALMA Data",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/269"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/27": {
@@ -1370,6 +1370,46 @@
    "team": "Imaging",
    "title": "Epic: ngVLA Spectral Cube Scaling on Horizon Simulation",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/274"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/276": {
+   "number": 276,
+   "pi": "PI27.2",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Infrastructure",
+   "title": "Epic: Interface to existing CASA msv2 flagging information",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/276"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/277": {
+   "number": 277,
+   "pi": "PI27.2",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Pipeline",
+   "title": "Epic: Incorporate context into Imaging MVP",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/277"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/278": {
+   "number": 278,
+   "pi": "Near-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Logical Workflow Design and Prototyping for Calibration Workflow",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/278"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/279": {
+   "number": 279,
+   "pi": "PI27.2",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic:  Incorporate Context into Calibration MVP",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/279"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/29": {
    "number": 29,
@@ -1498,7 +1538,7 @@
    "state": "OPEN",
    "status": "Backlog",
    "team": "Imaging",
-   "title": "Epic:  Prototype Full Imaging Workflow Incluing Self-Calibration",
+   "title": "Epic:  Full Imaging Workflow Including Self-Calibration",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/40"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/41": {
@@ -1938,7 +1978,7 @@
    "state": "OPEN",
    "status": "Backlog",
    "team": "Imaging",
-   "title": "Epic:  Ephemeris Imaging workflow",
+   "title": "Epic:  Include ephemeris sources in Imaging workflow",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/84"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/85": {

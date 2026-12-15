@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:59:44Z",
+  "generated_at": "2026-12-15T07:46:50Z",
   "project": {
     "org": "casangi",
     "number": 33,
@@ -144,7 +144,7 @@
     "(no PI)": "pi/no-pi.csv",
     "PI-1": "pi/PI-1.csv"
   },
-  "item_count": 671,
+  "item_count": 675,
   "counts": {
     "Mid-term": {
       "Calibration": {
@@ -162,10 +162,10 @@
         }
       },
       "Imaging": {
-        "total": 4,
+        "total": 6,
         "done": 0,
         "by_status": {
-          "Backlog": 4
+          "Backlog": 6
         }
       },
       "Infrastructure": {
@@ -369,6 +369,13 @@
         "by_status": {
           "Done": 1
         }
+      },
+      "(no team)": {
+        "total": 1,
+        "done": 0,
+        "by_status": {
+          "Backlog": 1
+        }
       }
     },
     "PI27.3": {
@@ -556,11 +563,25 @@
           "Backlog": 2
         }
       },
-      "Pipeline": {
-        "total": 3,
+      "Infrastructure": {
+        "total": 1,
         "done": 0,
         "by_status": {
-          "Backlog": 3
+          "Backlog": 1
+        }
+      },
+      "Pipeline": {
+        "total": 4,
+        "done": 0,
+        "by_status": {
+          "Backlog": 4
+        }
+      },
+      "(no team)": {
+        "total": 1,
+        "done": 0,
+        "by_status": {
+          "Backlog": 1
         }
       }
     },
@@ -597,10 +618,10 @@
         }
       },
       "Imaging": {
-        "total": 5,
+        "total": 3,
         "done": 0,
         "by_status": {
-          "Backlog": 4,
+          "Backlog": 2,
           "Won't Do": 1
         }
       },
