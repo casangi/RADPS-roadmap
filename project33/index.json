@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:08:11Z",
+  "generated_at": "2026-12-16T19:58:05Z",
   "project": {
     "org": "casangi",
     "number": 33,
@@ -130,10 +130,10 @@
     "(no PI)"
   ],
   "pi_files": {
+    "Near-term": "pi/Near-term.csv",
     "PI27.1": "pi/PI27.1.csv",
     "PI26.4": "pi/PI26.4.csv",
     "Mid-term": "pi/Mid-term.csv",
-    "Near-term": "pi/Near-term.csv",
     "PI27.3": "pi/PI27.3.csv",
     "PI-4=26.3": "pi/PI-4-26.3.csv",
     "PI-3": "pi/PI-3.csv",
@@ -144,8 +144,67 @@
     "(no PI)": "pi/no-pi.csv",
     "PI-1": "pi/PI-1.csv"
   },
-  "item_count": 675,
+  "item_count": 686,
   "counts": {
+    "Near-term": {
+      "Calibration": {
+        "total": 2,
+        "done": 0,
+        "by_status": {
+          "Backlog": 2
+        }
+      },
+      "Imaging": {
+        "total": 11,
+        "done": 1,
+        "by_status": {
+          "Backlog": 10,
+          "Done": 1
+        }
+      },
+      "Infrastructure": {
+        "total": 4,
+        "done": 0,
+        "by_status": {
+          "Backlog": 4
+        }
+      },
+      "Management": {
+        "total": 11,
+        "done": 0,
+        "by_status": {
+          "Backlog": 11
+        }
+      },
+      "Pipeline": {
+        "total": 2,
+        "done": 0,
+        "by_status": {
+          "Backlog": 2
+        }
+      },
+      "Single Dish": {
+        "total": 7,
+        "done": 0,
+        "by_status": {
+          "Backlog": 7
+        }
+      },
+      "Visualization": {
+        "total": 1,
+        "done": 1,
+        "by_status": {
+          "Done": 1
+        }
+      },
+      "(no team)": {
+        "total": 2,
+        "done": 0,
+        "by_status": {
+          "Backlog": 2
+        }
+      }
+    },
     "PI27.1": {
       "Calibration": {
         "total": 2,
@@ -277,10 +336,10 @@
         }
       },
       "Imaging": {
-        "total": 6,
+        "total": 8,
         "done": 0,
         "by_status": {
-          "Backlog": 6
+          "Backlog": 8
         }
       },
       "Infrastructure": {
@@ -310,63 +369,12 @@
         "by_status": {
           "Backlog": 5
         }
-      }
-    },
-    "Near-term": {
-      "Calibration": {
-        "total": 1,
-        "done": 0,
-        "by_status": {
-          "Backlog": 1
-        }
-      },
-      "Imaging": {
-        "total": 11,
-        "done": 0,
-        "by_status": {
-          "Backlog": 11
-        }
-      },
-      "Infrastructure": {
-        "total": 4,
-        "done": 0,
-        "by_status": {
-          "Backlog": 4
-        }
-      },
-      "Management": {
-        "total": 11,
-        "done": 0,
-        "by_status": {
-          "Backlog": 11
-        }
-      },
-      "Pipeline": {
-        "total": 2,
-        "done": 0,
-        "by_status": {
-          "Backlog": 2
-        }
-      },
-      "Single Dish": {
-        "total": 7,
-        "done": 0,
-        "by_status": {
-          "Backlog": 7
-        }
-      },
-      "Visualization": {
-        "total": 1,
-        "done": 1,
-        "by_status": {
-          "Done": 1
-        }
       },
       "(no team)": {
-        "total": 1,
+        "total": 3,
         "done": 0,
         "by_status": {
-          "Backlog": 1
+          "Backlog": 3
         }
       }
     },
@@ -487,10 +495,10 @@
         }
       },
       "Imaging": {
-        "total": 10,
+        "total": 13,
         "done": 0,
         "by_status": {
-          "Backlog": 10
+          "Backlog": 13
         }
       },
       "Management": {
@@ -506,16 +514,16 @@
         "by_status": {
           "Backlog": 14
         }
+      },
+      "(no team)": {
+        "total": 2,
+        "done": 0,
+        "by_status": {
+          "Backlog": 2
+        }
       }
     },
     "Triage": {
-      "Calibration": {
-        "total": 1,
-        "done": 0,
-        "by_status": {
-          "Backlog": 1
-        }
-      },
       "Imaging": {
         "total": 6,
         "done": 0,
@@ -524,10 +532,10 @@
         }
       },
       "Infrastructure": {
-        "total": 6,
+        "total": 7,
         "done": 0,
         "by_status": {
-          "Backlog": 5,
+          "Backlog": 6,
           "Won't Do": 1
         }
       },
@@ -567,13 +575,6 @@
         "done": 0,
         "by_status": {
           "Backlog": 4
-        }
-      },
-      "(no team)": {
-        "total": 1,
-        "done": 0,
-        "by_status": {
-          "Backlog": 1
         }
       }
     },

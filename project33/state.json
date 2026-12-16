@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:08:11Z",
+ "generated_at": "2026-12-16T19:58:05Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -825,8 +825,8 @@
    "number": 217,
    "pi": "Near-term",
    "repo": "casangi/RADPS-roadmap",
-   "state": "OPEN",
-   "status": "Backlog",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Imaging",
    "title": "Epic: Imaging Campaign on real data",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/217"
@@ -1073,7 +1073,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/246": {
    "number": 246,
-   "pi": "Triage",
+   "pi": "Near-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1403,13 +1403,103 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/279": {
    "number": 279,
-   "pi": "PI27.2",
+   "pi": "Near-term",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
    "team": "",
    "title": "Epic:  Incorporate Context into Calibration MVP",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/279"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/280": {
+   "number": 280,
+   "pi": "Mid-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Support for JAO Acceptance Process for WRM",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/280"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/281": {
+   "number": 281,
+   "pi": "Triage",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Infrastructure",
+   "title": "Epic: Read FITSIDI",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/281"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/282": {
+   "number": 282,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Epic: Support IF Imaging Workflow Acceptance Testing at JAO",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/282"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/283": {
+   "number": 283,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Support for IF Calibration Workflow Acceptance Testing at JAO",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/283"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/285": {
+   "number": 285,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Epic: Support for GOUS Workflow Acceptance Testing at JAO",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/285"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/286": {
+   "number": 286,
+   "pi": "Mid-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Epic: Validate ALMA Antenna Response Models",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/286"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/287": {
+   "number": 287,
+   "pi": "Mid-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Common PPDP",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/287"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/288": {
+   "number": 288,
+   "pi": "Mid-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Epic: Imaging PPDP",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/288"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/289": {
+   "number": 289,
+   "pi": "Mid-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Calibration PPDP",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/289"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/29": {
    "number": 29,
@@ -1420,6 +1510,26 @@
    "team": "Pipeline",
    "title": "Epic: Hybrid workflow mixing legacy domain functions with astroviper, CASA, etc. running in RADPS Workflow and Resource Manager",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/29"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/290": {
+   "number": 290,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Epic: Single Dish PPDP",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/290"
+  },
+  "https://github.com/casangi/RADPS-roadmap/issues/291": {
+   "number": 291,
+   "pi": "Far-term",
+   "repo": "casangi/RADPS-roadmap",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Epic: GOUS PPDP",
+   "url": "https://github.com/casangi/RADPS-roadmap/issues/291"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/3": {
    "number": 3,

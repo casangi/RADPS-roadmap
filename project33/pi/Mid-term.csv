@@ -8,6 +8,8 @@ Imaging,Backlog,Issue,casangi/RADPS-roadmap,22,Epic: Ephemeris Imaging,OPEN,,Ima
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,228,Epic: Cube Polarization Imaging,OPEN,,,2026-11-03T17:59:35Z,,,https://github.com/casangi/RADPS-roadmap/issues/228
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,268,Epic: Test Campaign 2 -  Imaging Work Flow on Real ALMA Data,OPEN,,,2026-12-08T21:32:20Z,,,https://github.com/casangi/RADPS-roadmap/issues/268
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,269,Epic: Test Campaign 3 -  Imaging Work Flow on Real ALMA Data,OPEN,,,2026-12-14T22:54:01Z,,,https://github.com/casangi/RADPS-roadmap/issues/269
+Imaging,Backlog,Issue,casangi/RADPS-roadmap,286,Epic: Validate ALMA Antenna Response Models,OPEN,,,2026-12-16T15:17:56Z,,,https://github.com/casangi/RADPS-roadmap/issues/286
+Imaging,Backlog,Issue,casangi/RADPS-roadmap,288,Epic: Imaging PPDP,OPEN,,,2026-12-16T17:37:28Z,,,https://github.com/casangi/RADPS-roadmap/issues/288
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,40,Epic:  Full Imaging Workflow Including Self-Calibration,OPEN,,Imaging; Data Processing Workflows,2026-12-14T22:25:33Z,,,https://github.com/casangi/RADPS-roadmap/issues/40
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,84,Epic:  Include ephemeris sources in Imaging workflow,OPEN,,Data Processing Workflows; Single Dish,2026-12-14T22:23:00Z,,,https://github.com/casangi/RADPS-roadmap/issues/84
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,17,Epic: Specify Pipeline Processing Data Package (PPDP) schema,OPEN,,Data Schemas,2026-11-30T20:18:37Z,,,https://github.com/casangi/RADPS-roadmap/issues/17
@@ -21,3 +23,6 @@ Single Dish,Backlog,Issue,casangi/RADPS-roadmap,82,Epic:  Prototype ALMA Total-P
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,89,Epic:  Single-Dish baseline subtraction domain code: cspline fitting,OPEN,,Single Dish; Baseline Subtraction,2026-11-06T19:39:08Z,,,https://github.com/casangi/RADPS-roadmap/issues/89
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,91,Epic:  Single-Dish baseline subtraction domain code: sinusoidal fitting,OPEN,,Single Dish; Baseline Subtraction,2026-11-06T19:39:14Z,,,https://github.com/casangi/RADPS-roadmap/issues/91
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,92,Epic:  Offline atmospheric correction domain code,OPEN,,Algorithms; Single Dish,2026-11-06T19:39:17Z,,,https://github.com/casangi/RADPS-roadmap/issues/92
+,Backlog,Issue,casangi/RADPS-roadmap,280,Epic: Support for JAO Acceptance Process for WRM,OPEN,,ALMA ICT,2026-12-16T14:23:09Z,,,https://github.com/casangi/RADPS-roadmap/issues/280
+,Backlog,Issue,casangi/RADPS-roadmap,287,Epic: Common PPDP,OPEN,,Data Schemas,2026-12-16T17:37:43Z,,,https://github.com/casangi/RADPS-roadmap/issues/287
+,Backlog,Issue,casangi/RADPS-roadmap,289,Epic: Calibration PPDP,OPEN,,,2026-12-16T17:37:23Z,,,https://github.com/casangi/RADPS-roadmap/issues/289

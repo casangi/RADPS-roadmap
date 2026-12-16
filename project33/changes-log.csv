@@ -1822,3 +1822,18 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-16T04:47:31Z,casangi/testviper,76,allure history component jsonl file exceeds file size limit,Status,In progress,Done,https://github.com/casangi/testviper/issues/76
 2026-12-16T04:47:31Z,casangi/testviper,76,allure history component jsonl file exceeds file size limit,state,OPEN,CLOSED,https://github.com/casangi/testviper/issues/76
 2026-12-16T04:47:31Z,casangi/astroviper,497,simulate_processing_set: optional flagging of shadowed samples,Status,,Backlog,https://github.com/casangi/astroviper/issues/497
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,246,Epic: Solve for complex gain with time,Program Increment,Triage,Near-term,https://github.com/casangi/RADPS-roadmap/issues/246
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,279,Epic:  Incorporate Context into Calibration MVP,Program Increment,PI27.2,Near-term,https://github.com/casangi/RADPS-roadmap/issues/279
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,217,Epic: Imaging Campaign on real data,Status,Backlog,Done,https://github.com/casangi/RADPS-roadmap/issues/217
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,217,Epic: Imaging Campaign on real data,state,OPEN,CLOSED,https://github.com/casangi/RADPS-roadmap/issues/217
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,280,Epic: Support for JAO Acceptance Process for WRM,project,,added,https://github.com/casangi/RADPS-roadmap/issues/280
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,281,Epic: Read FITSIDI,project,,added,https://github.com/casangi/RADPS-roadmap/issues/281
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,282,Epic: Support IF Imaging Workflow Acceptance Testing at JAO,project,,added,https://github.com/casangi/RADPS-roadmap/issues/282
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,283,Epic: Support for IF Calibration Workflow Acceptance Testing at JAO,project,,added,https://github.com/casangi/RADPS-roadmap/issues/283
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,285,Epic: Support for GOUS Workflow Acceptance Testing at JAO,project,,added,https://github.com/casangi/RADPS-roadmap/issues/285
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,286,Epic: Validate ALMA Antenna Response Models,project,,added,https://github.com/casangi/RADPS-roadmap/issues/286
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,287,Epic: Common PPDP,project,,added,https://github.com/casangi/RADPS-roadmap/issues/287
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,288,Epic: Imaging PPDP,project,,added,https://github.com/casangi/RADPS-roadmap/issues/288
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,289,Epic: Calibration PPDP,project,,added,https://github.com/casangi/RADPS-roadmap/issues/289
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,290,Epic: Single Dish PPDP,project,,added,https://github.com/casangi/RADPS-roadmap/issues/290
+2026-12-16T19:58:05Z,casangi/RADPS-roadmap,291,Epic: GOUS PPDP,project,,added,https://github.com/casangi/RADPS-roadmap/issues/291

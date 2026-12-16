@@ -1,5 +1,4 @@
 team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,parent,url
-Calibration,Backlog,Issue,casangi/RADPS-roadmap,246,Epic: Solve for complex gain with time,OPEN,,,2026-11-20T17:32:17Z,,,https://github.com/casangi/RADPS-roadmap/issues/246
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,198,Epic: Implement widebandpbcor,OPEN,,,2026-11-03T17:43:54Z,,,https://github.com/casangi/RADPS-roadmap/issues/198
 Imaging,Backlog,Issue,casangi/astroviper,125,Graceful error handling when re-running imaging weights,OPEN,Jan-Willem,,2025-09-24T20:44:36Z,,casangi/astroviper#39,https://github.com/casangi/astroviper/issues/125
 Imaging,Backlog,Issue,casangi/astroviper,294,Atmospheric phase corruption with a Kolmogorov phase screen in the simulator,OPEN,Jan-Willem,Fundamental Core Function,2026-09-30T19:14:09Z,,,https://github.com/casangi/astroviper/issues/294
@@ -9,6 +8,7 @@ Imaging,Backlog,Issue,casangi/astroviper,364,"EVLA L-band Zernike model has no e
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,137,port AWproject from CASA,OPEN,,,2026-06-23T15:23:20Z,,,https://github.com/casangi/RADPS-roadmap/issues/137
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,138,port GPU gridder to astroviper,OPEN,,Imaging,2026-06-24T19:45:15Z,,,https://github.com/casangi/RADPS-roadmap/issues/138
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,24,Epic: Prototype data reduction report components,OPEN,,Data Reduction Reports,2026-11-06T19:43:55Z,,,https://github.com/casangi/RADPS-roadmap/issues/24
+Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,281,Epic: Read FITSIDI,OPEN,,Data Schemas,2026-12-16T14:29:50Z,,,https://github.com/casangi/RADPS-roadmap/issues/281
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,32,Epic: Prototype Data Reduction Report,OPEN,,Data Reduction Reports,2026-11-06T19:43:51Z,,,https://github.com/casangi/RADPS-roadmap/issues/32
 Infrastructure,Backlog,Issue,casangi/xradio,637,arcae backend: known arcae issues and limitations (review list for #606),OPEN,Jan-Willem,,2026-10-13T15:21:24Z,,,https://github.com/casangi/xradio/issues/637
 Infrastructure,Won't Do,Issue,casangi/astroviper,132,Hyperthreading and Benchmarks,CLOSED,daachi Jan-Willem jmalone-nrao,,2026-06-23T15:03:09Z,2026-06-23T15:03:09Z,,https://github.com/casangi/astroviper/issues/132

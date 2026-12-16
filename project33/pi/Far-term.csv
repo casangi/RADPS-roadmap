@@ -11,8 +11,11 @@ Imaging,Backlog,Issue,casangi/RADPS-roadmap,264,Epic:  Heuristics for combining 
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,265,Epic: Heuristics for combining data taken in two different arrays,OPEN,,,2026-12-08T21:02:22Z,,,https://github.com/casangi/RADPS-roadmap/issues/265
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,266,Epic: Heuristics for combining and imaging interferometric and total power data together,OPEN,,,2026-12-08T21:04:35Z,,,https://github.com/casangi/RADPS-roadmap/issues/266
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,267,Epic: Imaging Workflow for imaging interferometric data and total power data together,OPEN,,,2026-12-08T21:11:30Z,,,https://github.com/casangi/RADPS-roadmap/issues/267
-Management,Backlog,Issue,casangi/RADPS-roadmap,46,Epic:  ALMA Manual Data Reduction Requirements Capture,OPEN,,Imaging; Calibration; Flagging,2026-11-03T17:30:41Z,,,https://github.com/casangi/RADPS-roadmap/issues/46
-Management,Backlog,Issue,casangi/RADPS-roadmap,47,Epic:  ALMA Manual Data Reduction Demonstration,OPEN,,Imaging; Calibration; User Tools,2026-11-03T17:30:42Z,,,https://github.com/casangi/RADPS-roadmap/issues/47
+Imaging,Backlog,Issue,casangi/RADPS-roadmap,282,Epic: Support IF Imaging Workflow Acceptance Testing at JAO,OPEN,,,2026-12-16T14:56:39Z,,,https://github.com/casangi/RADPS-roadmap/issues/282
+Imaging,Backlog,Issue,casangi/RADPS-roadmap,285,Epic: Support for GOUS Workflow Acceptance Testing at JAO,OPEN,,,2026-12-16T14:53:19Z,,,https://github.com/casangi/RADPS-roadmap/issues/285
+Imaging,Backlog,Issue,casangi/RADPS-roadmap,291,Epic: GOUS PPDP,OPEN,,,2026-12-16T17:40:45Z,,,https://github.com/casangi/RADPS-roadmap/issues/291
+Management,Backlog,Issue,casangi/RADPS-roadmap,46,Epic:  ALMA Manual Data Reduction Requirements Capture,OPEN,,Imaging; Calibration; Flagging,2026-12-16T14:54:43Z,,,https://github.com/casangi/RADPS-roadmap/issues/46
+Management,Backlog,Issue,casangi/RADPS-roadmap,47,Epic:  ALMA Manual Data Reduction Demonstration,OPEN,,Imaging; Calibration; User Tools,2026-12-16T14:54:31Z,,,https://github.com/casangi/RADPS-roadmap/issues/47
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,100,Epic:  Migration of Single-Dish Pipeline heuristics - hsd_atmcor,OPEN,,Heuristics; Single Dish,2026-11-06T19:39:37Z,,,https://github.com/casangi/RADPS-roadmap/issues/100
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,101,Epic:  Migration of Single-Dish Pipeline heuristics -  hsd_baseline (line detection/validation),OPEN,,Single Dish; Baseline Subtraction,2026-11-06T19:39:40Z,,,https://github.com/casangi/RADPS-roadmap/issues/101
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,102,Epic:  Migration of Single-Dish Pipeline heuristics - hsd_baseline (others),OPEN,,Heuristics; Single Dish; Baseline Subtraction,2026-11-06T19:39:43Z,,,https://github.com/casangi/RADPS-roadmap/issues/102
@@ -27,3 +30,5 @@ Single Dish,Backlog,Issue,casangi/RADPS-roadmap,96,Epic:  Migration of Single-Di
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,97,Epic:  Migration of Single-Dish Pipeline heuristics - hsd_skycal,OPEN,,Heuristics; Single Dish,2026-11-06T19:39:29Z,,,https://github.com/casangi/RADPS-roadmap/issues/97
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,98,Epic:  Migration of Single-Dish Pipeline heuristics - hsd_k2jycal,OPEN,,Heuristics; Single Dish,2026-11-06T19:39:31Z,,,https://github.com/casangi/RADPS-roadmap/issues/98
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,99,Epic:  Migration of Single-Dish Pipeline heuristics - hsd_applycal,OPEN,,Heuristics; Single Dish,2026-11-06T19:39:34Z,,,https://github.com/casangi/RADPS-roadmap/issues/99
+,Backlog,Issue,casangi/RADPS-roadmap,283,Epic: Support for IF Calibration Workflow Acceptance Testing at JAO,OPEN,,,2026-12-16T14:51:35Z,,,https://github.com/casangi/RADPS-roadmap/issues/283
+,Backlog,Issue,casangi/RADPS-roadmap,290,Epic: Single Dish PPDP,OPEN,,,2026-12-16T17:38:22Z,,,https://github.com/casangi/RADPS-roadmap/issues/290
