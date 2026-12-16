@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:20:31Z",
+ "generated_at": "2026-12-16T04:47:31Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -1663,7 +1663,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/53": {
    "number": 53,
-   "pi": "Near-term",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -1683,7 +1683,7 @@
   },
   "https://github.com/casangi/RADPS-roadmap/issues/55": {
    "number": 55,
-   "pi": "Mid-term",
+   "pi": "PI27.1",
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
@@ -3966,7 +3966,7 @@
    "pi": "PI26.4",
    "repo": "casangi/astroviper",
    "state": "OPEN",
-   "status": "",
+   "status": "Backlog",
    "team": "Imaging",
    "title": "simulate_processing_set: optional flagging of shadowed samples",
    "url": "https://github.com/casangi/astroviper/issues/497"
@@ -5805,8 +5805,8 @@
    "number": 76,
    "pi": "PI26.4",
    "repo": "casangi/testviper",
-   "state": "OPEN",
-   "status": "In progress",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "allure history component jsonl file exceeds file size limit",
    "url": "https://github.com/casangi/testviper/issues/76"

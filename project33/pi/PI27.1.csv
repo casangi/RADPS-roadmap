@@ -2,7 +2,9 @@ team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,p
 Calibration,Backlog,Issue,casangi/RADPS-roadmap,203,Hold detailed implementation design discussion ,OPEN,,,2026-09-11T13:53:36Z,,casangi/RADPS-roadmap#124,https://github.com/casangi/RADPS-roadmap/issues/203
 Calibration,Backlog,Issue,casangi/RADPS-roadmap,243,Epic: interface to existing msv2 calibration tables,OPEN,,,2026-11-30T20:18:16Z,,,https://github.com/casangi/RADPS-roadmap/issues/243
 External,Backlog,Issue,casangi/RADPS-roadmap,273,Epic: ALMA-D3 - System Communication,OPEN,,,2026-12-10T23:02:53Z,,,https://github.com/casangi/RADPS-roadmap/issues/273
+External,Backlog,Issue,casangi/RADPS-roadmap,53,Epic:  ALMA-D3 - Workflow Outputs Interface Definition,OPEN,aakepley,Data Processing Workflows; Data Reduction Reports; System Integration; ALMA ICT,2026-11-05T19:47:22Z,,,https://github.com/casangi/RADPS-roadmap/issues/53
 External,Backlog,Issue,casangi/RADPS-roadmap,54,Epic:  ALMA-D3 - Data Access Interface Definition,OPEN,,Data Processing Workflows; System Integration; ALMA ICT,2026-12-10T23:02:49Z,,,https://github.com/casangi/RADPS-roadmap/issues/54
+External,Backlog,Issue,casangi/RADPS-roadmap,55,Epic: ALMA-D3 - User Interfaces,OPEN,,System Integration; ALMA ICT,2026-11-20T19:54:36Z,,,https://github.com/casangi/RADPS-roadmap/issues/55
 External,In progress,Issue,casangi/RADPS-roadmap,51,Epic:  ALMA-D3 - Workflow Initialization Interface Definition,OPEN,aakepley,System Integration; ALMA ICT,2026-12-10T23:02:47Z,,,https://github.com/casangi/RADPS-roadmap/issues/51
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,18,Epic: Continuum Subtraction,OPEN,,Visibility Manipulation,2026-11-20T16:32:07Z,,,https://github.com/casangi/RADPS-roadmap/issues/18
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,202,Epic: TACC Continuum Performance Tests,OPEN,,Performance,2026-11-17T20:08:05Z,,,https://github.com/casangi/RADPS-roadmap/issues/202

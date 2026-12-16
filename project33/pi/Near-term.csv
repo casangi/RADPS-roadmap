@@ -1,6 +1,5 @@
 team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,parent,url
 Calibration,Backlog,Issue,casangi/RADPS-roadmap,259,Epic: Analyze how to incorporate existing IF Calibration Pipeline heuristics into RADIO architecture,OPEN,,,2026-12-08T14:41:59Z,,,https://github.com/casangi/RADPS-roadmap/issues/259
-External,Backlog,Issue,casangi/RADPS-roadmap,53,Epic:  ALMA-D3 - Workflow Outputs Interface Definition,OPEN,aakepley,Data Processing Workflows; Data Reduction Reports; System Integration; ALMA ICT,2026-11-05T19:47:22Z,,,https://github.com/casangi/RADPS-roadmap/issues/53
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,217,Epic: Imaging Campaign on real data,OPEN,,,2026-12-14T22:45:19Z,,,https://github.com/casangi/RADPS-roadmap/issues/217
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,220,Epic: Visibility visualization GUI,OPEN,,Visualization,2026-11-03T17:38:47Z,,,https://github.com/casangi/RADPS-roadmap/issues/220
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,221,Epic: Calibration data set visualization GUI,OPEN,,Visualization,2026-11-03T17:38:50Z,,,https://github.com/casangi/RADPS-roadmap/issues/221

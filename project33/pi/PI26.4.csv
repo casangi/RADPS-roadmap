@@ -7,7 +7,6 @@ Calibration,In progress,Issue,casangi/astroviper,283,Epic: Fringe fitting protot
 Calibration,In progress,Issue,casangi/xradio,545,"Add a schema to xradio for calibration data, paralleling the one for MSv4",OPEN,dessmalljive,documentation; Calibration Data Schema,2026-11-10T16:49:28Z,,casangi/RADPS-roadmap#4,https://github.com/casangi/xradio/issues/545
 Calibration,In progress,Issue,casangi/xradio,547,Creation of calibration datatree use case list.,OPEN,gmoellen,documentation; Calibration Data Schema,2026-11-10T16:49:23Z,,casangi/RADPS-roadmap#4,https://github.com/casangi/xradio/issues/547
 External,In progress,Issue,casangi/RADPS-roadmap,33,Epic: Xradio images in CARTA,OPEN,,Visualization; Move to PI27.1,2026-12-09T17:19:50Z,,,https://github.com/casangi/RADPS-roadmap/issues/33
-Imaging,,Issue,casangi/astroviper,497,simulate_processing_set: optional flagging of shadowed samples,OPEN,Jan-Willem,,2026-12-07T22:08:15Z,,,https://github.com/casangi/astroviper/issues/497
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,256,Epic: Antenna Response Models,OPEN,,,2026-11-30T20:18:09Z,,,https://github.com/casangi/RADPS-roadmap/issues/256
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,271,Epic: Medium scale regression testing for astroviper imaging,OPEN,jsamuel-nrao,Testing; Move to PI27.1,2026-12-09T18:42:14Z,,,https://github.com/casangi/RADPS-roadmap/issues/271
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,8,Epic: Imaging-related Visibility Manipulation,OPEN,,Visibility Manipulation,2026-11-19T15:23:18Z,,,https://github.com/casangi/RADPS-roadmap/issues/8
@@ -34,6 +33,7 @@ Imaging,Backlog,Issue,casangi/astroviper,440,find_continuum_ultra processing fun
 Imaging,Backlog,Issue,casangi/astroviper,494,sky_model_image: a blurred crescent needs about 3 × n_nodes planes of memory (≈29 GiB at 2048²),OPEN,Jan-Willem,,2026-12-07T22:09:11Z,,,https://github.com/casangi/astroviper/issues/494
 Imaging,Backlog,Issue,casangi/astroviper,495,"Asp models of a noiseless, positive Cygnus A carry 38–55 Jy of negative flux: expected, and from which components?",OPEN,Jan-Willem,,2026-12-07T22:08:38Z,,,https://github.com/casangi/astroviper/issues/495
 Imaging,Backlog,Issue,casangi/astroviper,496,image_cube_single_field: optionally keep the dirty image,OPEN,Jan-Willem,,2026-12-07T22:06:48Z,,,https://github.com/casangi/astroviper/issues/496
+Imaging,Backlog,Issue,casangi/astroviper,497,simulate_processing_set: optional flagging of shadowed samples,OPEN,Jan-Willem,,2026-12-07T22:08:15Z,,,https://github.com/casangi/astroviper/issues/497
 Imaging,Backlog,Issue,casangi/astroviper,498,Imager stores fail xradio's check_image: role and type `sky_primary_beam_corrected`,OPEN,Jan-Willem,,2026-12-07T22:06:24Z,,,https://github.com/casangi/astroviper/issues/498
 Imaging,Backlog,Issue,casangi/krait,16,Add a simulated continuum test to Krait,OPEN,hmuellergoe jsamuel-nrao,,2026-12-11T20:03:15Z,,casangi/RADPS-roadmap#271,https://github.com/casangi/krait/issues/16
 Imaging,Backlog,Issue,casangi/xradio,601,Define Convolution Function Cache Data Schema,OPEN,,,2026-08-10T20:42:12Z,,casangi/RADPS-roadmap#257,https://github.com/casangi/xradio/issues/601
@@ -167,6 +167,7 @@ Infrastructure,Done,Issue,casangi/testviper,59,Align Python and Os Version in te
 Infrastructure,Done,Issue,casangi/testviper,60,Create A Dispatch to Benchviper,CLOSED,awells-nrao,,2026-11-10T16:51:19Z,2026-10-01T13:03:25Z,,https://github.com/casangi/testviper/issues/60
 Infrastructure,Done,Issue,casangi/testviper,64,Remove the python-casacore and conda instructions for macOS,CLOSED,Jan-Willem,,2026-10-16T18:02:11Z,2026-10-16T18:02:11Z,,https://github.com/casangi/testviper/issues/64
 Infrastructure,Done,Issue,casangi/testviper,66,Use the shared pre-commit workflow,CLOSED,Jan-Willem smcastro,,2026-10-21T16:42:35Z,2026-10-21T16:40:32Z,,https://github.com/casangi/testviper/issues/66
+Infrastructure,Done,Issue,casangi/testviper,76,allure history component jsonl file exceeds file size limit,CLOSED,awells-nrao,bug,2026-12-15T12:14:44Z,2026-12-15T12:14:44Z,,https://github.com/casangi/testviper/issues/76
 Infrastructure,Done,Issue,casangi/testviper,79,Refactor allure history in gh-pages,CLOSED,smcastro,,2026-11-10T16:51:41Z,2026-11-06T15:03:17Z,,https://github.com/casangi/testviper/issues/79
 Infrastructure,Done,Issue,casangi/toolviper,100,slurm_cluster_client: workers keep Dask's comm timeouts (30 s) while the scheduler has 3600 s,CLOSED,Jan-Willem,bug,2026-11-21T14:32:34Z,2026-11-21T14:32:33Z,,https://github.com/casangi/toolviper/issues/100
 Infrastructure,Done,Issue,casangi/toolviper,102,tests/test_client.py: the Dask config patch isolates nothing and hands workers a stale configuration,CLOSED,Jan-Willem,bug,2026-12-01T15:15:06Z,2026-11-21T14:08:40Z,,https://github.com/casangi/toolviper/issues/102
@@ -215,7 +216,6 @@ Infrastructure,In progress,Issue,casangi/RADPS-roadmap,139,Epic: ASDM backend im
 Infrastructure,In progress,Issue,casangi/benchviper,27,Force workflow failure when benchmarks fail to execute,OPEN,awells-nrao,,2026-11-10T16:51:13Z,,,https://github.com/casangi/benchviper/issues/27
 Infrastructure,In progress,Issue,casangi/pyasdm,30,binary table improvement,OPEN,bgarwood,,2026-11-10T16:49:58Z,,casangi/RADPS-roadmap#139,https://github.com/casangi/pyasdm/issues/30
 Infrastructure,In progress,Issue,casangi/testviper,34,Prototype first workflow integration test,OPEN,awells-nrao smcastro taktsutsumi,,2026-11-24T16:45:46Z,,casangi/RADPS-roadmap#109,https://github.com/casangi/testviper/issues/34
-Infrastructure,In progress,Issue,casangi/testviper,76,allure history component jsonl file exceeds file size limit,OPEN,awells-nrao,bug,2026-12-14T08:54:53Z,,,https://github.com/casangi/testviper/issues/76
 Infrastructure,In progress,Issue,casangi/testviper,78,Explore writing Allure Report History to Cloudflare DB,OPEN,awells-nrao,,2026-11-10T16:52:54Z,,,https://github.com/casangi/testviper/issues/78
 Infrastructure,In progress,Issue,casangi/toolviper,53,Add a file uploader interface to toolviper,OPEN,jrhosk vsmagalhaes enrique-alma-eso,enhancement,2026-11-10T16:51:44Z,,,https://github.com/casangi/toolviper/issues/53
 Infrastructure,In progress,Issue,casangi/toolviper,62,Propose a structure to store test data in Cloudflare,OPEN,jrhosk smcastro enrique-alma-eso jsamuel-nrao,,2026-12-10T14:30:47Z,,,https://github.com/casangi/toolviper/issues/62
