@@ -1837,3 +1837,5 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-16T19:58:05Z,casangi/RADPS-roadmap,289,Epic: Calibration PPDP,project,,added,https://github.com/casangi/RADPS-roadmap/issues/289
 2026-12-16T19:58:05Z,casangi/RADPS-roadmap,290,Epic: Single Dish PPDP,project,,added,https://github.com/casangi/RADPS-roadmap/issues/290
 2026-12-16T19:58:05Z,casangi/RADPS-roadmap,291,Epic: GOUS PPDP,project,,added,https://github.com/casangi/RADPS-roadmap/issues/291
+2026-12-17T16:43:34Z,casangi/testviper,34,Prototype first workflow integration test,Status,In progress,Done,https://github.com/casangi/testviper/issues/34
+2026-12-17T16:43:34Z,casangi/testviper,34,Prototype first workflow integration test,state,OPEN,CLOSED,https://github.com/casangi/testviper/issues/34
