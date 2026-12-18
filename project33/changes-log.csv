@@ -1839,3 +1839,8 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-16T19:58:05Z,casangi/RADPS-roadmap,291,Epic: GOUS PPDP,project,,added,https://github.com/casangi/RADPS-roadmap/issues/291
 2026-12-17T16:43:34Z,casangi/testviper,34,Prototype first workflow integration test,Status,In progress,Done,https://github.com/casangi/testviper/issues/34
 2026-12-17T16:43:34Z,casangi/testviper,34,Prototype first workflow integration test,state,OPEN,CLOSED,https://github.com/casangi/testviper/issues/34
+2026-12-18T16:23:38Z,casangi/RADPS-roadmap,34,Epic:  Legacy CASA running in RADPS workflow manager,Team,Pipeline,Infrastructure,https://github.com/casangi/RADPS-roadmap/issues/34
+2026-12-18T16:23:38Z,casangi/testviper,70,Evaluate keeping history of reports,Status,Backlog,Done,https://github.com/casangi/testviper/issues/70
+2026-12-18T16:23:38Z,casangi/testviper,70,Evaluate keeping history of reports,state,OPEN,CLOSED,https://github.com/casangi/testviper/issues/70
+2026-12-18T16:23:38Z,casangi/testviper,82,Reduce gh-pages artifact size,Status,Backlog,Done,https://github.com/casangi/testviper/issues/82
+2026-12-18T16:23:38Z,casangi/testviper,82,Reduce gh-pages artifact size,state,OPEN,CLOSED,https://github.com/casangi/testviper/issues/82

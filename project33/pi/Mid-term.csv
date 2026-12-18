@@ -19,7 +19,7 @@ Management,Backlog,Issue,casangi/RADPS-roadmap,31,Epic: User-facing tutorial pag
 Management,Backlog,Issue,casangi/RADPS-roadmap,48,Epic:  User-facing workflow guide,OPEN,,Data Processing Workflows,2026-11-10T17:06:29Z,,,https://github.com/casangi/RADPS-roadmap/issues/48
 Pipeline,Backlog,Issue,casangi/RADPS-roadmap,142,Epic: User interfaces for workflows,OPEN,,User Interfaces,2026-12-03T14:10:48Z,,,https://github.com/casangi/RADPS-roadmap/issues/142
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,107,Epic:  ALMA Total-Power Spectral Line MDR benchmarking,OPEN,,Performance; Single Dish,2026-11-06T19:39:57Z,,,https://github.com/casangi/RADPS-roadmap/issues/107
-Single Dish,Backlog,Issue,casangi/RADPS-roadmap,82,Epic:  Prototype ALMA Total-Power Spectral Line MDR workflow integration,OPEN,,Single Dish,2026-11-24T02:20:31Z,,,https://github.com/casangi/RADPS-roadmap/issues/82
+Single Dish,Backlog,Issue,casangi/RADPS-roadmap,82,Epic:  Prototype ALMA Total-Power Spectral Line MDR workflow integration,OPEN,,Single Dish,2026-12-18T07:57:00Z,,,https://github.com/casangi/RADPS-roadmap/issues/82
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,89,Epic:  Single-Dish baseline subtraction domain code: cspline fitting,OPEN,,Single Dish; Baseline Subtraction,2026-11-06T19:39:08Z,,,https://github.com/casangi/RADPS-roadmap/issues/89
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,91,Epic:  Single-Dish baseline subtraction domain code: sinusoidal fitting,OPEN,,Single Dish; Baseline Subtraction,2026-11-06T19:39:14Z,,,https://github.com/casangi/RADPS-roadmap/issues/91
 Single Dish,Backlog,Issue,casangi/RADPS-roadmap,92,Epic:  Offline atmospheric correction domain code,OPEN,,Algorithms; Single Dish,2026-11-06T19:39:17Z,,,https://github.com/casangi/RADPS-roadmap/issues/92

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:04:52Z",
+ "generated_at": "2026-12-18T16:23:38Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -78,7 +78,7 @@
    "state": "OPEN",
    "status": "Backlog",
    "team": "Single Dish",
-   "title": "Epic:  ALMA Solar Total-Power MDR benchmarking",
+   "title": "Epic:  ALMA TP single channel MDR benchmarking",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/106"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/107": {
@@ -188,7 +188,7 @@
    "state": "OPEN",
    "status": "Backlog",
    "team": "Single Dish",
-   "title": "Epic: Prototype ALMA Solar TP MDR workflow integration",
+   "title": "Epic: Prototype ALMA TP single channel MDR workflow integration",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/118"
   },
   "https://github.com/casangi/RADPS-roadmap/issues/119": {
@@ -1587,7 +1587,7 @@
    "repo": "casangi/RADPS-roadmap",
    "state": "OPEN",
    "status": "Backlog",
-   "team": "Pipeline",
+   "team": "Infrastructure",
    "title": "Epic:  Legacy CASA running in RADPS workflow manager",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/34"
   },
@@ -5905,8 +5905,8 @@
    "number": 70,
    "pi": "PI26.4",
    "repo": "casangi/testviper",
-   "state": "OPEN",
-   "status": "Backlog",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "Evaluate keeping history of reports",
    "url": "https://github.com/casangi/testviper/issues/70"
@@ -5945,8 +5945,8 @@
    "number": 82,
    "pi": "PI26.4",
    "repo": "casangi/testviper",
-   "state": "OPEN",
-   "status": "Backlog",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Infrastructure",
    "title": "Reduce gh-pages artifact size",
    "url": "https://github.com/casangi/testviper/issues/82"
