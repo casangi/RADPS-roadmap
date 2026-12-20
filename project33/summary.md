@@ -1,6 +1,6 @@
 # RADPS Roadmap — status by PI and team
 
-Generated 2026-12-19T17:19:53Z from https://github.com/orgs/casangi/projects/33.
+Generated 2026-12-20T15:43:26Z from https://github.com/orgs/casangi/projects/33.
 
 Current PI: **PI26.4**
 
