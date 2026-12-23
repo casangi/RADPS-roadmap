@@ -218,7 +218,7 @@ Infrastructure,In progress,Issue,casangi/benchviper,27,Force workflow failure wh
 Infrastructure,In progress,Issue,casangi/pyasdm,30,binary table improvement,OPEN,bgarwood,,2026-11-10T16:49:58Z,,casangi/RADPS-roadmap#139,https://github.com/casangi/pyasdm/issues/30
 Infrastructure,In progress,Issue,casangi/testviper,78,Explore writing Allure Report History to Cloudflare DB,OPEN,awells-nrao,,2026-11-10T16:52:54Z,,,https://github.com/casangi/testviper/issues/78
 Infrastructure,In progress,Issue,casangi/toolviper,53,Add a file uploader interface to toolviper,OPEN,jrhosk vsmagalhaes enrique-alma-eso,enhancement,2026-11-10T16:51:44Z,,,https://github.com/casangi/toolviper/issues/53
-Infrastructure,In progress,Issue,casangi/toolviper,62,Propose a structure to store test data in Cloudflare,OPEN,jrhosk smcastro enrique-alma-eso jsamuel-nrao,,2026-12-10T14:30:47Z,,,https://github.com/casangi/toolviper/issues/62
+Infrastructure,In progress,Issue,casangi/toolviper,62,Propose a structure to store test data in Cloudflare,OPEN,jrhosk smcastro enrique-alma-eso jsamuel-nrao,,2026-12-23T00:14:50Z,,,https://github.com/casangi/toolviper/issues/62
 Infrastructure,In progress,Issue,casangi/xradio,591,ASDM backend: Support single dish (SpectrumXds),OPEN,FedeMPouzols,enhancement,2026-11-10T16:50:32Z,,casangi/RADPS-roadmap#139,https://github.com/casangi/xradio/issues/591
 Infrastructure,In progress,Issue,casangi/xradio,603,Ephemeris data trimmed,OPEN,Jan-Willem,bug,2026-10-22T08:15:58Z,,,https://github.com/casangi/xradio/issues/603
 Infrastructure,In progress,Issue,casangi/xradio,613,ASDM backend: ensure BDFs are loaded correctly for single dish ASDMs,OPEN,FedeMPouzols,enhancement,2026-12-07T11:11:24Z,,casangi/xradio#591,https://github.com/casangi/xradio/issues/613
