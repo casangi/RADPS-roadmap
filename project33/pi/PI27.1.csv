@@ -13,6 +13,7 @@ Imaging,Backlog,Issue,casangi/RADPS-roadmap,238,Epic:  Define parameters for wor
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,27,Epic: MVP IF MOUS Imaging Workflow,OPEN,Jan-Willem,Data Processing Workflows,2026-12-01T21:31:35Z,,,https://github.com/casangi/RADPS-roadmap/issues/27
 Imaging,Backlog,Issue,casangi/RADPS-roadmap,274,Epic: ngVLA Spectral Cube Scaling on Horizon Simulation,OPEN,,,2026-12-10T23:03:38Z,,,https://github.com/casangi/RADPS-roadmap/issues/274
 Imaging,Backlog,Issue,casangi/astroviper,286,Fix plotting in iteration controller notebooks,OPEN,,Fundamental Core Function,2026-11-12T18:10:17Z,,,https://github.com/casangi/astroviper/issues/286
+Imaging,Backlog,Issue,casangi/astroviper,413,Review unit and regression tests,OPEN,Kitchi Jan-Willem kgolap taktsutsumi hmuellergoe,,2026-12-26T03:37:21Z,,,https://github.com/casangi/astroviper/issues/413
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,11,Epic: Flagging specification,OPEN,,Flagging,2026-12-16T14:24:01Z,,,https://github.com/casangi/RADPS-roadmap/issues/11
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,34,Epic:  Legacy CASA running in RADPS workflow manager,OPEN,,Deployment Patterns,2026-12-03T14:10:31Z,,,https://github.com/casangi/RADPS-roadmap/issues/34
 Management,Backlog,Issue,casangi/RADPS-roadmap,206,Epic:  Process for documentation of VIPER architecture,OPEN,Jan-Willem,,2026-12-03T17:42:40Z,,,https://github.com/casangi/RADPS-roadmap/issues/206

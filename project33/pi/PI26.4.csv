@@ -27,7 +27,6 @@ Imaging,Backlog,Issue,casangi/astroviper,349,Benchmark and select the continuum 
 Imaging,Backlog,Issue,casangi/astroviper,354,Investigate caching and threading of setup across imaging cycles,OPEN,hmuellergoe,,2026-12-03T18:23:04Z,,,https://github.com/casangi/astroviper/issues/354
 Imaging,Backlog,Issue,casangi/astroviper,366,Continuum imager needs >= 6.4 GiB more memory than the cube on large images,OPEN,Jan-Willem,,2026-11-12T18:08:53Z,,,https://github.com/casangi/astroviper/issues/366
 Imaging,Backlog,Issue,casangi/astroviper,406,Audit full stack for time reporting,OPEN,hmuellergoe,,2026-11-04T23:18:47Z,,,https://github.com/casangi/astroviper/issues/406
-Imaging,Backlog,Issue,casangi/astroviper,413,Review unit and regression tests,OPEN,Kitchi Jan-Willem kgolap taktsutsumi hmuellergoe,,2026-11-10T16:48:21Z,,,https://github.com/casangi/astroviper/issues/413
 Imaging,Backlog,Issue,casangi/astroviper,414,Define and implement empty-channel handling in cube imaging,OPEN,hmuellergoe,,2026-11-07T01:01:39Z,,,https://github.com/casangi/astroviper/issues/414
 Imaging,Backlog,Issue,casangi/astroviper,440,find_continuum_ultra processing functions refuse more than one time or polarization,OPEN,Jan-Willem,,2026-12-01T22:35:35Z,,,https://github.com/casangi/astroviper/issues/440
 Imaging,Backlog,Issue,casangi/astroviper,494,sky_model_image: a blurred crescent needs about 3 × n_nodes planes of memory (≈29 GiB at 2048²),OPEN,Jan-Willem,,2026-12-07T22:09:11Z,,,https://github.com/casangi/astroviper/issues/494

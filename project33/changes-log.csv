@@ -1844,3 +1844,4 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-18T16:23:38Z,casangi/testviper,70,Evaluate keeping history of reports,state,OPEN,CLOSED,https://github.com/casangi/testviper/issues/70
 2026-12-18T16:23:38Z,casangi/testviper,82,Reduce gh-pages artifact size,Status,Backlog,Done,https://github.com/casangi/testviper/issues/82
 2026-12-18T16:23:38Z,casangi/testviper,82,Reduce gh-pages artifact size,state,OPEN,CLOSED,https://github.com/casangi/testviper/issues/82
+2026-12-26T16:30:15Z,casangi/astroviper,413,Review unit and regression tests,Program Increment,PI26.4,PI27.1,https://github.com/casangi/astroviper/issues/413

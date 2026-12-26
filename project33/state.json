@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:04:00Z",
+ "generated_at": "2026-12-26T16:30:15Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -3673,7 +3673,7 @@
   },
   "https://github.com/casangi/astroviper/issues/413": {
    "number": 413,
-   "pi": "PI26.4",
+   "pi": "PI27.1",
    "repo": "casangi/astroviper",
    "state": "OPEN",
    "status": "Backlog",
