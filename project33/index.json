@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:51:36Z",
+  "generated_at": "2026-12-27T17:00:56Z",
   "project": {
     "org": "casangi",
     "number": 33,
@@ -144,7 +144,7 @@
     "(no PI)": "pi/no-pi.csv",
     "PI-1": "pi/PI-1.csv"
   },
-  "item_count": 686,
+  "item_count": 687,
   "counts": {
     "Near-term": {
       "Calibration": {
@@ -611,10 +611,10 @@
         }
       },
       "Imaging": {
-        "total": 3,
+        "total": 4,
         "done": 0,
         "by_status": {
-          "Backlog": 2,
+          "Backlog": 3,
           "Won't Do": 1
         }
       },

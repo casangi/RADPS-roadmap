@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:51:36Z",
+ "generated_at": "2026-12-27T17:00:56Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -4100,6 +4100,16 @@
    "team": "Imaging",
    "title": "cube_single_field_image",
    "url": "https://github.com/casangi/astroviper/issues/51"
+  },
+  "https://github.com/casangi/astroviper/issues/511": {
+   "number": 511,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "FastResolve Deconvolver",
+   "url": "https://github.com/casangi/astroviper/issues/511"
   },
   "https://github.com/casangi/astroviper/issues/52": {
    "number": 52,
