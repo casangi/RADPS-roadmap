@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:15:31Z",
+ "generated_at": "2026-12-28T20:55:42Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -3456,7 +3456,7 @@
    "pi": "PI26.4",
    "repo": "casangi/astroviper",
    "state": "OPEN",
-   "status": "Won't Do",
+   "status": "In progress",
    "team": "Imaging",
    "title": "Align primary-beam conventions between AstroViper and CASA",
    "url": "https://github.com/casangi/astroviper/issues/350"
@@ -3565,8 +3565,8 @@
    "number": 374,
    "pi": "PI26.4",
    "repo": "casangi/astroviper",
-   "state": "OPEN",
-   "status": "In progress",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Imaging",
    "title": "pbcorr, widebandpbcorr and flat-noise image heuristics",
    "url": "https://github.com/casangi/astroviper/issues/374"

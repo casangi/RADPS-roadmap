@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:15:31Z",
+  "generated_at": "2026-12-28T20:55:42Z",
   "project": {
     "org": "casangi",
     "number": 33,
@@ -277,12 +277,11 @@
       },
       "Imaging": {
         "total": 103,
-        "done": 58,
+        "done": 59,
         "by_status": {
           "Backlog": 29,
-          "Done": 58,
-          "In progress": 15,
-          "Won't Do": 1
+          "Done": 59,
+          "In progress": 15
         }
       },
       "Infrastructure": {
