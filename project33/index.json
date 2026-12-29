@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:01:26Z",
+  "generated_at": "2026-12-29T18:09:35Z",
   "project": {
     "org": "casangi",
     "number": 33,
@@ -628,10 +628,10 @@
       },
       "(no team)": {
         "total": 30,
-        "done": 11,
+        "done": 12,
         "by_status": {
-          "Backlog": 9,
-          "Done": 11,
+          "Backlog": 8,
+          "Done": 12,
           "In progress": 1,
           "Won't Do": 9
         }

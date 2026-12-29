@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:01:26Z",
+ "generated_at": "2026-12-29T18:09:35Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -4675,8 +4675,8 @@
    "number": 15,
    "pi": "",
    "repo": "casangi/krait",
-   "state": "OPEN",
-   "status": "Backlog",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "",
    "title": "Open Helpdesk ticket for permissions to move GOODS-N single field from cvluster to AOC",
    "url": "https://github.com/casangi/krait/issues/15"

@@ -1849,3 +1849,5 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-28T20:55:42Z,casangi/astroviper,350,Align primary-beam conventions between AstroViper and CASA,Status,Won't Do,In progress,https://github.com/casangi/astroviper/issues/350
 2026-12-28T20:55:42Z,casangi/astroviper,374,"pbcorr, widebandpbcorr and flat-noise image heuristics",Status,In progress,Done,https://github.com/casangi/astroviper/issues/374
 2026-12-28T20:55:42Z,casangi/astroviper,374,"pbcorr, widebandpbcorr and flat-noise image heuristics",state,OPEN,CLOSED,https://github.com/casangi/astroviper/issues/374
+2026-12-29T18:09:35Z,casangi/krait,15,Open Helpdesk ticket for permissions to move GOODS-N single field from cvluster to AOC,Status,Backlog,Done,https://github.com/casangi/krait/issues/15
+2026-12-29T18:09:35Z,casangi/krait,15,Open Helpdesk ticket for permissions to move GOODS-N single field from cvluster to AOC,state,OPEN,CLOSED,https://github.com/casangi/krait/issues/15
