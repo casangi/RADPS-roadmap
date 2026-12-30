@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:29:42Z",
+ "generated_at": "2026-12-30T17:49:12Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -1345,8 +1345,8 @@
    "number": 272,
    "pi": "",
    "repo": "casangi/RADPS-roadmap",
-   "state": "OPEN",
-   "status": "Backlog",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "",
    "title": "Task: Move GOODS-N single field from cvluster to AOC and convert to zarr",
    "url": "https://github.com/casangi/RADPS-roadmap/issues/272"
@@ -4111,6 +4111,16 @@
    "title": "FastResolve Deconvolver",
    "url": "https://github.com/casangi/astroviper/issues/511"
   },
+  "https://github.com/casangi/astroviper/issues/515": {
+   "number": 515,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "In progress",
+   "team": "Imaging",
+   "title": "Autocorr-CLEAN",
+   "url": "https://github.com/casangi/astroviper/issues/515"
+  },
   "https://github.com/casangi/astroviper/issues/52": {
    "number": 52,
    "pi": "PI-2",
@@ -6735,8 +6745,8 @@
    "number": 663,
    "pi": "PI26.4",
    "repo": "casangi/xradio",
-   "state": "OPEN",
-   "status": "In progress",
+   "state": "CLOSED",
+   "status": "Done",
    "team": "Imaging",
    "title": "Schema for Zernike polynomial coefficients of antenna aperture illumination (zpc_xds)",
    "url": "https://github.com/casangi/xradio/issues/663"

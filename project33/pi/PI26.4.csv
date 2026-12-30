@@ -94,6 +94,7 @@ Imaging,Done,Issue,casangi/flowviper,4,Add new example workflow,CLOSED,smcastro 
 Imaging,Done,Issue,casangi/krait,12,Run krait on macbook,CLOSED,jsamuel-nrao,,2026-12-11T20:20:06Z,2026-12-11T20:20:06Z,casangi/RADPS-roadmap#271,https://github.com/casangi/krait/issues/12
 Imaging,Done,Issue,casangi/xradio,600,Data Schema for Representing Primary Beams,CLOSED,,Schema,2026-11-12T17:35:28Z,2026-11-12T17:35:28Z,casangi/RADPS-roadmap#10,https://github.com/casangi/xradio/issues/600
 Imaging,Done,Issue,casangi/xradio,608,Review definition UVW Coordinates,CLOSED,Jan-Willem,documentation,2026-11-10T16:48:35Z,2026-10-26T23:46:15Z,,https://github.com/casangi/xradio/issues/608
+Imaging,Done,Issue,casangi/xradio,663,Schema for Zernike polynomial coefficients of antenna aperture illumination (zpc_xds),CLOSED,Kitchi Jan-Willem vsmagalhaes,Schema,2026-12-30T16:56:04Z,2026-12-30T16:56:04Z,casangi/RADPS-roadmap#256,https://github.com/casangi/xradio/issues/663
 Imaging,Done,Issue,casangi/xradio,688,Image schema: complex voltage pattern of an antenna,CLOSED,Jan-Willem,,2026-11-10T14:10:22Z,2026-11-10T14:10:22Z,,https://github.com/casangi/xradio/issues/688
 Imaging,In progress,Issue,casangi/RADPS-roadmap,10,Epic: Mosaic Cube Imaging Distributed Application,OPEN,,Imaging; Move to PI27.1,2026-12-10T23:02:06Z,,,https://github.com/casangi/RADPS-roadmap/issues/10
 Imaging,In progress,Issue,casangi/RADPS-roadmap,14,Epic: Multi-term Continuum Imaging,OPEN,,Imaging; Algorithms,2026-11-10T16:46:56Z,,,https://github.com/casangi/RADPS-roadmap/issues/14
@@ -109,7 +110,6 @@ Imaging,In progress,Issue,casangi/astroviper,356,Document Departures from CASA I
 Imaging,In progress,Issue,casangi/krait,11,Run Krait on gpuhost001,OPEN,jsamuel-nrao,,2026-12-11T22:08:33Z,,casangi/RADPS-roadmap#271,https://github.com/casangi/krait/issues/11
 Imaging,In progress,Issue,casangi/krait,13,Open helpdesk ticket to Upgrade gpuhost001,OPEN,jsamuel-nrao,,2026-12-09T21:50:46Z,,casangi/RADPS-roadmap#271,https://github.com/casangi/krait/issues/13
 Imaging,In progress,Issue,casangi/xradio,661,Support continuum Taylor-product image dimensions in the XRADIO image schema,OPEN,Jan-Willem hmuellergoe,,2026-11-12T16:57:04Z,,,https://github.com/casangi/xradio/issues/661
-Imaging,In progress,Issue,casangi/xradio,663,Schema for Zernike polynomial coefficients of antenna aperture illumination (zpc_xds),OPEN,Kitchi Jan-Willem vsmagalhaes,Schema,2026-12-03T18:22:09Z,,casangi/RADPS-roadmap#256,https://github.com/casangi/xradio/issues/663
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,109,Epic: Workflow integration tests,OPEN,smcastro,Testing; Move to PI27.1,2026-12-09T17:13:44Z,,,https://github.com/casangi/RADPS-roadmap/issues/109
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,147,Epic: Benchmark tests for astroviper for PI26.4,OPEN,,,2026-11-10T16:52:04Z,,,https://github.com/casangi/RADPS-roadmap/issues/147
 Infrastructure,Backlog,Issue,casangi/RADPS-roadmap,148,Epic: Benchmark tests for xradio for PI26.4,OPEN,,,2026-11-10T16:52:01Z,,,https://github.com/casangi/RADPS-roadmap/issues/148

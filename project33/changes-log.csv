@@ -1851,3 +1851,8 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-28T20:55:42Z,casangi/astroviper,374,"pbcorr, widebandpbcorr and flat-noise image heuristics",state,OPEN,CLOSED,https://github.com/casangi/astroviper/issues/374
 2026-12-29T18:09:35Z,casangi/krait,15,Open Helpdesk ticket for permissions to move GOODS-N single field from cvluster to AOC,Status,Backlog,Done,https://github.com/casangi/krait/issues/15
 2026-12-29T18:09:35Z,casangi/krait,15,Open Helpdesk ticket for permissions to move GOODS-N single field from cvluster to AOC,state,OPEN,CLOSED,https://github.com/casangi/krait/issues/15
+2026-12-30T17:49:12Z,casangi/xradio,663,Schema for Zernike polynomial coefficients of antenna aperture illumination (zpc_xds),Status,In progress,Done,https://github.com/casangi/xradio/issues/663
+2026-12-30T17:49:12Z,casangi/xradio,663,Schema for Zernike polynomial coefficients of antenna aperture illumination (zpc_xds),state,OPEN,CLOSED,https://github.com/casangi/xradio/issues/663
+2026-12-30T17:49:12Z,casangi/RADPS-roadmap,272,Task: Move GOODS-N single field from cvluster to AOC and convert to zarr,Status,Backlog,Done,https://github.com/casangi/RADPS-roadmap/issues/272
+2026-12-30T17:49:12Z,casangi/RADPS-roadmap,272,Task: Move GOODS-N single field from cvluster to AOC and convert to zarr,state,OPEN,CLOSED,https://github.com/casangi/RADPS-roadmap/issues/272
+2026-12-30T17:49:12Z,casangi/astroviper,515,Autocorr-CLEAN,project,,added,https://github.com/casangi/astroviper/issues/515
