@@ -1,8 +1,24 @@
 team,status,kind,repo,number,title,state,assignees,labels,updated_at,closed_at,parent,url
 External,Done,Issue,casangi/RADPS-roadmap,121,Initial Assessment of Workflow Initialization Proposal by ISAP,CLOSED,,,2026-10-14T20:30:00Z,2026-10-14T20:30:00Z,casangi/RADPS-roadmap#51,https://github.com/casangi/RADPS-roadmap/issues/121
 Imaging,Backlog,Issue,casangi/astroviper,487,Combined Continuum+Line Imaging,OPEN,hmuellergoe,,2026-12-01T13:46:20Z,,,https://github.com/casangi/astroviper/issues/487
-Imaging,Backlog,Issue,casangi/astroviper,488,Improve SED modelling for very wide spectral ranges,OPEN,hmuellergoe,,2026-12-30T06:51:13Z,,,https://github.com/casangi/astroviper/issues/488
 Imaging,Backlog,Issue,casangi/astroviper,511,FastResolve Deconvolver,OPEN,hmuellergoe,,2026-12-30T01:53:06Z,,,https://github.com/casangi/astroviper/issues/511
+Imaging,Backlog,Issue,casangi/astroviper,521,mm-VLBI Imaging Functionality,OPEN,hmuellergoe,,2026-12-31T05:24:19Z,,,https://github.com/casangi/astroviper/issues/521
+Imaging,Backlog,Issue,casangi/astroviper,523,Operator Class,OPEN,hmuellergoe,,2026-12-31T06:03:05Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/523
+Imaging,Backlog,Issue,casangi/astroviper,524,Create Hilbert space support,OPEN,hmuellergoe,,2026-12-31T06:03:11Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/524
+Imaging,Backlog,Issue,casangi/astroviper,525,Create regularizer class,OPEN,hmuellergoe,,2026-12-31T06:03:17Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/525
+Imaging,Backlog,Issue,casangi/astroviper,526,Proximal-operator setting,OPEN,hmuellergoe,,2026-12-31T06:03:25Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/526
+Imaging,Backlog,Issue,casangi/astroviper,527,Create prediction operator simply calling astrovipers Imager functionality,OPEN,hmuellergoe,,2026-12-31T06:03:29Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/527
+Imaging,Backlog,Issue,casangi/astroviper,528,Create closure based data fidelity operators,OPEN,hmuellergoe,,2026-12-31T06:03:34Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/528
+Imaging,Backlog,Issue,casangi/astroviper,529,Nonlinear solver class,OPEN,hmuellergoe,,2026-12-31T06:03:41Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/529
+Imaging,Backlog,Issue,casangi/astroviper,530,Active-Passive Set mechanism to ensure positive emission,OPEN,hmuellergoe,,2026-12-31T06:03:45Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/530
+Imaging,Backlog,Issue,casangi/astroviper,531,First RML imaging algorithm,OPEN,hmuellergoe,,2026-12-31T06:03:50Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/531
+Imaging,Backlog,Issue,casangi/astroviper,532,Add imaging preparation tools to astroviper,OPEN,hmuellergoe,,2026-12-31T06:03:56Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/532
+Imaging,Backlog,Issue,casangi/astroviper,533,Extend RML imaging to include the DoG-HiT wavelet approach,OPEN,hmuellergoe,,2026-12-31T06:04:02Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/533
+Imaging,Backlog,Issue,casangi/astroviper,534,Evolutionary parameter space exploration,OPEN,hmuellergoe,,2026-12-31T06:04:11Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/534
+Imaging,Backlog,Issue,casangi/astroviper,535,Extend to more sophisticated priors,OPEN,hmuellergoe,,2026-12-31T06:04:16Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/535
+Imaging,Backlog,Issue,casangi/astroviper,536,Extend the imaging to the polarization domain,OPEN,hmuellergoe,,2026-12-31T06:04:27Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/536
+Imaging,Backlog,Issue,casangi/astroviper,537,Validate Imaging,OPEN,hmuellergoe,,2026-12-31T06:05:49Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/537
+Imaging,Backlog,Issue,casangi/astroviper,538,Expand imaging to mixed-polarization support,OPEN,hmuellergoe,,2026-12-31T06:10:08Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/538
 Imaging,In progress,Issue,casangi/astroviper,515,Autocorr-CLEAN,OPEN,hmuellergoe,,2026-12-28T04:57:27Z,,,https://github.com/casangi/astroviper/issues/515
 Imaging,Won't Do,Issue,casangi/xradio,516,Update Image Unit Tests,CLOSED,,,2026-11-10T16:52:21Z,2026-01-07T18:12:04Z,casangi/xradio#497,https://github.com/casangi/xradio/issues/516
 Infrastructure,Backlog,Issue,casangi/xradio,659,"Only a sky image's flag can be declared in `data_groups`, and a sky and an aperture image cannot share a store",OPEN,Jan-Willem,bug,2026-10-21T14:51:14Z,,,https://github.com/casangi/xradio/issues/659
@@ -13,6 +29,7 @@ Infrastructure,Won't Do,Issue,casangi/RADPS-roadmap,60,Epic:  XRADIO measurement
 ,Backlog,Issue,casangi/astroviper,454,Assess fringefit parallel performance behaviour on a Big Computer,OPEN,,,2026-12-07T14:05:05Z,,casangi/astroviper#283,https://github.com/casangi/astroviper/issues/454
 ,Backlog,Issue,casangi/astroviper,492,Ephemeris correction: direction frame conversion in single-dish imaging,OPEN,imuzychenko,Single Dish,2026-12-08T05:35:00Z,,casangi/RADPS-roadmap#223,https://github.com/casangi/astroviper/issues/492
 ,Backlog,Issue,casangi/astroviper,493,Ephemeris correction: frequency frame conversion in single-dish imaging,OPEN,,Single Dish,2026-12-04T02:28:23Z,,casangi/RADPS-roadmap#93,https://github.com/casangi/astroviper/issues/493
+,Backlog,Issue,casangi/astroviper,522,Functional Class,OPEN,hmuellergoe,,2026-12-31T06:02:59Z,,casangi/astroviper#521,https://github.com/casangi/astroviper/issues/522
 ,Backlog,Issue,casangi/astroviper,85,Porting atmosphere tool to astroviper,OPEN,Jan-Willem,,2025-08-26T13:14:23Z,,casangi/RADPS-roadmap#253,https://github.com/casangi/astroviper/issues/85
 ,Backlog,Issue,casangi/flowviper,27,Create diagram for MVP implementation of IF MOUS Imaging Workflow,OPEN,Jan-Willem,,2026-11-20T17:12:41Z,,casangi/RADPS-roadmap#27,https://github.com/casangi/flowviper/issues/27
 ,Done,Issue,casangi/RADPS-roadmap,272,Task: Move GOODS-N single field from cvluster to AOC and convert to zarr,CLOSED,jsamuel-nrao,,2026-12-29T22:21:03Z,2026-12-29T22:21:03Z,casangi/RADPS-roadmap#202,https://github.com/casangi/RADPS-roadmap/issues/272

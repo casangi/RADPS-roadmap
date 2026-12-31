@@ -1856,3 +1856,33 @@ changed_at,repo,number,title,field,old,new,url
 2026-12-30T17:49:12Z,casangi/RADPS-roadmap,272,Task: Move GOODS-N single field from cvluster to AOC and convert to zarr,Status,Backlog,Done,https://github.com/casangi/RADPS-roadmap/issues/272
 2026-12-30T17:49:12Z,casangi/RADPS-roadmap,272,Task: Move GOODS-N single field from cvluster to AOC and convert to zarr,state,OPEN,CLOSED,https://github.com/casangi/RADPS-roadmap/issues/272
 2026-12-30T17:49:12Z,casangi/astroviper,515,Autocorr-CLEAN,project,,added,https://github.com/casangi/astroviper/issues/515
+2026-12-31T17:58:10Z,casangi/astroviper,322,Define a floating-point precision policy for continuum imaging,Program Increment,PI26.4,PI27.1,https://github.com/casangi/astroviper/issues/322
+2026-12-31T17:58:10Z,casangi/astroviper,321,Define a consistent PSF-origin convention across imaging and deconvolution,Program Increment,PI26.4,PI27.1,https://github.com/casangi/astroviper/issues/321
+2026-12-31T17:58:10Z,casangi/astroviper,320,NumPy-compatible dtypes from load through the full stack,Status,In progress,Backlog,https://github.com/casangi/astroviper/issues/320
+2026-12-31T17:58:10Z,casangi/astroviper,320,NumPy-compatible dtypes from load through the full stack,Program Increment,PI26.4,PI27.1,https://github.com/casangi/astroviper/issues/320
+2026-12-31T17:58:10Z,casangi/astroviper,347,Define validation and recalculation policy for existing imaging weights,Program Increment,PI26.4,PI27.1,https://github.com/casangi/astroviper/issues/347
+2026-12-31T17:58:10Z,casangi/astroviper,354,Investigate caching and threading of setup across imaging cycles,Status,Backlog,In progress,https://github.com/casangi/astroviper/issues/354
+2026-12-31T17:58:10Z,casangi/astroviper,406,Audit full stack for time reporting,Program Increment,PI26.4,PI27.1,https://github.com/casangi/astroviper/issues/406
+2026-12-31T17:58:10Z,casangi/astroviper,414,Define and implement empty-channel handling in cube imaging,Program Increment,PI26.4,PI27.1,https://github.com/casangi/astroviper/issues/414
+2026-12-31T17:58:10Z,casangi/astroviper,488,Improve SED modelling for very wide spectral ranges,Status,Backlog,In progress,https://github.com/casangi/astroviper/issues/488
+2026-12-31T17:58:10Z,casangi/astroviper,488,Improve SED modelling for very wide spectral ranges,Program Increment,,PI26.4,https://github.com/casangi/astroviper/issues/488
+2026-12-31T17:58:10Z,casangi/astroviper,518,Gridder deals with zero-residual data points as they would be flagged,project,,added,https://github.com/casangi/astroviper/issues/518
+2026-12-31T17:58:10Z,casangi/astroviper,521,mm-VLBI Imaging Functionality,project,,added,https://github.com/casangi/astroviper/issues/521
+2026-12-31T17:58:10Z,casangi/astroviper,522,Functional Class,project,,added,https://github.com/casangi/astroviper/issues/522
+2026-12-31T17:58:10Z,casangi/astroviper,523,Operator Class,project,,added,https://github.com/casangi/astroviper/issues/523
+2026-12-31T17:58:10Z,casangi/astroviper,524,Create Hilbert space support,project,,added,https://github.com/casangi/astroviper/issues/524
+2026-12-31T17:58:10Z,casangi/astroviper,525,Create regularizer class,project,,added,https://github.com/casangi/astroviper/issues/525
+2026-12-31T17:58:10Z,casangi/astroviper,526,Proximal-operator setting,project,,added,https://github.com/casangi/astroviper/issues/526
+2026-12-31T17:58:10Z,casangi/astroviper,527,Create prediction operator simply calling astrovipers Imager functionality,project,,added,https://github.com/casangi/astroviper/issues/527
+2026-12-31T17:58:10Z,casangi/astroviper,528,Create closure based data fidelity operators,project,,added,https://github.com/casangi/astroviper/issues/528
+2026-12-31T17:58:10Z,casangi/astroviper,529,Nonlinear solver class,project,,added,https://github.com/casangi/astroviper/issues/529
+2026-12-31T17:58:10Z,casangi/astroviper,530,Active-Passive Set mechanism to ensure positive emission,project,,added,https://github.com/casangi/astroviper/issues/530
+2026-12-31T17:58:10Z,casangi/astroviper,531,First RML imaging algorithm,project,,added,https://github.com/casangi/astroviper/issues/531
+2026-12-31T17:58:10Z,casangi/astroviper,532,Add imaging preparation tools to astroviper,project,,added,https://github.com/casangi/astroviper/issues/532
+2026-12-31T17:58:10Z,casangi/astroviper,533,Extend RML imaging to include the DoG-HiT wavelet approach,project,,added,https://github.com/casangi/astroviper/issues/533
+2026-12-31T17:58:10Z,casangi/astroviper,534,Evolutionary parameter space exploration,project,,added,https://github.com/casangi/astroviper/issues/534
+2026-12-31T17:58:10Z,casangi/astroviper,535,Extend to more sophisticated priors,project,,added,https://github.com/casangi/astroviper/issues/535
+2026-12-31T17:58:10Z,casangi/astroviper,536,Extend the imaging to the polarization domain,project,,added,https://github.com/casangi/astroviper/issues/536
+2026-12-31T17:58:10Z,casangi/astroviper,537,Validate Imaging,project,,added,https://github.com/casangi/astroviper/issues/537
+2026-12-31T17:58:10Z,casangi/astroviper,538,Expand imaging to mixed-polarization support,project,,added,https://github.com/casangi/astroviper/issues/538
+2026-12-31T17:58:10Z,casangi/astroviper,539,Solver/Optimizer Class,project,,added,https://github.com/casangi/astroviper/issues/539

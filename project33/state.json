@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:55:44Z",
+ "generated_at": "2026-12-31T17:58:10Z",
  "items": {
   "https://github.com/casangi/RADPS-roadmap/issues/10": {
    "number": 10,
@@ -3263,17 +3263,17 @@
   },
   "https://github.com/casangi/astroviper/issues/320": {
    "number": 320,
-   "pi": "PI26.4",
+   "pi": "PI27.1",
    "repo": "casangi/astroviper",
    "state": "OPEN",
-   "status": "In progress",
+   "status": "Backlog",
    "team": "Imaging",
    "title": "NumPy-compatible dtypes from load through the full stack",
    "url": "https://github.com/casangi/astroviper/issues/320"
   },
   "https://github.com/casangi/astroviper/issues/321": {
    "number": 321,
-   "pi": "PI26.4",
+   "pi": "PI27.1",
    "repo": "casangi/astroviper",
    "state": "OPEN",
    "status": "Backlog",
@@ -3283,7 +3283,7 @@
   },
   "https://github.com/casangi/astroviper/issues/322": {
    "number": 322,
-   "pi": "PI26.4",
+   "pi": "PI27.1",
    "repo": "casangi/astroviper",
    "state": "OPEN",
    "status": "Backlog",
@@ -3418,12 +3418,12 @@
    "state": "OPEN",
    "status": "Backlog",
    "team": "Imaging",
-   "title": "ARDG -> astroviper: Autocorr-CLEAN",
+   "title": "Wideband Autocorr-CLEAN",
    "url": "https://github.com/casangi/astroviper/issues/340"
   },
   "https://github.com/casangi/astroviper/issues/347": {
    "number": 347,
-   "pi": "PI26.4",
+   "pi": "PI27.1",
    "repo": "casangi/astroviper",
    "state": "OPEN",
    "status": "Backlog",
@@ -3496,7 +3496,7 @@
    "pi": "PI26.4",
    "repo": "casangi/astroviper",
    "state": "OPEN",
-   "status": "Backlog",
+   "status": "In progress",
    "team": "Imaging",
    "title": "Investigate caching and threading of setup across imaging cycles",
    "url": "https://github.com/casangi/astroviper/issues/354"
@@ -3643,7 +3643,7 @@
   },
   "https://github.com/casangi/astroviper/issues/406": {
    "number": 406,
-   "pi": "PI26.4",
+   "pi": "PI27.1",
    "repo": "casangi/astroviper",
    "state": "OPEN",
    "status": "Backlog",
@@ -3683,7 +3683,7 @@
   },
   "https://github.com/casangi/astroviper/issues/414": {
    "number": 414,
-   "pi": "PI26.4",
+   "pi": "PI27.1",
    "repo": "casangi/astroviper",
    "state": "OPEN",
    "status": "Backlog",
@@ -4003,10 +4003,10 @@
   },
   "https://github.com/casangi/astroviper/issues/488": {
    "number": 488,
-   "pi": "",
+   "pi": "PI26.4",
    "repo": "casangi/astroviper",
    "state": "OPEN",
-   "status": "Backlog",
+   "status": "In progress",
    "team": "Imaging",
    "title": "Improve SED modelling for very wide spectral ranges",
    "url": "https://github.com/casangi/astroviper/issues/488"
@@ -4121,6 +4121,16 @@
    "title": "Autocorr-CLEAN",
    "url": "https://github.com/casangi/astroviper/issues/515"
   },
+  "https://github.com/casangi/astroviper/issues/518": {
+   "number": 518,
+   "pi": "PI26.4",
+   "repo": "casangi/astroviper",
+   "state": "CLOSED",
+   "status": "Done",
+   "team": "Imaging",
+   "title": "Gridder deals with zero-residual data points as they would be flagged",
+   "url": "https://github.com/casangi/astroviper/issues/518"
+  },
   "https://github.com/casangi/astroviper/issues/52": {
    "number": 52,
    "pi": "PI-2",
@@ -4130,6 +4140,196 @@
    "team": "Imaging",
    "title": "grid_imaging_weights",
    "url": "https://github.com/casangi/astroviper/issues/52"
+  },
+  "https://github.com/casangi/astroviper/issues/521": {
+   "number": 521,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "mm-VLBI Imaging Functionality",
+   "url": "https://github.com/casangi/astroviper/issues/521"
+  },
+  "https://github.com/casangi/astroviper/issues/522": {
+   "number": 522,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "",
+   "title": "Functional Class",
+   "url": "https://github.com/casangi/astroviper/issues/522"
+  },
+  "https://github.com/casangi/astroviper/issues/523": {
+   "number": 523,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Operator Class",
+   "url": "https://github.com/casangi/astroviper/issues/523"
+  },
+  "https://github.com/casangi/astroviper/issues/524": {
+   "number": 524,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Create Hilbert space support",
+   "url": "https://github.com/casangi/astroviper/issues/524"
+  },
+  "https://github.com/casangi/astroviper/issues/525": {
+   "number": 525,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Create regularizer class",
+   "url": "https://github.com/casangi/astroviper/issues/525"
+  },
+  "https://github.com/casangi/astroviper/issues/526": {
+   "number": 526,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Proximal-operator setting",
+   "url": "https://github.com/casangi/astroviper/issues/526"
+  },
+  "https://github.com/casangi/astroviper/issues/527": {
+   "number": 527,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Create prediction operator simply calling astrovipers Imager functionality",
+   "url": "https://github.com/casangi/astroviper/issues/527"
+  },
+  "https://github.com/casangi/astroviper/issues/528": {
+   "number": 528,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Create closure based data fidelity operators",
+   "url": "https://github.com/casangi/astroviper/issues/528"
+  },
+  "https://github.com/casangi/astroviper/issues/529": {
+   "number": 529,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Nonlinear solver class",
+   "url": "https://github.com/casangi/astroviper/issues/529"
+  },
+  "https://github.com/casangi/astroviper/issues/530": {
+   "number": 530,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Active-Passive Set mechanism to ensure positive emission",
+   "url": "https://github.com/casangi/astroviper/issues/530"
+  },
+  "https://github.com/casangi/astroviper/issues/531": {
+   "number": 531,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "First RML imaging algorithm",
+   "url": "https://github.com/casangi/astroviper/issues/531"
+  },
+  "https://github.com/casangi/astroviper/issues/532": {
+   "number": 532,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Add imaging preparation tools to astroviper",
+   "url": "https://github.com/casangi/astroviper/issues/532"
+  },
+  "https://github.com/casangi/astroviper/issues/533": {
+   "number": 533,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Extend RML imaging to include the DoG-HiT wavelet approach",
+   "url": "https://github.com/casangi/astroviper/issues/533"
+  },
+  "https://github.com/casangi/astroviper/issues/534": {
+   "number": 534,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Evolutionary parameter space exploration",
+   "url": "https://github.com/casangi/astroviper/issues/534"
+  },
+  "https://github.com/casangi/astroviper/issues/535": {
+   "number": 535,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Extend to more sophisticated priors",
+   "url": "https://github.com/casangi/astroviper/issues/535"
+  },
+  "https://github.com/casangi/astroviper/issues/536": {
+   "number": 536,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Extend the imaging to the polarization domain",
+   "url": "https://github.com/casangi/astroviper/issues/536"
+  },
+  "https://github.com/casangi/astroviper/issues/537": {
+   "number": 537,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Validate Imaging",
+   "url": "https://github.com/casangi/astroviper/issues/537"
+  },
+  "https://github.com/casangi/astroviper/issues/538": {
+   "number": 538,
+   "pi": "",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Expand imaging to mixed-polarization support",
+   "url": "https://github.com/casangi/astroviper/issues/538"
+  },
+  "https://github.com/casangi/astroviper/issues/539": {
+   "number": 539,
+   "pi": "PI27.1",
+   "repo": "casangi/astroviper",
+   "state": "OPEN",
+   "status": "Backlog",
+   "team": "Imaging",
+   "title": "Solver/Optimizer Class",
+   "url": "https://github.com/casangi/astroviper/issues/539"
   },
   "https://github.com/casangi/astroviper/issues/54": {
    "number": 54,

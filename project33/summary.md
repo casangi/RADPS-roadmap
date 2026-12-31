@@ -1,16 +1,16 @@
 # RADPS Roadmap — status by PI and team
 
-Generated 2026-12-30T19:55:44Z from https://github.com/orgs/casangi/projects/33.
+Generated 2026-12-31T17:58:10Z from https://github.com/orgs/casangi/projects/33.
 
 Current PI: **PI26.4**
 
-## PI26.4 — 144/253 done (57%)
+## PI26.4 — 145/249 done (58%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do |
 |---|---:|---:|---:|---:|---:|---:|
 | Calibration | 1/7 | 14% | 1 | 5 | 1 | 0 |
 | External | 0/1 | 0% | 0 | 1 | 0 | 0 |
-| Imaging | 60/103 | 58% | 29 | 14 | 60 | 0 |
+| Imaging | 61/99 | 62% | 23 | 15 | 61 | 0 |
 | Infrastructure | 80/123 | 65% | 20 | 21 | 80 | 2 |
 | Management | 1/4 | 25% | 0 | 3 | 1 | 0 |
 | Pipeline | 1/1 | 100% | 0 | 0 | 1 | 0 |
@@ -75,13 +75,13 @@ Current PI: **PI26.4**
 | Infrastructure | 0/1 | 0% | 1 | 0 | 0 | 0 |
 | Pipeline | 0/4 | 0% | 4 | 0 | 0 | 0 |
 
-## PI27.1 — 0/25 done (0%)
+## PI27.1 — 0/32 done (0%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do |
 |---|---:|---:|---:|---:|---:|---:|
 | Calibration | 0/2 | 0% | 2 | 0 | 0 | 0 |
 | External | 0/5 | 0% | 4 | 1 | 0 | 0 |
-| Imaging | 0/8 | 0% | 8 | 0 | 0 | 0 |
+| Imaging | 0/15 | 0% | 15 | 0 | 0 | 0 |
 | Infrastructure | 0/2 | 0% | 2 | 0 | 0 | 0 |
 | Management | 0/4 | 0% | 2 | 2 | 0 | 0 |
 | Pipeline | 0/1 | 0% | 1 | 0 | 0 | 0 |
@@ -125,12 +125,12 @@ Current PI: **PI26.4**
 | Pipeline | 2/2 | 100% | 0 | 0 | 2 | 0 |
 | (no team) | 1/1 | 100% | 0 | 0 | 1 | 0 |
 
-## (no PI) — 15/39 done (38%)
+## (no PI) — 15/56 done (27%)
 
 | Team | Done/Total | % | Backlog | In progress | Done | Won't Do |
 |---|---:|---:|---:|---:|---:|---:|
 | External | 1/1 | 100% | 0 | 0 | 1 | 0 |
-| Imaging | 0/5 | 0% | 3 | 1 | 0 | 1 |
+| Imaging | 0/21 | 0% | 19 | 1 | 0 | 1 |
 | Infrastructure | 1/3 | 33% | 1 | 0 | 1 | 1 |
-| (no team) | 13/30 | 43% | 7 | 1 | 13 | 9 |
+| (no team) | 13/31 | 42% | 8 | 1 | 13 | 9 |
 

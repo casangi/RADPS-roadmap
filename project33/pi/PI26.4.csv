@@ -13,8 +13,6 @@ Imaging,Backlog,Issue,casangi/RADPS-roadmap,8,Epic: Imaging-related Visibility M
 Imaging,Backlog,Issue,casangi/astroviper,263,port Zernike polynominal fitting code from astrohack,OPEN,,,2026-08-10T20:47:37Z,,casangi/RADPS-roadmap#10,https://github.com/casangi/astroviper/issues/263
 Imaging,Backlog,Issue,casangi/astroviper,285,Fix nsigma in iteration controller,OPEN,Kitchi,Fundamental Core Function,2026-09-29T01:52:53Z,,,https://github.com/casangi/astroviper/issues/285
 Imaging,Backlog,Issue,casangi/astroviper,307,New Algorithms Tracker,OPEN,Kitchi Jan-Willem kgolap taktsutsumi hmuellergoe,,2026-11-10T16:48:06Z,,,https://github.com/casangi/astroviper/issues/307
-Imaging,Backlog,Issue,casangi/astroviper,321,Define a consistent PSF-origin convention across imaging and deconvolution,OPEN,,,2026-10-08T21:47:00Z,,,https://github.com/casangi/astroviper/issues/321
-Imaging,Backlog,Issue,casangi/astroviper,322,Define a floating-point precision policy for continuum imaging,OPEN,,,2026-10-08T21:48:35Z,,,https://github.com/casangi/astroviper/issues/322
 Imaging,Backlog,Issue,casangi/astroviper,323,Simulator: add bandwidth and time averaging smearing for all sky models,OPEN,Jan-Willem,,2026-10-12T19:16:23Z,,,https://github.com/casangi/astroviper/issues/323
 Imaging,Backlog,Issue,casangi/astroviper,324,Simulator: add on/off source observing gaps and expose scan_intent,OPEN,Jan-Willem,,2026-10-12T19:29:21Z,,,https://github.com/casangi/astroviper/issues/324
 Imaging,Backlog,Issue,casangi/astroviper,325,Simulator: add visibility corruptions following the measurement equation,OPEN,Jan-Willem,,2026-10-12T20:31:05Z,,,https://github.com/casangi/astroviper/issues/325
@@ -22,12 +20,8 @@ Imaging,Backlog,Issue,casangi/astroviper,327,Asp: evaluate two LibRA AspMatrixCl
 Imaging,Backlog,Issue,casangi/astroviper,330,Finish Continuum Imaging Memo I,OPEN,aakepley,,2026-11-10T16:47:18Z,,,https://github.com/casangi/astroviper/issues/330
 Imaging,Backlog,Issue,casangi/astroviper,337,Future testing of CORAL,OPEN,Jan-Willem,,2026-10-19T01:05:00Z,,,https://github.com/casangi/astroviper/issues/337
 Imaging,Backlog,Issue,casangi/astroviper,338,fft_backend: scipy is about 2x faster than pyfftw on Apple silicon; check on Linux before changing the default,OPEN,Jan-Willem,,2026-10-19T01:48:31Z,,,https://github.com/casangi/astroviper/issues/338
-Imaging,Backlog,Issue,casangi/astroviper,347,Define validation and recalculation policy for existing imaging weights,OPEN,hmuellergoe,,2026-12-03T18:21:17Z,,,https://github.com/casangi/astroviper/issues/347
 Imaging,Backlog,Issue,casangi/astroviper,349,Benchmark and select the continuum task-state storage strategy,OPEN,hmuellergoe,,2026-12-03T18:21:52Z,,,https://github.com/casangi/astroviper/issues/349
-Imaging,Backlog,Issue,casangi/astroviper,354,Investigate caching and threading of setup across imaging cycles,OPEN,hmuellergoe,,2026-12-03T18:23:04Z,,,https://github.com/casangi/astroviper/issues/354
 Imaging,Backlog,Issue,casangi/astroviper,366,Continuum imager needs >= 6.4 GiB more memory than the cube on large images,OPEN,Jan-Willem,,2026-11-12T18:08:53Z,,,https://github.com/casangi/astroviper/issues/366
-Imaging,Backlog,Issue,casangi/astroviper,406,Audit full stack for time reporting,OPEN,hmuellergoe,,2026-11-04T23:18:47Z,,,https://github.com/casangi/astroviper/issues/406
-Imaging,Backlog,Issue,casangi/astroviper,414,Define and implement empty-channel handling in cube imaging,OPEN,hmuellergoe,,2026-11-07T01:01:39Z,,,https://github.com/casangi/astroviper/issues/414
 Imaging,Backlog,Issue,casangi/astroviper,440,find_continuum_ultra processing functions refuse more than one time or polarization,OPEN,Jan-Willem,,2026-12-01T22:35:35Z,,,https://github.com/casangi/astroviper/issues/440
 Imaging,Backlog,Issue,casangi/astroviper,494,sky_model_image: a blurred crescent needs about 3 × n_nodes planes of memory (≈29 GiB at 2048²),OPEN,Jan-Willem,,2026-12-07T22:09:11Z,,,https://github.com/casangi/astroviper/issues/494
 Imaging,Backlog,Issue,casangi/astroviper,495,"Asp models of a noiseless, positive Cygnus A carry 38–55 Jy of negative flux: expected, and from which components?",OPEN,Jan-Willem,,2026-12-07T22:08:38Z,,,https://github.com/casangi/astroviper/issues/495
@@ -90,6 +84,7 @@ Imaging,Done,Issue,casangi/astroviper,473,Bug: dft_image and dft_image_uv_sampli
 Imaging,Done,Issue,casangi/astroviper,474,Bug: cos_sin_turns of the DFT kernels returns cos = -3 from 2^51 turns on,CLOSED,Jan-Willem,,2026-12-01T15:14:18Z,2026-11-22T15:59:31Z,,https://github.com/casangi/astroviper/issues/474
 Imaging,Done,Issue,casangi/astroviper,475,Bug: add_dft_image_single_field documents ValueError for a pixel beyond l**2 + m**2 < 1; the kernel raises RuntimeError,CLOSED,Jan-Willem,,2026-12-01T15:14:16Z,2026-11-22T15:59:47Z,,https://github.com/casangi/astroviper/issues/475
 Imaging,Done,Issue,casangi/astroviper,477,Port the pipeline's image RMS: primary beam annulus statistics (primary_beam_annulus_statistics),CLOSED,Jan-Willem,,2026-11-26T16:46:57Z,2026-11-26T16:46:57Z,,https://github.com/casangi/astroviper/issues/477
+Imaging,Done,Issue,casangi/astroviper,518,Gridder deals with zero-residual data points as they would be flagged,CLOSED,hmuellergoe,,2026-12-31T06:34:50Z,2026-12-31T06:34:50Z,,https://github.com/casangi/astroviper/issues/518
 Imaging,Done,Issue,casangi/flowviper,4,Add new example workflow,CLOSED,smcastro taktsutsumi,,2026-11-10T16:47:09Z,2026-10-06T08:29:26Z,,https://github.com/casangi/flowviper/issues/4
 Imaging,Done,Issue,casangi/krait,12,Run krait on macbook,CLOSED,jsamuel-nrao,,2026-12-11T20:20:06Z,2026-12-11T20:20:06Z,casangi/RADPS-roadmap#271,https://github.com/casangi/krait/issues/12
 Imaging,Done,Issue,casangi/xradio,600,Data Schema for Representing Primary Beams,CLOSED,,Schema,2026-11-12T17:35:28Z,2026-11-12T17:35:28Z,casangi/RADPS-roadmap#10,https://github.com/casangi/xradio/issues/600
@@ -103,10 +98,11 @@ Imaging,In progress,Issue,casangi/astroviper,245,Decide on test case(s) to use f
 Imaging,In progress,Issue,casangi/astroviper,269,Epic: Imaging Refactor,OPEN,Kitchi Jan-Willem kgolap taktsutsumi hmuellergoe,,2026-11-19T15:16:52Z,,,https://github.com/casangi/astroviper/issues/269
 Imaging,In progress,Issue,casangi/astroviper,295,"Simulation From ""First Principles"" for Cube and Continuum Imaging",OPEN,Jan-Willem hmuellergoe,Unit Tests,2026-12-28T04:34:19Z,,,https://github.com/casangi/astroviper/issues/295
 Imaging,In progress,Issue,casangi/astroviper,299,Align uv-cell assignment between CASA and Astroviper,OPEN,hmuellergoe,,2026-11-10T16:48:01Z,,,https://github.com/casangi/astroviper/issues/299
-Imaging,In progress,Issue,casangi/astroviper,320,NumPy-compatible dtypes from load through the full stack,OPEN,,,2026-10-08T21:43:32Z,,,https://github.com/casangi/astroviper/issues/320
 Imaging,In progress,Issue,casangi/astroviper,350,Align primary-beam conventions between AstroViper and CASA,OPEN,Jan-Willem hmuellergoe,,2026-12-28T04:55:14Z,,,https://github.com/casangi/astroviper/issues/350
 Imaging,In progress,Issue,casangi/astroviper,351,Add XRADIO tooling for updating data groups directly in persisted Zarr stores,OPEN,hmuellergoe,,2026-10-22T15:21:49Z,,,https://github.com/casangi/astroviper/issues/351
+Imaging,In progress,Issue,casangi/astroviper,354,Investigate caching and threading of setup across imaging cycles,OPEN,hmuellergoe,,2026-12-31T07:01:51Z,,,https://github.com/casangi/astroviper/issues/354
 Imaging,In progress,Issue,casangi/astroviper,356,Document Departures from CASA Implemenation,OPEN,Jan-Willem taktsutsumi hmuellergoe,,2026-12-03T18:20:16Z,,,https://github.com/casangi/astroviper/issues/356
+Imaging,In progress,Issue,casangi/astroviper,488,Improve SED modelling for very wide spectral ranges,OPEN,hmuellergoe,,2026-12-31T03:13:32Z,,,https://github.com/casangi/astroviper/issues/488
 Imaging,In progress,Issue,casangi/krait,11,Run Krait on gpuhost001,OPEN,jsamuel-nrao,,2026-12-11T22:08:33Z,,casangi/RADPS-roadmap#271,https://github.com/casangi/krait/issues/11
 Imaging,In progress,Issue,casangi/krait,13,Open helpdesk ticket to Upgrade gpuhost001,OPEN,jsamuel-nrao,,2026-12-09T21:50:46Z,,casangi/RADPS-roadmap#271,https://github.com/casangi/krait/issues/13
 Imaging,In progress,Issue,casangi/xradio,661,Support continuum Taylor-product image dimensions in the XRADIO image schema,OPEN,Jan-Willem hmuellergoe,,2026-11-12T16:57:04Z,,,https://github.com/casangi/xradio/issues/661
